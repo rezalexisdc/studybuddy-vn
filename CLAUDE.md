@@ -49,9 +49,14 @@ Each subject has a notebook-cover colour (`cover` in `subjects.js`). Dark theme 
       (deny all), so write real rules before saving any data.
 - [x] Vercel project `studybuddy-vn` (team EnglishTalkVn), imported from GitHub, `VITE_FIREBASE_*` vars set.
       Live at https://studybuddy-vn-ommk.vercel.app (every push to `main` deploys).
-- [ ] Domain: add `studybuddy.vn` + `www` in Vercel, set the DNS records in Tenten's DNS panel (A record `@` →
-      Vercel's IP, CNAME `www` → Vercel's target, as Vercel shows them).
-- [ ] Firebase Authentication → Settings → Authorized domains: add `studybuddy-vn-ommk.vercel.app`,
-      `studybuddy.vn`, `www.studybuddy.vn` (Google sign-in fails on a domain not listed).
+- [ ] Domain (in progress, 3 Dec 2026): `studybuddy.vn` (308 → `www`) + `www.studybuddy.vn` added in Vercel,
+      waiting on verification. The nameservers had pointed at a Vercel DNS zone in another Vercel account, so on
+      3 Dec they were switched in Tenten (gear menu → Update NS) to `ns-b1/b2/b3.tenten.vn`. Records in Tenten's DNS
+      panel: TXT `_vercel` ×2 (Vercel's verification values), A `@` → `216.198.79.1`, CNAME `www` →
+      `cname.vercel-dns.com`. Still to do: check the .vn registry picked up the switch, Vercel shows Valid
+      Configuration, swap in a project-specific CNAME if Vercel shows one, then the `_vercel` TXTs can go.
+      **The domain expires 25 Dec 2026: renew it in Tenten.**
+- [x] Firebase Authentication → Authorized domains: `studybuddy-vn-ommk.vercel.app`, `studybuddy.vn`,
+      `www.studybuddy.vn` added.
 - [ ] Real logo + PNG PWA icons (192/512/maskable).
 - [ ] Content: lesson / practice / test format per subject and grade.
