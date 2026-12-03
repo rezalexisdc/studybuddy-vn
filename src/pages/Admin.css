@@ -1,0 +1,73 @@
+/* Admin hub + user list. Tool cards reuse the plain .tile link card from index.css. */
+.admin { padding-top: 16px; }
+
+.admin-title {
+  font-size: var(--step-3);
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.admin-sub {
+  color: var(--muted);
+  margin: 6px 0 28px;
+}
+
+.admin-tools { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+
+.admin-tool {
+  justify-content: flex-start;
+  min-height: 150px;
+}
+
+.admin-tool-head { display: grid; }
+
+.admin-tool-desc { color: var(--muted); font-size: var(--step--1); line-height: 1.5; }
+
+.admin-tool-ext {
+  margin-top: auto;
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.admin-error {
+  color: var(--margin-red);
+  border: 1px solid var(--margin-red);
+  border-radius: 12px;
+  padding: 12px 16px;
+  max-width: 70ch;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--step--1);
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.admin-table th { color: var(--muted); font-weight: 600; }
+.admin-table tbody tr:last-child td { border-bottom: none; }
+
+.admin-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  cursor: pointer;
+}
+
+.admin-toggle input { width: 18px; height: 18px; accent-color: var(--ink); }

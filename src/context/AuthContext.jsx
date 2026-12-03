@@ -1,6 +1,8 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import { onAuthStateChanged, signInWithPopup, signOut } from "firebase/auth";
 import { auth, firebaseEnabled, googleProvider } from "../firebase.js";
+import { ensureUserProfile } from "../utils/userProfile.js";
+import { clearLocalStudyTime, loadLocalStudyTime, mergeLocalStudyTimeIntoAccount } from "../utils/studyTime.js";
 
 const AuthContext = createContext({ user: null, ready: true, signIn: () => {}, logOut: () => {}, enabled: false });
 
@@ -13,6 +15,12 @@ export function AuthProvider({ children }) {
     return onAuthStateChanged(auth, (u) => {
       setUser(u);
       setReady(true);
+      if (!u) return;
+      // Fire and forget: a failed write must never block signing in.
+      ensureUserProfile(u).catch(() => {});
+      mergeLocalStudyTimeIntoAccount(u.uid, loadLocalStudyTime())
+        .then((merged) => merged && clearLocalStudyTime())
+        .catch(() => {});
     });
   }, []);
 

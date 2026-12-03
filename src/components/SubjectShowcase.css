@@ -1,0 +1,319 @@
+/* Subject showcase (SubjectShowcase.jsx): one subject's photo fills the panel, the other subjects wait as
+   cards, and opening a card grows it into the new background. Built from the owner's reference
+   ("Interactive Website, Cards Opening", Dec 2026).
+
+   Layers, bottom to top: .is-under (old background) < .is-bg (current / opening) < cards < text, controls.
+   The text and the foot are in normal flow so the panel grows if they need more room; the foot's top padding
+   reserves the space the card row sits in. The cards themselves are absolutely positioned from the bottom. */
+.showcase {
+  --open-ms: 900ms; /* keep in step with OPEN_MS in the component */
+  --ease: cubic-bezier(0.7, 0, 0.2, 1);
+  --night: 13 14 34; /* the dark the photos fade into, so white text stays readable */
+  --card-w: clamp(118px, 34vw, 150px);
+  --card-h: calc(var(--card-w) * 1.4);
+  --card-gap: 12px;
+  --pad-left: 20px;
+  --pad-right: 20px;
+  --pad-bottom: 20px;
+  --row-left: var(--pad-left);
+  --row-gap: 16px; /* between the card row and the controls */
+  --row-bottom: calc(var(--pad-bottom) + 44px + var(--row-gap));
+
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: clamp(540px, calc(100dvh - 92px), 760px);
+  margin-bottom: 24px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgb(var(--night));
+  color: #fff;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.showcase :focus-visible {
+  outline-color: var(--highlight);
+}
+
+/* ---------- slides: each subject is one element that is either a card or the background ---------- */
+.sc-slide {
+  position: absolute;
+  z-index: 2;
+  left: calc(var(--row-left) + var(--slot) * (var(--card-w) + var(--card-gap)));
+  top: calc(100% - var(--row-bottom) - var(--card-h));
+  width: var(--card-w);
+  height: var(--card-h);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgb(var(--night));
+  box-shadow: 0 16px 32px -14px rgb(var(--night) / 0.9);
+  color: #fff;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    left var(--open-ms) var(--ease),
+    top var(--open-ms) var(--ease),
+    width var(--open-ms) var(--ease),
+    height var(--open-ms) var(--ease),
+    border-radius var(--open-ms) var(--ease);
+}
+
+.sc-slide.is-bg,
+.sc-slide.is-under {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  box-shadow: none;
+  pointer-events: none;
+}
+
+.sc-slide.is-bg { z-index: 1; }
+
+/* the old background waits, full-size and still, under the card that is opening over it */
+.sc-slide.is-under { z-index: 0; transition: none; }
+
+/* ...then joins the row as a card, fading in rather than shrinking across the panel */
+.sc-slide.is-arriving {
+  transition: none;
+  animation: sc-arrive 520ms var(--ease) both;
+}
+
+.sc-slide img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--focus, 50% 50%);
+  pointer-events: none;
+}
+
+/* the scrim that keeps the text readable once the slide is the background */
+.sc-slide::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgb(var(--night) / 0.86) 0%,
+    rgb(var(--night) / 0.6) 34%,
+    rgb(var(--night) / 0.18) 58%,
+    rgb(var(--night) / 0.72) 100%
+  );
+  opacity: 0;
+  transition: opacity var(--open-ms) ease;
+}
+
+.sc-slide.is-bg::after,
+.sc-slide.is-under::after { opacity: 1; }
+
+.sc-card-label {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  gap: 2px;
+  padding: 36px 12px 12px;
+  background: linear-gradient(to top, rgb(var(--night) / 0.92), rgb(var(--night) / 0));
+  transition: opacity 300ms ease;
+}
+
+.sc-card-vi { font-weight: 700; font-size: var(--step-0); line-height: 1.25; }
+.sc-card-en { font-size: 0.78rem; line-height: 1.3; opacity: 0.82; }
+
+.sc-slide.is-bg .sc-card-label,
+.sc-slide.is-under .sc-card-label { opacity: 0; }
+
+@media (hover: hover) {
+  .sc-slide.is-card img { transition: transform 500ms var(--ease); }
+  .sc-slide.is-card:hover img { transform: scale(1.06); }
+}
+
+/* ---------- the open subject's text ---------- */
+.sc-text {
+  position: relative;
+  z-index: 3;
+  align-self: start;
+  padding: 32px var(--pad-right) 20px var(--pad-left);
+  pointer-events: none;
+}
+
+/* each time a card opens, the new subject's text rises in line by line (not on first load) */
+.sc-text.is-swapped > * {
+  animation: sc-rise 620ms var(--ease) both;
+  animation-delay: calc(260ms + var(--n, 0) * 70ms);
+}
+.sc-text.is-swapped > :nth-child(2) { --n: 1; }
+.sc-text.is-swapped > :nth-child(3) { --n: 2; }
+.sc-text.is-swapped > :nth-child(4) { --n: 3; }
+
+.sc-title {
+  font-size: clamp(2.75rem, 1.5rem + 6.2vw, 6.25rem);
+  font-weight: 800;
+  line-height: 1.12; /* room for stacked Vietnamese diacritics (ế, ậ) */
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  text-shadow: 0 2px 24px rgb(var(--night) / 0.5);
+}
+
+/* a long official name (Giáo dục kinh tế và pháp luật) */
+.sc-title.is-long {
+  font-size: clamp(1.9rem, 1.2rem + 3.3vw, 3.75rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.sc-en {
+  margin: 2px 0 0;
+  font-size: var(--step-1);
+  font-weight: 500;
+  color: rgb(255 255 255 / 0.84);
+}
+
+.sc-blurb {
+  max-width: 38ch;
+  margin: 14px 0 20px;
+  font-size: var(--step-0);
+  color: rgb(255 255 255 / 0.94);
+}
+
+/* fixed colours: the button sits on a photo, which does not change with the light/dark theme */
+.sc-cta {
+  background: var(--sky);
+  color: var(--on-sky);
+  pointer-events: auto;
+}
+
+/* ---------- controls ---------- */
+.sc-foot {
+  position: relative;
+  z-index: 3;
+  /* the top padding is the space the card row occupies */
+  padding: calc(var(--card-h) + var(--row-gap)) var(--pad-right) var(--pad-bottom) var(--row-left);
+  pointer-events: none;
+}
+
+.sc-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.sc-arrow {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1.5px solid rgb(255 255 255 / 0.6);
+  background: rgb(var(--night) / 0.35);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, transform 120ms ease;
+}
+
+.sc-arrow:active { transform: scale(0.94); }
+
+@media (hover: hover) {
+  .sc-arrow:hover { background: #fff; color: var(--on-sky); }
+}
+
+.sc-progress {
+  flex: 1;
+  height: 3px;
+  margin-left: 6px;
+  border-radius: 3px;
+  background: rgb(255 255 255 / 0.3);
+  overflow: hidden;
+}
+
+.sc-progress > span {
+  display: block;
+  height: 100%;
+  background: var(--highlight);
+  transform-origin: left;
+  transform: scaleX(var(--done));
+  transition: transform var(--open-ms) var(--ease);
+}
+
+.sc-count {
+  min-width: 5ch;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* ---------- wider screens: text on the left, the card row on the right ---------- */
+@media (min-width: 700px) {
+  .showcase {
+    --card-w: clamp(132px, 15vw, 228px);
+    --card-h: calc(var(--card-w) * 1.45);
+    --card-gap: 16px;
+    --pad-left: 40px;
+    --pad-right: 32px;
+    --pad-bottom: 28px;
+    --row-left: 55%;
+    --row-gap: 22px;
+    grid-template-columns: 55% 45%;
+    min-height: clamp(480px, calc(100dvh - 120px), 700px);
+  }
+
+  .sc-slide::after {
+    background:
+      linear-gradient(
+        90deg,
+        rgb(var(--night) / 0.88) 0%,
+        rgb(var(--night) / 0.62) 38%,
+        rgb(var(--night) / 0.12) 70%,
+        rgb(var(--night) / 0) 100%
+      ),
+      linear-gradient(0deg, rgb(var(--night) / 0.6) 0%, rgb(var(--night) / 0) 42%);
+  }
+
+  .sc-text {
+    grid-row: 1 / -1;
+    align-self: center;
+    padding: 40px 32px 40px var(--pad-left);
+  }
+
+  .sc-blurb { font-size: var(--step-1); margin: 18px 0 28px; }
+
+  .sc-foot {
+    grid-column: 2;
+    grid-row: 2;
+    padding-left: 0;
+  }
+
+  .sc-progress { max-width: 260px; }
+}
+
+@media (min-width: 1100px) {
+  .showcase { --pad-left: 64px; }
+}
+
+@keyframes sc-arrive {
+  from { opacity: 0; transform: translateX(36px); }
+}
+
+@keyframes sc-rise {
+  from { opacity: 0; transform: translateY(18px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sc-slide.is-arriving,
+  .sc-text.is-swapped > * { animation: none; }
+}

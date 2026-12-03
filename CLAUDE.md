@@ -8,7 +8,8 @@ Domain: **studybuddy.vn**, bought from Tenten; it will be hosted on Vercel.
 Keep this file short and up to date, especially "Status / next steps" at the bottom.
 
 ## Stack (same as EnglishTalk.vn)
-- Vite + React 19 + react-router-dom, plain CSS (`src/index.css`), oxlint (`npm run lint`).
+- Vite + React 19 + react-router-dom, oxlint (`npm run lint`). Plain CSS: shared tokens and pieces in
+  `src/index.css`, page-specific styles in a `.css` next to the page (e.g. `pages/Admin.css`).
 - Firebase: Google sign-in + Firestore (`src/firebase.js`). Without `VITE_FIREBASE_*` in `.env.local` the
   app runs as a guest and hides the sign-in button.
 - Vercel hosting. `vercel.json` has an SPA rewrite and doesn't deploy `claude/*` branches.
@@ -23,8 +24,27 @@ GitHub is the cloud copy of the code, so push often. Secrets that git ignores (`
 
 ## Subjects
 `src/data/subjects.js` lists the subjects grouped the way the THPT graduation exam groups them (2018 curriculum,
-from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (subject picker), `/mon/:slug` (subject page
-with Lớp 10/11/12 tabs; no content yet).
+from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home), `/mon/:slug` (subject page with
+Lớp 10/11/12 tabs; no content yet), `/admin` + `/admin/users` (admin only).
+
+## Pages copied from EnglishTalk.vn (Dec 2026)
+- **Home was reset to a plain page on 3 Dec 2026**: the owner rejected the copied design (nhãn vở profile label,
+  streak card, grid-paper calendar). It now shows only a heading and the subject links, until the owner picks a
+  design from their own references. Don't rebuild a design for it unasked.
+- **Subject showcase** (3 Dec 2026, built from the owner's Pinterest reference "Interactive Website, Cards
+  Opening"): `components/SubjectShowcase.jsx` + `.css` at the top of Home. One subject's photo fills the panel, the
+  others are cards, and opening a card grows it into the new background. Subjects, blurbs and photos are listed in
+  `data/subjectShowcase.js` (all 11 subjects; the file says how to add or change one). Photos are free Unsplash
+  ones in `src/assets/subjects/`, four files per subject (`-wide` desktop, `-tall` phone, and a `-sm` copy of each
+  for the cards). Only the small copies of on-screen cards and the full photos of the next few subjects load.
+- Study time logic is kept in `utils/studyTime.js` (copied from EnglishTalk; weeks start Monday; sign-in merges a
+  guest's time into the account). Nothing records or shows it yet.
+- **Admin**: `utils/admin.js` (one hardcoded admin email, like EnglishTalk), `AdminRoute`, the `/admin` hub (add a
+  card when a tool is built) and `/admin/users` (sign-up list + teacher toggle). Sign-in writes `users/{uid}`
+  (`utils/userProfile.js`).
+- `firestore.rules` holds the rules for `users/{uid}` and its `progress/` docs. There is no Firebase CLI here:
+  publish by pasting the file into Firebase Console → Firestore → Rules. Until it's published, profile and
+  study-time writes fail silently and `/admin/users` shows an error.
 
 ## Standing goals (carried over from EnglishTalk.vn)
 - **Mobile comes first.** Most students use a phone. Check every change at phone width first.
@@ -34,12 +54,21 @@ with Lớp 10/11/12 tabs; no content yet).
 - **Vietnamese first.** The UI is in Vietnamese, with English names as secondary labels. Use fonts with full
   Vietnamese diacritics (Be Vietnam Pro).
 - For visual/layout work, load a design skill (e.g. `frontend-design`) before writing code.
+- **Never use Claude's signature design defaults (the owner's rule, for all their projects).** Above all, no
+  coloured stripe or thick border down one edge of a box (`border-left: 4px solid …`, `box-shadow: inset 6px 0 0 …`,
+  a `::before` bar). Also none of: cream background + serif + terracotta accent, all-caps eyebrow labels over
+  headings, "A · B · C" meta strings, a `→` tacked onto buttons, big-number-small-label stat rows, gradient washes,
+  identical soft-shadow rounded cards everywhere.
 
-## Brand (provisional, owner can change it)
-The look is a *vở ô li* school notebook: grid paper (`.paper`), a red margin line, and *mực tím* violet ink.
-Tokens are in `src/index.css`: `--ink #4b2fa8` (primary), `--margin-red #e0484b` (margin / errors),
-`--highlight #ffe45c` (rewards, used only as a fill, never as text), `--ink-deep #1b1640` (body text).
-Each subject has a notebook-cover colour (`cover` in `subjects.js`). Dark theme is navy, defined in the same file.
+## Brand
+The logo (`brand/logo.svg`, mascot only `brand/mark.svg`) is final and sets the colours. The page design is being
+redone from the owner's own references; the grid-paper `.paper` background is still used on the subject page.
+Tokens are in `src/index.css`, all taken from the logo (3 Dec 2026): `--sky #38b6ff` (wordmark blue: filled
+buttons, selected tabs, always with `--on-sky #151323` text, never white), `--ink #0a6bb5` (links, outlines,
+focus), `--ink-deep #151323` (body text), `--highlight #fbd33d` and `--sun #feb22a` (mascot yellow and orange,
+fills only, never text), `--margin-red #cf3047` (deepened tongue pink: errors, margin line).
+Each subject has its own `cover` colour in `subjects.js` (Toán uses the brand `--ink` blue). Dark theme is navy,
+defined in the same file.
 
 ## Status / next steps
 - [x] Project scaffolded, runs locally (`npm run dev`).
@@ -57,5 +86,8 @@ Each subject has a notebook-cover colour (`cover` in `subjects.js`). Dark theme 
       **The domain expires 25 Dec 2026: renew it in Tenten.**
 - [x] Firebase Authentication → Authorized domains: `studybuddy-vn-ommk.vercel.app`, `studybuddy.vn`,
       `www.studybuddy.vn` added.
-- [ ] Real logo + PNG PWA icons (192/512/maskable).
+- [x] Real logo (3 Dec 2026): `brand/` holds the vector masters (`logo.svg`, `mark.svg` = mascot only) and
+      PNGs, redrawn from the Canva design "STUDYBUDDY.VN LOGOS". The site uses `public/logo.svg` (header),
+      `public/icon.svg` (favicon) and PNG icons 192/512/maskable/apple-touch. Site colours still the violet
+      notebook palette: matching them to the logo is the owner's call.
 - [ ] Content: lesson / practice / test format per subject and grade.

@@ -1,0 +1,33 @@
+rules_version = '2';
+// Publish by pasting this file into Firebase Console → Firestore Database → Rules → Publish.
+// Copied from EnglishTalk.vn's users rules. Anything not matched below stays denied.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Keep in sync with ADMIN_EMAIL in src/utils/admin.js.
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == "rezalexisdc@gmail.com";
+    }
+
+    // users/{uid} = { name, email, photoURL, createdAt, isTeacher? } (src/utils/userProfile.js).
+    // Each user reads/writes only their own profile; the admin can read all of them (/admin/users) and can change
+    // only `isTeacher`. A user can never set `isTeacher` on themselves.
+    match /users/{userId} {
+      allow read: if request.auth != null && (request.auth.uid == userId || isAdmin());
+      allow create: if request.auth != null && request.auth.uid == userId
+        && !('isTeacher' in request.resource.data);
+      allow update: if request.auth != null && (
+        (request.auth.uid == userId
+          && !request.resource.data.diff(resource.data).affectedKeys().hasAny(['isTeacher']))
+        || (isAdmin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['isTeacher']))
+      );
+      allow delete: if request.auth != null && request.auth.uid == userId;
+
+      // users/{uid}/progress/{feature}: studyTime (src/utils/studyTime.js) and, later, lesson progress.
+      // Only the student writes; the admin can read it for progress reports.
+      match /progress/{feature} {
+        allow read: if request.auth != null && (request.auth.uid == userId || isAdmin());
+        allow write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

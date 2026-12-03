@@ -1,16 +1,20 @@
-/* StudyBuddy.vn: the look is a Vietnamese "vở ô li" school notebook.
-   Pale blue grid paper, a red margin line, and "mực tím" violet ink. */
+/* StudyBuddy.vn: every colour comes from the logo (brand/logo.svg).
+   Sky-blue wordmark, yellow/orange mascot, its dark features and pink tongue,
+   on a "vở ô li" grid paper tinted the same sky blue. */
 :root {
-  --paper: #fbfcff;
-  --grid-fine: #e6ecf7;
-  --grid-bold: #c9d5ec;
-  --ink: #4b2fa8;        /* mực tím: primary buttons, links, headings */
-  --ink-deep: #1b1640;   /* body text */
-  --margin-red: #e0484b; /* the notebook margin line; also errors */
-  --highlight: #ffe45c;  /* highlighter: rewards and focus, fills only, never text */
-  --muted: #5b5878;
+  --sky: #38b6ff;        /* the wordmark blue: filled buttons and selected tabs */
+  --on-sky: #151323;     /* text on --sky (8:1); white on --sky fails contrast */
+  --ink: #0a6bb5;        /* deeper sky blue for links, outlines, focus (5.5:1 on white) */
+  --ink-deep: #151323;   /* the mascot's eyes and mouth: body text */
+  --highlight: #fbd33d;  /* mascot face yellow: rewards, fills only, never text */
+  --sun: #feb22a;        /* mascot arch orange: second fill accent, never text */
+  --margin-red: #cf3047; /* mascot tongue (#f15d6d) deepened so error text reads (4.8:1); also the margin line */
+  --paper: #f7fbff;
+  --grid-fine: #e2f0fb;
+  --grid-bold: #c4e1f6;
+  --muted: #55607a;
   --surface: #ffffff;
-  --border: #dcdff0;
+  --border: #d6e6f3;
 
   --font: "Be Vietnam Pro", system-ui, sans-serif;
   --step--1: 0.875rem;
@@ -25,15 +29,15 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #12142a;
-    --grid-fine: #1b1e38;
-    --grid-bold: #262a4a;
-    --ink: #b3a3ff;
-    --ink-deep: #eceaff;
-    --margin-red: #ff6b6e;
-    --muted: #a6a3c4;
-    --surface: #181b34;
-    --border: #2c3052;
+    --paper: #131424;
+    --grid-fine: #1a1d31;
+    --grid-bold: #24293f;
+    --ink: #6cc8ff;
+    --ink-deep: #eef3fb;
+    --margin-red: #ff7a88;
+    --muted: #a3adc2;
+    --surface: #1b1d31;
+    --border: #2c3048;
     color-scheme: dark;
   }
 }
@@ -96,6 +100,12 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
 
 .brand-tld { color: var(--ink); }
 
+/* The logo's own aspect ratio is about 3.04 : 1 (public/logo.svg). */
+.brand-logo { display: block; height: 44px; width: auto; }
+@media (min-width: 768px) { .brand-logo { height: 52px; } }
+
+.top-actions { display: flex; gap: 8px; }
+
 .page {
   max-width: 1500px;
   margin: 0 auto;
@@ -119,8 +129,7 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
 
 .btn:active { transform: scale(0.97); }
 
-.btn-ink { background: var(--ink); color: #fff; }
-@media (prefers-color-scheme: dark) { .btn-ink { color: #12142a; } }
+.btn-ink { background: var(--sky); color: var(--on-sky); }
 
 .btn-quiet {
   background: transparent;
@@ -131,75 +140,18 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   padding: 0 14px;
 }
 
-/* ---------- hero ---------- */
-.hero {
-  position: relative;
-  display: grid;
-  gap: 24px;
-  padding: 40px 20px 40px 44px;
-  border-radius: 20px;
-  border: 1px solid var(--border);
-  overflow: hidden;
-}
-
-/* the red margin line down the left of the page */
-.hero::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 28px;
-  width: 2px;
-  background: var(--margin-red);
-}
-
-.hero h1 {
-  font-size: var(--step-3);
-  font-weight: 800;
-  color: var(--ink);
-  max-width: 16ch;
-}
-
-.lede {
-  font-size: var(--step-1);
-  color: var(--ink-deep);
-  max-width: 46ch;
-  margin: 16px 0 24px;
-}
-
-.hero-note {
-  align-self: end;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 6px solid var(--highlight);
-  border-radius: 12px;
-  padding: 16px 18px;
-  font-size: var(--step--1);
-  max-width: 36ch;
-}
-
-.hero-note p { margin: 0 0 6px; }
-.hero-note p:last-child { margin: 0; }
-.note-title { font-weight: 700; font-size: var(--step-0); }
-
-@media (min-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr auto;
-    align-items: end;
-    padding: 72px 56px 64px 88px;
-  }
-  .hero::before { left: 56px; }
-}
+/* ---------- home ---------- */
+.home-intro { padding: 24px 0 32px; }
+.home-intro h1 { font-size: var(--step-3); font-weight: 800; max-width: 18ch; }
+.home-intro p { font-size: var(--step-1); color: var(--muted); max-width: 46ch; margin: 12px 0 0; }
 
 /* ---------- subject tiles ---------- */
 .subjects {
   display: grid;
   gap: 32px;
-  margin-top: 40px;
-  scroll-margin-top: 16px;
 }
 
-.group h2 {
+.group h3 {
   font-size: var(--step-1);
   font-weight: 700;
   margin-bottom: 14px;
@@ -216,7 +168,7 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
 
 .tiles-core { grid-template-columns: repeat(2, 1fr); }
 
-/* A tile is a notebook: a coloured cover tab on the left edge. */
+/* A plain link card. No coloured stripe or border on one edge (owner's rule, see CLAUDE.md). */
 .tile {
   display: flex;
   flex-direction: column;
@@ -224,16 +176,15 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   gap: 8px;
   min-height: 112px;
   height: 100%;
-  padding: 16px 16px 14px 26px;
-  border-radius: 6px 14px 14px 6px;
+  padding: 16px;
+  border-radius: 12px;
   background: var(--surface);
   border: 1px solid var(--border);
-  box-shadow: inset 10px 0 0 var(--cover);
   color: var(--ink-deep);
   text-decoration: none;
 }
 
-.tile:hover { border-color: var(--cover); }
+.tile:hover { border-color: var(--ink); }
 
 .tile-vi { font-weight: 700; font-size: var(--step-1); line-height: 1.25; }
 .tile-en { color: var(--muted); font-size: var(--step--1); margin: 0; }
@@ -288,11 +239,10 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
 }
 
 .grade[aria-selected="true"] {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #fff;
+  background: var(--sky);
+  border-color: var(--sky);
+  color: var(--on-sky);
 }
-@media (prefers-color-scheme: dark) { .grade[aria-selected="true"] { color: #12142a; } }
 
 .empty {
   border: 1px solid var(--border);

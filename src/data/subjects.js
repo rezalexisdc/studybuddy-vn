@@ -6,7 +6,7 @@
 export const GRADES = [10, 11, 12];
 
 export const SUBJECTS = [
-  { slug: "toan", vi: "Toán", en: "Math", group: "core", cover: "#4b2fa8" },
+  { slug: "toan", vi: "Toán", en: "Math", group: "core", cover: "#0a6bb5" },
   { slug: "ngu-van", vi: "Ngữ văn", en: "Literature", group: "core", cover: "#e0484b" },
   { slug: "tieng-anh", vi: "Tiếng Anh", en: "English", group: "elective", cover: "#2f6fd6" },
   { slug: "vat-li", vi: "Vật lí", en: "Physics", group: "elective", cover: "#1f7a8c" },
