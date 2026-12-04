@@ -76,7 +76,7 @@ export default {
           [r`$\mathrm{BaSO_4}$`, "Chất cản quang khi chụp X-quang dạ dày, ruột (vì rất khó tan)"],
           [r`$\mathrm{CaSO_4}$`, "Thạch cao: làm vật liệu xây dựng, đúc tượng, bó bột khi gãy xương"],
           [r`$\mathrm{(NH_4)_2SO_4}$`, "Phân đạm"],
-          [r`$\mathrm{Al_2(SO_4)_3}$, phèn chua`, "Làm trong nước"],
+          [r`$\mathrm{Al_2(SO_4)_3}$; phèn chua $\mathrm{KAl(SO_4)_2 \cdot 12H_2O}$`, "Làm trong nước"],
           [r`$\mathrm{MgSO_4}$`, "Dùng trong y học và làm phân bón bổ sung magnesium"],
         ],
       },
