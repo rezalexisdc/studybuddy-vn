@@ -2,18 +2,20 @@
 // Cách viết một đề: xem src/data/README.md.
 const r = String.raw;
 
-// Đồ thị nhiệt độ – thời gian khi đun băng phiến (phần I, câu 3). Gốc (40;180), 18 px/phút, 1,5 px/°C.
-const FIG_MELT = r`<svg viewBox="0 0 320 210" fill="none" stroke="currentColor" stroke-width="1.5" font-size="12">
-<line x1="40" y1="180" x2="302" y2="180"/><polygon points="302,176 310,180 302,184" fill="currentColor"/>
+// Đồ thị nhiệt độ theo nhiệt lượng nhận được của hai chất lỏng X và Y (phần I, câu 3).
+// Gốc (40;180), 4 px/kJ, 1,75 px/°C. X: (0;20) đến (60;80). Y: (0;20) đến (60;50).
+const FIG_HEAT = r`<svg viewBox="0 0 340 210" fill="none" stroke="currentColor" stroke-width="1.5" font-size="12">
+<line x1="40" y1="180" x2="316" y2="180"/><polygon points="316,176 324,180 316,184" fill="currentColor"/>
 <line x1="40" y1="180" x2="40" y2="20"/><polygon points="36,20 40,12 44,20" fill="currentColor"/>
-<g stroke-width="1"><line x1="76" y1="177" x2="76" y2="183"/><line x1="112" y1="177" x2="112" y2="183"/><line x1="148" y1="177" x2="148" y2="183"/><line x1="184" y1="177" x2="184" y2="183"/><line x1="220" y1="177" x2="220" y2="183"/><line x1="256" y1="177" x2="256" y2="183"/>
-<line x1="37" y1="150" x2="43" y2="150"/><line x1="37" y1="120" x2="43" y2="120"/><line x1="37" y1="90" x2="43" y2="90"/><line x1="37" y1="60" x2="43" y2="60"/><line x1="37" y1="30" x2="43" y2="30"/></g>
-<g stroke-width="1" stroke-dasharray="4 3"><line x1="40" y1="60" x2="112" y2="60"/><line x1="112" y1="60" x2="112" y2="180"/><line x1="220" y1="60" x2="220" y2="180"/></g>
-<polyline points="40,120 112,60 220,60 274,30" stroke-width="2"/>
-<g fill="currentColor" stroke="none"><circle cx="112" cy="60" r="2.5"/><circle cx="220" cy="60" r="2.5"/>
-<g text-anchor="middle"><text x="76" y="197">2</text><text x="112" y="197">4</text><text x="148" y="197">6</text><text x="184" y="197">8</text><text x="220" y="197">10</text><text x="256" y="197">12</text></g>
-<g text-anchor="end"><text x="33" y="184">0</text><text x="33" y="154">20</text><text x="33" y="124">40</text><text x="33" y="94">60</text><text x="33" y="64">80</text><text x="33" y="34">100</text></g>
-<text x="48" y="16">Nhiệt độ (°C)</text><text x="312" y="170" text-anchor="end">t (phút)</text></g>
+<g stroke-width="1"><line x1="80" y1="177" x2="80" y2="183"/><line x1="120" y1="177" x2="120" y2="183"/><line x1="160" y1="177" x2="160" y2="183"/><line x1="200" y1="177" x2="200" y2="183"/><line x1="240" y1="177" x2="240" y2="183"/><line x1="280" y1="177" x2="280" y2="183"/>
+<line x1="37" y1="162.5" x2="43" y2="162.5"/><line x1="37" y1="145" x2="43" y2="145"/><line x1="37" y1="127.5" x2="43" y2="127.5"/><line x1="37" y1="110" x2="43" y2="110"/><line x1="37" y1="92.5" x2="43" y2="92.5"/><line x1="37" y1="75" x2="43" y2="75"/><line x1="37" y1="57.5" x2="43" y2="57.5"/><line x1="37" y1="40" x2="43" y2="40"/></g>
+<g stroke-width="1" stroke-dasharray="4 3"><line x1="40" y1="40" x2="280" y2="40"/><line x1="40" y1="92.5" x2="280" y2="92.5"/><line x1="280" y1="40" x2="280" y2="180"/></g>
+<line x1="40" y1="145" x2="280" y2="40" stroke-width="2"/><line x1="40" y1="145" x2="280" y2="92.5" stroke-width="2"/>
+<g fill="currentColor" stroke="none"><circle cx="40" cy="145" r="2.5"/><circle cx="280" cy="40" r="2.5"/><circle cx="280" cy="92.5" r="2.5"/>
+<g text-anchor="middle"><text x="80" y="197">10</text><text x="120" y="197">20</text><text x="160" y="197">30</text><text x="200" y="197">40</text><text x="240" y="197">50</text><text x="280" y="197">60</text></g>
+<g text-anchor="end"><text x="33" y="184">0</text><text x="33" y="166.5">10</text><text x="33" y="149">20</text><text x="33" y="131.5">30</text><text x="33" y="114">40</text><text x="33" y="96.5">50</text><text x="33" y="79">60</text><text x="33" y="61.5">70</text><text x="33" y="44">80</text></g>
+<text x="287" y="38">X</text><text x="287" y="97">Y</text>
+<text x="48" y="16">Nhiệt độ (°C)</text><text x="334" y="170" text-anchor="end">Q (kJ)</text></g>
 </svg>`;
 
 // Đoạn dây dẫn mang dòng điện trong từ trường đều hướng vào trong mặt phẳng hình (phần I, câu 10).
@@ -31,7 +33,7 @@ const FIG_ICE = r`<svg viewBox="0 0 320 225" fill="none" stroke="currentColor" s
 <path d="M95,45 L148,125 L148,150 M225,45 L172,125 L172,150" stroke-width="2"/>
 <g stroke-width="1"><rect x="112" y="52" width="14" height="12"/><rect x="194" y="52" width="14" height="12"/><rect x="128" y="70" width="13" height="12"/><rect x="180" y="72" width="13" height="12"/><rect x="143" y="96" width="12" height="11"/><rect x="166" y="98" width="11" height="10"/><rect x="152" y="50" width="13" height="11"/></g>
 <path d="M146,22 L146,60 l8,5 l-8,5 l8,5 l-8,5 l8,5 l-8,5 L174,90 L174,22" stroke-width="2"/>
-<rect x="128" y="6" width="64" height="18"/>
+<rect x="120" y="6" width="80" height="18"/>
 <circle cx="160" cy="158" r="2.5" fill="currentColor" stroke="none"/>
 <path d="M128,165 L128,203 L192,203 L192,165" stroke-width="2"/>
 <line x1="129" y1="190" x2="191" y2="190" stroke-width="1"/>
@@ -93,29 +95,30 @@ export default {
       ],
     },
     {
-      q: r`Người ta đun nóng đều một lượng băng phiến ở thể rắn. Đồ thị trên hình cho biết nhiệt độ của băng phiến theo thời gian đun. Thời gian băng phiến nóng chảy (từ lúc bắt đầu đến lúc nóng chảy hết) là`,
-      figure: FIG_MELT,
-      options: [r`$4$ phút.`, r`$6$ phút.`, r`$10$ phút.`, r`$13$ phút.`],
+      q: r`Người ta đun nóng hai chất lỏng X và Y, mỗi chất có khối lượng $0{,}50\ \mathrm{kg}$ và ban đầu cùng ở $20\,^\circ\mathrm{C}$. Đồ thị trên hình cho biết nhiệt độ của mỗi chất lỏng theo nhiệt lượng $Q$ mà nó nhận được (chưa chất nào sôi). Nhiệt dung riêng của chất lỏng X là`,
+      figure: FIG_HEAT,
+      options: [
+        r`$1\,500\ \mathrm{J/(kg \cdot K)}$`,
+        r`$2\,000\ \mathrm{J/(kg \cdot K)}$`,
+        r`$4\,000\ \mathrm{J/(kg \cdot K)}$`,
+        r`$1\,000\ \mathrm{J/(kg \cdot K)}$`,
+      ],
       answer: 1,
       steps: [
-        r`Chất rắn kết tinh nóng chảy ở nhiệt độ không đổi, nên trên đồ thị quá trình nóng chảy là đoạn nằm ngang.`,
-        r`Đoạn nằm ngang ở $80\,^\circ\mathrm{C}$, bắt đầu tại $t = 4$ phút và kết thúc tại $t = 10$ phút.`,
-        r`Thời gian nóng chảy: $10 - 4 = 6$ phút. ($4$ phút là thời gian đun trước khi nóng chảy, $10$ phút là thời điểm nóng chảy hết.)`,
+        r`Đọc đồ thị của X: khi nhận $Q = 60\ \mathrm{kJ} = 60\,000\ \mathrm{J}$, nhiệt độ tăng từ $20\,^\circ\mathrm{C}$ lên $80\,^\circ\mathrm{C}$.`,
+        r`Độ tăng nhiệt độ: $\Delta T = 80 - 20 = 60\ \mathrm{K}$.`,
+        r`Từ $Q = mc\,\Delta T$ suy ra $c = \dfrac{Q}{m\,\Delta T} = \dfrac{60\,000}{0{,}50 \cdot 60}$.`,
+        r`$c = 2\,000\ \mathrm{J/(kg \cdot K)}$. Số $4\,000$ là của chất lỏng Y (chỉ tăng $30\ \mathrm{K}$); số $1\,500$ là do lấy $80$ thay cho độ tăng nhiệt độ $60$; số $1\,000$ là do quên chia cho khối lượng.`,
       ],
     },
     {
-      q: r`Nhiệt hoá hơi riêng của nước ở $100\,^\circ\mathrm{C}$ là $2{,}26 \cdot 10^6\ \mathrm{J/kg}$. Nhiệt lượng cần cung cấp để $200\ \mathrm{g}$ nước ở $100\,^\circ\mathrm{C}$ hoá hơi hoàn toàn ở nhiệt độ đó là`,
-      options: [
-        r`$1{,}13 \cdot 10^7\ \mathrm{J}$`,
-        r`$4{,}52 \cdot 10^8\ \mathrm{J}$`,
-        r`$4{,}52 \cdot 10^6\ \mathrm{J}$`,
-        r`$4{,}52 \cdot 10^5\ \mathrm{J}$`,
-      ],
+      q: r`Nhiệt hoá hơi riêng của nước ở $100\,^\circ\mathrm{C}$ là $2{,}26 \cdot 10^6\ \mathrm{J/kg}$. Một ấm nước đang sôi ở $100\,^\circ\mathrm{C}$ nhận thêm nhiệt lượng $9{,}04 \cdot 10^4\ \mathrm{J}$. Coi toàn bộ nhiệt lượng này dùng để làm nước hoá hơi. Khối lượng nước đã hoá hơi là`,
+      options: [r`$25\ \mathrm{g}$`, r`$4{,}0\ \mathrm{g}$`, r`$400\ \mathrm{g}$`, r`$40\ \mathrm{g}$`],
       answer: 3,
       steps: [
-        r`Đổi khối lượng: $m = 200\ \mathrm{g} = 0{,}2\ \mathrm{kg}$.`,
-        r`Nhiệt lượng hoá hơi: $Q = Lm = 2{,}26 \cdot 10^6 \cdot 0{,}2$.`,
-        r`$Q = 4{,}52 \cdot 10^5\ \mathrm{J}$. Nếu quên đổi gam ra kilôgam sẽ ra $4{,}52 \cdot 10^8\ \mathrm{J}$; nếu lấy $L$ chia cho $m$ sẽ ra $1{,}13 \cdot 10^7\ \mathrm{J}$.`,
+        r`Nước đang sôi nên nhiệt lượng nhận thêm chỉ làm nước hoá hơi: $Q = Lm$.`,
+        r`$m = \dfrac{Q}{L} = \dfrac{9{,}04 \cdot 10^4}{2{,}26 \cdot 10^6} = 0{,}040\ \mathrm{kg}$.`,
+        r`Đổi ra gam: $m = 40\ \mathrm{g}$. Lấy $L$ chia cho $Q$ sẽ ra số $25$; đổi sai $0{,}040\ \mathrm{kg}$ sẽ ra $4{,}0\ \mathrm{g}$ hoặc $400\ \mathrm{g}$.`,
       ],
     },
     {
@@ -244,19 +247,19 @@ export default {
       explain: r`Trong sóng điện từ, vectơ cường độ điện trường và vectơ cảm ứng từ luôn vuông góc với nhau và cùng vuông góc với phương truyền sóng, nên sóng điện từ là sóng ngang. Hai vectơ này dao động cùng pha. Sóng điện từ truyền được trong chân không với tốc độ $c \approx 3 \cdot 10^8\ \mathrm{m/s}$.`,
     },
     {
-      q: r`Số neutron trong hạt nhân $^{60}_{27}\mathrm{Co}$ là`,
-      options: [r`$27$`, r`$33$`, r`$60$`, r`$87$`],
+      q: r`Số neutron trong hạt nhân $^{90}_{38}\mathrm{Sr}$ là`,
+      options: [r`$38$`, r`$52$`, r`$90$`, r`$128$`],
       answer: 1,
-      explain: r`Hạt nhân $^{A}_{Z}\mathrm{X}$ có $Z$ proton và $A - Z$ neutron. Với $^{60}_{27}\mathrm{Co}$: số neutron là $60 - 27 = 33$. Số $27$ là số proton, $60$ là số nucleon (proton và neutron cộng lại).`,
+      explain: r`Hạt nhân $^{A}_{Z}\mathrm{X}$ có $Z$ proton và $A - Z$ neutron. Với $^{90}_{38}\mathrm{Sr}$: số neutron là $90 - 38 = 52$. Số $38$ là số proton, $90$ là số nucleon (proton và neutron cộng lại).`,
     },
     {
-      q: r`Cho phản ứng hạt nhân $^{4}_{2}\mathrm{He} + {}^{14}_{7}\mathrm{N} \rightarrow {}^{17}_{8}\mathrm{O} + \mathrm{X}$. Hạt $\mathrm{X}$ là`,
-      options: [r`neutron.`, r`electron.`, r`proton.`, r`positron.`],
+      q: r`Cho phản ứng hạt nhân $^{4}_{2}\mathrm{He} + {}^{9}_{4}\mathrm{Be} \rightarrow {}^{12}_{6}\mathrm{C} + \mathrm{X}$. Hạt $\mathrm{X}$ là`,
+      options: [r`proton.`, r`electron.`, r`neutron.`, r`positron.`],
       answer: 2,
       steps: [
-        r`Bảo toàn số nucleon: $4 + 14 = 17 + A$ nên $A = 1$.`,
-        r`Bảo toàn điện tích: $2 + 7 = 8 + Z$ nên $Z = 1$.`,
-        r`Hạt có $A = 1$, $Z = 1$ là proton $^{1}_{1}\mathrm{p}$. (Neutron có $Z = 0$; electron và positron có $A = 0$.)`,
+        r`Bảo toàn số nucleon: $4 + 9 = 12 + A$ nên $A = 1$.`,
+        r`Bảo toàn điện tích: $2 + 4 = 6 + Z$ nên $Z = 0$.`,
+        r`Hạt có $A = 1$, $Z = 0$ là neutron $^{1}_{0}\mathrm{n}$. (Proton có $Z = 1$; electron và positron có $A = 0$.)`,
       ],
     },
     {
@@ -442,13 +445,13 @@ export default {
 
   part3: [
     {
-      q: r`Khí trong một xilanh nhận nhiệt lượng $250\ \mathrm{J}$ và dãn nở, đẩy pit-tông, thực hiện công $90\ \mathrm{J}$. Độ biến thiên nội năng của khí là bao nhiêu jun?`,
+      q: r`Người ta ấn pit-tông để nén khí trong một xilanh, thực hiện công $250\ \mathrm{J}$ lên khí. Trong lúc đó khí nóng lên và truyền ra môi trường nhiệt lượng $90\ \mathrm{J}$. Nội năng của khí tăng thêm bao nhiêu jun?`,
       answer: "160",
       steps: [
         r`Định luật 1 nhiệt động lực học: $\Delta U = A + Q$, với $A$ và $Q$ là công và nhiệt lượng mà khí nhận được.`,
-        r`Khí nhận nhiệt lượng nên $Q = +250\ \mathrm{J}$.`,
-        r`Khí thực hiện công (không phải nhận công) nên $A = -90\ \mathrm{J}$.`,
-        r`$\Delta U = -90 + 250 = 160\ \mathrm{J}$. Đáp án: 160.`,
+        r`Khí bị nén, tức là nhận công, nên $A = +250\ \mathrm{J}$.`,
+        r`Khí truyền nhiệt ra ngoài (không phải nhận nhiệt) nên $Q = -90\ \mathrm{J}$.`,
+        r`$\Delta U = 250 - 90 = 160\ \mathrm{J}$. Đáp án: 160.`,
       ],
     },
     {
@@ -473,15 +476,13 @@ export default {
       ],
     },
     {
-      q: r`Một bình thép dung tích $10$ lít chứa khí oxygen ở áp suất $150 \cdot 10^5\ \mathrm{Pa}$ và nhiệt độ $27\,^\circ\mathrm{C}$. Sau một thời gian sử dụng, áp suất trong bình còn $90 \cdot 10^5\ \mathrm{Pa}$ và nhiệt độ là $17\,^\circ\mathrm{C}$. Coi oxygen là khí lí tưởng, có khối lượng mol $32\ \mathrm{g/mol}$; lấy $R = 8{,}31\ \mathrm{J/(mol \cdot K)}$ và $T = t + 273$. Khối lượng oxygen đã dùng là bao nhiêu kilôgam? Làm tròn kết quả đến hàng phần trăm.`,
-      answer: "0,73",
+      q: r`Buổi sáng, không khí trong một lốp xe ô tô có áp suất $3{,}0 \cdot 10^5\ \mathrm{Pa}$, nhiệt độ $22\,^\circ\mathrm{C}$ và thể tích $30{,}0$ lít. Sau khi xe chạy đường dài, không khí trong lốp nóng lên đến $57\,^\circ\mathrm{C}$ và lốp nở ra, thể tích tăng thành $30{,}6$ lít. Coi không khí trong lốp là khí lí tưởng, lượng khí trong lốp không đổi; lấy $T = t + 273$. Áp suất của không khí trong lốp lúc đó là $x \cdot 10^5\ \mathrm{Pa}$. Tìm $x$, làm tròn đến hàng phần trăm.`,
+      answer: "3,29",
       steps: [
-        r`Đổi đơn vị: $V = 10$ lít $= 0{,}010\ \mathrm{m^3}$; $T_1 = 300\ \mathrm{K}$; $T_2 = 290\ \mathrm{K}$.`,
-        r`Phương trình trạng thái: $pV = nRT$ nên số mol khí trong bình là $n = \dfrac{pV}{RT}$.`,
-        r`Lúc đầu: $n_1 = \dfrac{150 \cdot 10^5 \cdot 0{,}010}{8{,}31 \cdot 300} \approx 60{,}17\ \mathrm{mol}$.`,
-        r`Lúc sau: $n_2 = \dfrac{90 \cdot 10^5 \cdot 0{,}010}{8{,}31 \cdot 290} \approx 37{,}35\ \mathrm{mol}$.`,
-        r`Số mol đã dùng: $n_1 - n_2 \approx 22{,}82\ \mathrm{mol}$.`,
-        r`Khối lượng đã dùng: $m = 22{,}82 \cdot 32 \approx 730\ \mathrm{g} = 0{,}73\ \mathrm{kg}$. Đáp án: 0,73.`,
+        r`Đổi nhiệt độ: $T_1 = 22 + 273 = 295\ \mathrm{K}$; $T_2 = 57 + 273 = 330\ \mathrm{K}$.`,
+        r`Lượng khí không đổi, cả ba thông số đều thay đổi nên dùng phương trình trạng thái: $\dfrac{p_1 V_1}{T_1} = \dfrac{p_2 V_2}{T_2}$.`,
+        r`$p_2 = p_1 \cdot \dfrac{V_1}{V_2} \cdot \dfrac{T_2}{T_1} = 3{,}0 \cdot 10^5 \cdot \dfrac{30{,}0}{30{,}6} \cdot \dfrac{330}{295}$ (hai thể tích cùng đơn vị lít nên không cần đổi).`,
+        r`$p_2 \approx 3{,}29 \cdot 10^5\ \mathrm{Pa}$. Đáp án: 3,29.`,
       ],
     },
     {
@@ -495,15 +496,15 @@ export default {
       ],
     },
     {
-      q: r`Xét phản ứng tổng hợp hạt nhân $^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n}$. Khối lượng của các hạt $^{2}_{1}\mathrm{H}$, $^{3}_{1}\mathrm{H}$, $^{4}_{2}\mathrm{He}$ và neutron lần lượt là $2{,}01410\ \mathrm{amu}$; $3{,}01605\ \mathrm{amu}$; $4{,}00260\ \mathrm{amu}$ và $1{,}00867\ \mathrm{amu}$. Cho $1\ \mathrm{amu} = 931{,}5\ \mathrm{MeV}/c^2$; $1\ \mathrm{MeV} = 1{,}6 \cdot 10^{-13}\ \mathrm{J}$; $N_A = 6{,}02 \cdot 10^{23}\ \mathrm{mol^{-1}}$. Năng lượng toả ra khi có $2{,}0\ \mathrm{mol}$ hạt nhân $^{4}_{2}\mathrm{He}$ được tạo thành là $x \cdot 10^{12}\ \mathrm{J}$. Tìm $x$, làm tròn đến hàng phần mười.`,
+      q: r`Xét phản ứng tổng hợp hạt nhân $^{2}_{1}\mathrm{H} + {}^{3}_{1}\mathrm{H} \rightarrow {}^{4}_{2}\mathrm{He} + {}^{1}_{0}\mathrm{n}$. Khối lượng của các hạt nhân $^{2}_{1}\mathrm{H}$, $^{3}_{1}\mathrm{H}$, $^{4}_{2}\mathrm{He}$ và của neutron lần lượt là $2{,}01355\ \mathrm{amu}$; $3{,}01550\ \mathrm{amu}$; $4{,}00151\ \mathrm{amu}$ và $1{,}00867\ \mathrm{amu}$. Cho $1\ \mathrm{amu} = 931{,}5\ \mathrm{MeV}/c^2$; $1\ \mathrm{MeV} = 1{,}6 \cdot 10^{-13}\ \mathrm{J}$; $N_A = 6{,}02 \cdot 10^{23}\ \mathrm{mol^{-1}}$. Năng lượng toả ra khi có $2{,}0\ \mathrm{mol}$ hạt nhân $^{4}_{2}\mathrm{He}$ được tạo thành là $x \cdot 10^{12}\ \mathrm{J}$. Tìm $x$, làm tròn đến hàng phần mười.`,
       answer: "3,4",
       steps: [
-        r`Tổng khối lượng trước phản ứng: $2{,}01410 + 3{,}01605 = 5{,}03015\ \mathrm{amu}$.`,
-        r`Tổng khối lượng sau phản ứng: $4{,}00260 + 1{,}00867 = 5{,}01127\ \mathrm{amu}$.`,
-        r`Độ hụt khối lượng: $\Delta m = 5{,}03015 - 5{,}01127 = 0{,}01888\ \mathrm{amu}$.`,
-        r`Năng lượng toả ra của một phản ứng: $\Delta E = 0{,}01888 \cdot 931{,}5 \approx 17{,}59\ \mathrm{MeV}$.`,
+        r`Tổng khối lượng trước phản ứng: $2{,}01355 + 3{,}01550 = 5{,}02905\ \mathrm{amu}$.`,
+        r`Tổng khối lượng sau phản ứng: $4{,}00151 + 1{,}00867 = 5{,}01018\ \mathrm{amu}$.`,
+        r`Độ hụt khối lượng: $\Delta m = 5{,}02905 - 5{,}01018 = 0{,}01887\ \mathrm{amu}$.`,
+        r`Năng lượng toả ra của một phản ứng: $\Delta E = 0{,}01887 \cdot 931{,}5 \approx 17{,}58\ \mathrm{MeV}$.`,
         r`Mỗi phản ứng tạo ra một hạt nhân heli, nên số phản ứng là $N = 2{,}0 \cdot 6{,}02 \cdot 10^{23} = 1{,}204 \cdot 10^{24}$.`,
-        r`Năng lượng toả ra: $E = N \cdot \Delta E = 1{,}204 \cdot 10^{24} \cdot 17{,}59 \cdot 1{,}6 \cdot 10^{-13} \approx 3{,}39 \cdot 10^{12}\ \mathrm{J}$.`,
+        r`Năng lượng toả ra: $E = N \cdot \Delta E = 1{,}204 \cdot 10^{24} \cdot 17{,}58 \cdot 1{,}6 \cdot 10^{-13} \approx 3{,}39 \cdot 10^{12}\ \mathrm{J}$.`,
         r`Vậy $x \approx 3{,}4$. Đáp án: 3,4.`,
       ],
     },
