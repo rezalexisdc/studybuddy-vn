@@ -133,7 +133,7 @@ export default {
     },
     {
       type: "text",
-      text: r`Câu dễ nhớ: "cos đối, sin bù, phụ chéo, hơn kém $\pi$ tan và cot". Nghĩa là: hai góc đối nhau thì cos bằng nhau; hai góc bù nhau thì sin bằng nhau; hai góc phụ nhau thì sin góc này bằng cos góc kia; hai góc hơn kém $\pi$ thì tan bằng nhau, cot bằng nhau. Các giá trị còn lại đổi dấu.`,
+      text: r`Câu dễ nhớ: "cos đối, sin bù, phụ chéo, hơn kém $\pi$ tan và cot". Nghĩa là: hai góc đối nhau thì cos bằng nhau; hai góc bù nhau thì sin bằng nhau; hai góc phụ nhau thì sin góc này bằng cos góc kia; hai góc hơn kém $\pi$ thì tan bằng nhau, cot bằng nhau. Với góc đối, góc bù và góc hơn kém $\pi$, các giá trị còn lại đổi dấu.`,
     },
     {
       type: "example",

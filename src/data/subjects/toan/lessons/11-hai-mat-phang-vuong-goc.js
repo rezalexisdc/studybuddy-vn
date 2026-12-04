@@ -86,7 +86,7 @@ export default {
         r`Tìm cạnh của góc nhị diện (giao tuyến của hai mặt).`,
         r`Từ chân đường cao của hình chóp, kẻ đường vuông góc với cạnh đó tại $K$.`,
         r`Nối đỉnh $S$ với $K$. Cạnh nhị diện vuông góc với cả đường cao và đoạn vừa kẻ, nên cũng vuông góc với $SK$.`,
-        r`Góc phẳng nhị diện là góc tại $K$. Tính nó bằng $\tan$ trong tam giác vuông: $\tan = \dfrac{\text{đường cao}}{\text{đoạn vừa kẻ}}$.`,
+        r`Góc phẳng nhị diện là góc tại $K$. Tính nó bằng $\tan$ trong tam giác vuông: $\tan$ của góc bằng đường cao chia cho đoạn vừa kẻ.`,
       ],
     },
     {

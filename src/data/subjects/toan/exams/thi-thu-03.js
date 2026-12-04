@@ -304,7 +304,7 @@ export default {
     {
       q: r`Một trường THPT khảo sát $200$ học sinh lớp 12 về việc có đăng kí dự kì thi đánh giá năng lực hay không. Kết quả được cho trong bảng dưới. Chọn ngẫu nhiên một học sinh trong số $200$ học sinh này.`,
       table: {
-        head: ["", "Có đăng kí", "Không đăng kí"],
+        head: ["Giới tính", "Có đăng kí", "Không đăng kí"],
         rows: [["Nam", "48", "32"], ["Nữ", "84", "36"]],
       },
       statements: [

@@ -11,10 +11,10 @@ const innerArch = (x) => Math.max(4 - x ** 2, 0);
 export default {
   part1: [
     {
-      q: r`Họ nguyên hàm của hàm số $f(x) = 2^x$ là`,
-      options: [r`$2^x \ln 2 + C$`, r`$\dfrac{2^x}{\ln 2} + C$`, r`$\dfrac{2^{x + 1}}{x + 1} + C$`, r`$x \cdot 2^{x - 1} + C$`],
+      q: r`Họ nguyên hàm của hàm số $f(x) = e^{2x}$ là`,
+      options: [r`$2e^{2x} + C$`, r`$\dfrac{e^{2x}}{2} + C$`, r`$\dfrac{e^{2x + 1}}{2x + 1} + C$`, r`$e^{2x} + C$`],
       answer: 1,
-      explain: r`Với $a > 0$, $a \ne 1$: $\displaystyle\int a^x\,dx = \dfrac{a^x}{\ln a} + C$. Thay $a = 2$ được $\dfrac{2^x}{\ln 2} + C$. (Còn $2^x \ln 2$ là đạo hàm của $2^x$.)`,
+      explain: r`Với $k \ne 0$: $\displaystyle\int e^{kx}\,dx = \dfrac{e^{kx}}{k} + C$. Thay $k = 2$ được $\dfrac{e^{2x}}{2} + C$. Kiểm tra lại: $\left(\dfrac{e^{2x}}{2}\right)' = \dfrac{2e^{2x}}{2} = e^{2x}$. (Còn $2e^{2x}$ là đạo hàm của $e^{2x}$.)`,
     },
     {
       q: r`Cho hàm số bậc ba $y = f(x)$ có đồ thị như hình bên. Số nghiệm thực của phương trình $f(x) = 2$ là`,
@@ -45,14 +45,14 @@ export default {
       explain: r`$f'(x) > 0$ trên khoảng $(0; 2)$ nên hàm số đồng biến trên $(0; 2)$. Chú ý $(-3; 1)$ là khoảng giá trị của $f(x)$, không phải của $x$.`,
     },
     {
-      q: r`Giá trị nhỏ nhất của hàm số $y = x + \dfrac{4}{x}$ trên đoạn $[1; 4]$ bằng`,
-      options: [r`$5$`, r`$2$`, r`$4$`, r`$3$`],
+      q: r`Giá trị nhỏ nhất của hàm số $y = x^3 - 3x + 2$ trên đoạn $[0; 2]$ bằng`,
+      options: [r`$2$`, r`$4$`, r`$0$`, r`$-1$`],
       answer: 2,
       steps: [
-        r`$y' = 1 - \dfrac{4}{x^2}$.`,
-        r`Trên $[1; 4]$: $y' = 0 \Leftrightarrow x^2 = 4 \Leftrightarrow x = 2$.`,
-        r`$y(1) = 5$, $y(2) = 4$, $y(4) = 5$.`,
-        r`Giá trị nhỏ nhất bằng $4$, đạt tại $x = 2$.`,
+        r`$y' = 3x^2 - 3$.`,
+        r`Trên $[0; 2]$: $y' = 0 \Leftrightarrow x^2 = 1 \Leftrightarrow x = 1$ (loại $x = -1$).`,
+        r`$y(0) = 2$, $y(1) = 0$, $y(2) = 4$.`,
+        r`Giá trị nhỏ nhất bằng $0$, đạt tại $x = 1$.`,
       ],
     },
     {
@@ -62,13 +62,13 @@ export default {
       explain: r`Quy tắc đạo hàm của tích: $(uv)' = u'v + uv'$ với $u = x$, $v = \sin x$. Ta được $y' = 1 \cdot \sin x + x \cdot \cos x$.`,
     },
     {
-      q: r`Tập nghiệm của bất phương trình $\left(\dfrac{1}{3}\right)^x \ge 9$ là`,
-      options: [r`$[-2; +\infty)$`, r`$(-\infty; 2]$`, r`$[2; +\infty)$`, r`$(-\infty; -2]$`],
+      q: r`Tập nghiệm của bất phương trình $2^{x - 1} \le 8$ là`,
+      options: [r`$[4; +\infty)$`, r`$(-\infty; 3]$`, r`$[3; +\infty)$`, r`$(-\infty; 4]$`],
       answer: 3,
       steps: [
-        r`Viết $9 = \left(\dfrac{1}{3}\right)^{-2}$, bất phương trình thành $\left(\dfrac{1}{3}\right)^x \ge \left(\dfrac{1}{3}\right)^{-2}$.`,
-        r`Cơ số $\dfrac{1}{3} < 1$ nên bất phương trình đổi chiều: $x \le -2$.`,
-        r`Tập nghiệm là $(-\infty; -2]$.`,
+        r`Viết $8 = 2^3$, bất phương trình thành $2^{x - 1} \le 2^3$.`,
+        r`Cơ số $2 > 1$ nên giữ nguyên chiều: $x - 1 \le 3 \Leftrightarrow x \le 4$.`,
+        r`Tập nghiệm là $(-\infty; 4]$.`,
       ],
     },
     {
