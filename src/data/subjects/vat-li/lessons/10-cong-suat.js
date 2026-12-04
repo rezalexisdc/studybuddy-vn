@@ -106,7 +106,7 @@ export default {
           steps: [
             r`Đổi $t = 10\ \text{phút} = 600\ \mathrm{s}$.`,
             r`$A = Pt = 3000 \cdot 600 = 1\,800\,000\ \mathrm{J} = 1800\ \mathrm{kJ}$.`,
-            r`$18\ \mathrm{kJ}$ là kết quả khi để $t = 6$ hoặc quên đổi đơn vị. Phát biểu sai.`,
+            r`$1800\ \mathrm{kJ} \ne 18\ \mathrm{kJ}$. Phát biểu sai.`,
           ],
         },
         {
