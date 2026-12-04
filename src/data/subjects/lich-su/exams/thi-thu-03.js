@@ -256,7 +256,7 @@ export default {
 
   part2: [
     {
-      q: "Đọc đoạn tư liệu sau: “Ngày 31-12-2015, Cộng đồng ASEAN chính thức ra đời với ba trụ cột: Chính trị - An ninh, Kinh tế, Văn hoá - Xã hội. Đây là bước tiến mới, nhưng chưa phải là đích cuối cùng. Trình độ phát triển của các nước thành viên còn chênh lệch lớn; chế độ chính trị, văn hoá rất đa dạng. Khu vực còn chịu sức ép từ cạnh tranh giữa các nước lớn, tranh chấp ở Biển Đông, biến đổi khí hậu. Cách ra quyết định bằng đồng thuận giúp mọi thành viên có tiếng nói ngang nhau, song có lúc làm ASEAN phản ứng chậm. Năm 2025, các nhà lãnh đạo ASEAN thông qua Tầm nhìn Cộng đồng ASEAN 2045, hướng tới một khu vực tự cường, năng động, lấy người dân làm trung tâm.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Ngày 31-12-2015, Cộng đồng ASEAN ra đời với ba trụ cột: Chính trị - An ninh, Kinh tế, Văn hoá - Xã hội. Đây là bước tiến mới, nhưng chưa phải là đích cuối cùng. Trình độ phát triển của các nước thành viên còn chênh lệch; chế độ chính trị, văn hoá đa dạng. Khu vực còn chịu sức ép từ cạnh tranh giữa các nước lớn, tranh chấp ở Biển Đông, biến đổi khí hậu. Cách ra quyết định bằng đồng thuận giúp mọi thành viên có tiếng nói ngang nhau, song có lúc làm ASEAN phản ứng chậm. Năm 2025, các nhà lãnh đạo ASEAN thông qua Tầm nhìn Cộng đồng ASEAN 2045, hướng tới một khu vực tự cường, lấy người dân làm trung tâm.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Cộng đồng ASEAN được xây dựng trên ba trụ cột.",

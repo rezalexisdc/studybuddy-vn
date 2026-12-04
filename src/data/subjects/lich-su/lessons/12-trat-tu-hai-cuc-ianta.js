@@ -32,7 +32,7 @@ export default {
         rows: [
           ["Châu Âu", "Đông Đức, Đông Béc-lin, các nước Đông Âu", "Tây Đức, Tây Béc-lin, các nước Tây Âu"],
           ["Châu Á", "Bắc Triều Tiên (phía bắc vĩ tuyến 38)", "Nhật Bản, Nam Triều Tiên (phía nam vĩ tuyến 38)"],
-          ["Vùng còn lại của châu Á", "Không thuộc phạm vi của Liên Xô", "Đông Nam Á, Nam Á, Tây Á vẫn thuộc phạm vi ảnh hưởng của các nước phương Tây"],
+          ["Vùng còn lại của châu Á", "Giữ nguyên trạng Mông Cổ", "Đông Nam Á, Nam Á, Tây Á vẫn thuộc phạm vi ảnh hưởng của các nước phương Tây"],
         ],
       },
     },
