@@ -22,3 +22,10 @@ The optional "chuyên đề học tập" (3 per grade) are not included.
 - A lesson block cannot show a figure next to a `text` block or a figure inside a `key` block; we use separate
   `figure` blocks. Fine as is.
 - Lesson pages have no "related practice test question" links; examPrep stages only link lessons.
+
+## Progress and review log
+- All files from the earlier "work in progress" commits (mock tests 2-3, grade 12 lessons) were rechecked on
+  4 Dec 2026 with separate scripts: no key errors, small wording fixes only.
+- Commit 75f269e ("work in progress snapshot, grade 11 chapter 2") holds the finished chapter 2 lessons: their
+  numbers were recomputed by a separate script and their figures checked rendered after that commit. They are
+  reviewed, despite the commit message.
