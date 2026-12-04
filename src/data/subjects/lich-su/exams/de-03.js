@@ -298,7 +298,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Sau Cách mạng tháng Tám, Chính phủ Việt Nam Dân chủ Cộng hoà đã nhiều lần nhân nhượng để giữ hoà bình. Nhưng thực dân Pháp ngày càng lấn tới, và ngày 18-12-1946 gửi tối hậu thư đòi quyền kiểm soát Hà Nội. Đêm 19-12-1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Người khẳng định dân tộc Việt Nam thà hi sinh tất cả chứ không chịu mất nước, không chịu làm nô lệ. Người kêu gọi mọi người Việt Nam, không phân biệt già trẻ, gái trai, tôn giáo, đảng phái, dân tộc, đều đứng lên đánh thực dân Pháp, ai có gì thì dùng nấy làm vũ khí: súng, gươm, cuốc, thuổng, gậy gộc.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Sau Cách mạng tháng Tám, Chính phủ Việt Nam Dân chủ Cộng hoà đã nhiều lần nhân nhượng để giữ hoà bình. Nhưng thực dân Pháp ngày càng lấn tới, và ngày 18-12-1946 gửi tối hậu thư đòi để quân Pháp giữ gìn trật tự ở Hà Nội. Đêm 19-12-1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Người khẳng định dân tộc Việt Nam thà hi sinh tất cả chứ không chịu mất nước, không chịu làm nô lệ. Người kêu gọi mọi người Việt Nam, không phân biệt già trẻ, gái trai, tôn giáo, đảng phái, dân tộc, đều đứng lên đánh thực dân Pháp, ai có gì thì dùng nấy làm vũ khí: súng, gươm, cuốc, thuổng, gậy gộc.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, Lời kêu gọi toàn quốc kháng chiến hiệu triệu mọi người Việt Nam, không phân biệt tuổi tác, tôn giáo, đảng phái, cùng đứng lên đánh thực dân Pháp.",

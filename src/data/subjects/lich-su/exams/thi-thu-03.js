@@ -256,7 +256,7 @@ export default {
 
   part2: [
     {
-      q: "Đọc đoạn tư liệu sau: “Ngày 31-12-2015, Cộng đồng ASEAN chính thức ra đời với ba trụ cột: Chính trị - An ninh, Kinh tế, Văn hoá - Xã hội. Đây là bước phát triển mới của hợp tác khu vực, nhưng chưa phải là đích cuối cùng. Trình độ phát triển của các nước thành viên còn chênh lệch lớn; chế độ chính trị, tôn giáo, văn hoá rất đa dạng. Khu vực còn chịu sức ép từ cạnh tranh giữa các nước lớn, tranh chấp ở Biển Đông, biến đổi khí hậu, dịch bệnh. Cách ra quyết định bằng đồng thuận giúp mọi thành viên có tiếng nói ngang nhau, song có lúc làm ASEAN phản ứng chậm. Năm 2025, các nhà lãnh đạo ASEAN thông qua Tầm nhìn Cộng đồng ASEAN 2045, hướng tới một khu vực tự cường, năng động, lấy người dân làm trung tâm.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Ngày 31-12-2015, Cộng đồng ASEAN chính thức ra đời với ba trụ cột: Chính trị - An ninh, Kinh tế, Văn hoá - Xã hội. Đây là bước tiến mới, nhưng chưa phải là đích cuối cùng. Trình độ phát triển của các nước thành viên còn chênh lệch lớn; chế độ chính trị, văn hoá rất đa dạng. Khu vực còn chịu sức ép từ cạnh tranh giữa các nước lớn, tranh chấp ở Biển Đông, biến đổi khí hậu. Cách ra quyết định bằng đồng thuận giúp mọi thành viên có tiếng nói ngang nhau, song có lúc làm ASEAN phản ứng chậm. Năm 2025, các nhà lãnh đạo ASEAN thông qua Tầm nhìn Cộng đồng ASEAN 2045, hướng tới một khu vực tự cường, năng động, lấy người dân làm trung tâm.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Cộng đồng ASEAN được xây dựng trên ba trụ cột.",
@@ -271,7 +271,7 @@ export default {
         {
           text: "Các thách thức đối với Cộng đồng ASEAN nêu trong tư liệu đều đến từ bên ngoài khu vực Đông Nam Á.",
           answer: false,
-          explain: "Chênh lệch trình độ phát triển, sự đa dạng về chế độ chính trị, tôn giáo, văn hoá là thách thức từ bên trong ASEAN. Cạnh tranh giữa các nước lớn mới là sức ép từ bên ngoài.",
+          explain: "Chênh lệch trình độ phát triển, sự đa dạng về chế độ chính trị, văn hoá là thách thức từ bên trong ASEAN. Cạnh tranh giữa các nước lớn mới là sức ép từ bên ngoài.",
         },
         {
           text: "Từ tư liệu có thể thấy nguyên tắc đồng thuận có hai mặt: bảo đảm bình đẳng giữa các nước thành viên nhưng có thể làm giảm hiệu quả hành động chung của ASEAN.",
@@ -331,7 +331,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Biển Đông có vị trí chiến lược về giao thông, kinh tế và quốc phòng đối với Việt Nam. Nhà nước Việt Nam khẳng định chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa trên cơ sở các bằng chứng lịch sử và pháp lí. Năm 1994, Việt Nam phê chuẩn Công ước Liên hợp quốc về Luật Biển năm 1982; năm 2012, Quốc hội thông qua Luật Biển Việt Nam. Việt Nam chủ trương giải quyết các tranh chấp trên biển bằng biện pháp hoà bình, phù hợp với luật pháp quốc tế, cùng ASEAN và Trung Quốc thực hiện Tuyên bố về ứng xử của các bên ở Biển Đông (2002). Song song với đó là phát triển kinh tế biển, hỗ trợ ngư dân bám biển và xây dựng lực lượng bảo vệ biển, đảo vững mạnh.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Biển Đông có vị trí chiến lược đối với Việt Nam. Nhà nước Việt Nam khẳng định chủ quyền đối với hai quần đảo Hoàng Sa và Trường Sa. Năm 1994, Việt Nam phê chuẩn Công ước Liên hợp quốc về Luật Biển năm 1982; năm 2012, Quốc hội thông qua Luật Biển Việt Nam. Việt Nam chủ trương giải quyết các tranh chấp trên biển bằng biện pháp hoà bình, phù hợp với luật pháp quốc tế, cùng ASEAN và Trung Quốc thực hiện Tuyên bố về ứng xử của các bên ở Biển Đông (2002). Song song với đó là phát triển kinh tế biển, hỗ trợ ngư dân bám biển và xây dựng lực lượng bảo vệ biển, đảo vững mạnh.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, Luật Biển Việt Nam được Quốc hội thông qua năm 1994.",
