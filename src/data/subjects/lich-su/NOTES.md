@@ -12,11 +12,12 @@ Written in session `claude/content-lich-su`, December 2026.
   true/false each, mostly grade 12 with 3 grade 11 questions per test. All passages are written by StudyBuddy
   (marked "Tư liệu do StudyBuddy biên soạn"); only a few short, verified quotations of Hồ Chí Minh appear.
 - `lessons/`: all 54 lessons, each with goals, explanation, tables, one worked example and 4-6 practice questions.
+  Every lesson and test has been through an independent review.
 
 ## How the content was checked
 Every test and lesson was written by one agent and then checked by a second one that answered every question
 before looking at the key and re-checked dates and names by web search. No answer key was found wrong in the
-six tests or the grade 12 lessons; reviewers made wording and date fixes.
+six tests or the 54 lessons; reviewers made wording and date fixes.
 Limits: the textbook pages themselves could not be opened from the session (vietjack.com and loigiaihay.com were
 not reachable), so checks rely on search results from news, government and study sites plus model knowledge.
 A teacher's read-through against the textbook in use would still be worth doing.

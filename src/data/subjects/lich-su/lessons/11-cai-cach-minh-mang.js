@@ -70,7 +70,7 @@ export default {
     {
       type: "list",
       items: [
-        "Tổng đốc thường phụ trách hai, ba tỉnh; Tuần phủ đứng đầu một tỉnh. Giúp việc có Bố chánh (thuế khoá, hộ khẩu), Án sát (xét xử, trật tự) và Lãnh binh (quân sự).",
+        "Tổng đốc đứng đầu một tỉnh lớn và kiêm quản thêm tỉnh bên cạnh; Tuần phủ đứng đầu một tỉnh. Giúp việc có Bố chánh (thuế khoá, hộ khẩu), Án sát (xét xử, trật tự) và Lãnh binh (quân sự).",
         "Dưới tỉnh là phủ, huyện (miền núi là châu), tổng và xã.",
         "Ở vùng dân tộc thiểu số, triều đình bãi bỏ quyền cai trị cha truyền con nối của các tù trưởng địa phương và cử quan lại của triều đình đến cai trị (gọi là lưu quan).",
       ],
