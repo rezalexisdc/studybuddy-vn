@@ -35,7 +35,13 @@ are things the shared pages could do better, plus one thing this folder adds.
 8. **Road map and exam stages.** `examPrep.stages[].lessons` only links lessons; a stage cannot point at a
    specific test ("làm đề luyện số 2 sau chặng này"). A `tests: ["de-02"]` field would make the path to the
    exam more concrete.
-9. **Progress** is per device (localStorage), as CLAUDE.md says; nothing needed from Toán.
+9. **Helpers inside `lessons/`.** Every `.js` file in `lessons/` is loaded as a lesson, so a helper shared by
+   several lessons (the vector `arrow()`, the 3D projection `fig()`) is copied into each file that needs it.
+   `figures.js` sits next to `lessons/` for that reason.
+10. **Probability trees with word labels.** `tree()` in `figures.js` draws the middle labels over the branch
+   lines when they are words ("Trúng"/"Trượt"); `11-cong-thuc-nhan-xac-suat` shrinks them with a `.replace()`.
+   Fine for now; a font-size option in `tree()` would be cleaner.
+11. **Progress** is per device (localStorage), as CLAUDE.md says; nothing needed from Toán.
 
 ## Content decisions worth knowing
 - The road map follows the 2018 programme's content, in the order most schools teach it. The three textbook
