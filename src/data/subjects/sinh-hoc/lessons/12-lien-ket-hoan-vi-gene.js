@@ -15,8 +15,8 @@ const crossover = `<svg viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg"
 </g>
 <path d="M60 64 C80 72, 80 80, 100 88" fill="none" stroke-width="1.5" stroke-dasharray="4 3"/>
 <path d="M60 88 C80 80, 80 72, 100 64" fill="none" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="80" y="160" stroke="none" text-anchor="middle" font-size="12">Trao đổi chéo giữa 2 chromatid</text>
-<text x="80" y="176" stroke="none" text-anchor="middle" font-size="12">không chị em, nằm giữa A và B</text>
+<text x="92" y="160" stroke="none" text-anchor="middle" font-size="11">Trao đổi chéo giữa 2 chromatid</text>
+<text x="92" y="176" stroke="none" text-anchor="middle" font-size="11">không chị em, nằm giữa A và B</text>
 <g stroke-width="5" stroke-linecap="round">
 <line x1="220" y1="40" x2="320" y2="40"/>
 <line x1="220" y1="70" x2="270" y2="70"/>

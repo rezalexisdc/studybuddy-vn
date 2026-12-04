@@ -1,19 +1,18 @@
 // Sinh học 12, chương 2 (Di truyền nhiễm sắc thể): Di truyền gene ngoài nhân.
 const r = String.raw;
 
-const zygote = `<svg viewBox="0 0 360 170" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12" fill="currentColor" stroke="currentColor">
+const zygote = `<svg viewBox="0 0 390 175" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12" fill="currentColor" stroke="currentColor">
 <g fill="none" stroke-width="1.3">
 <circle cx="70" cy="80" r="52"/><circle cx="70" cy="80" r="16"/>
-<ellipse cx="160" cy="80" rx="12" ry="7"/><path d="M172 80 q20 -10 40 0 q20 10 30 0"/>
-<circle cx="290" cy="80" r="56"/><circle cx="290" cy="80" r="17"/>
+<ellipse cx="150" cy="80" rx="12" ry="7"/><path d="M162 80 q15 -10 30 0 q15 10 30 0"/>
+<circle cx="330" cy="80" r="52"/><circle cx="330" cy="80" r="17"/>
 </g>
 <g stroke-width="1"><ellipse cx="45" cy="55" rx="8" ry="4"/><ellipse cx="95" cy="60" rx="8" ry="4"/><ellipse cx="50" cy="108" rx="8" ry="4"/><ellipse cx="98" cy="104" rx="8" ry="4"/>
-<ellipse cx="260" cy="52" rx="8" ry="4"/><ellipse cx="322" cy="58" rx="8" ry="4"/><ellipse cx="262" cy="112" rx="8" ry="4"/><ellipse cx="320" cy="108" rx="8" ry="4"/></g>
+<ellipse cx="303" cy="55" rx="8" ry="4"/><ellipse cx="358" cy="58" rx="8" ry="4"/><ellipse cx="305" cy="106" rx="8" ry="4"/><ellipse cx="356" cy="104" rx="8" ry="4"/></g>
 <g stroke="none" text-anchor="middle">
-<text x="70" y="84">nhân</text><text x="70" y="150">Trứng: nhân + nhiều ti thể</text>
-<text x="190" y="62">Tinh trùng</text><text x="190" y="110" font-size="11">gần như chỉ góp nhân</text>
-<text x="290" y="84">nhân</text><text x="290" y="156">Hợp tử: ti thể từ mẹ</text>
-<text x="226" y="84" font-size="16">→</text>
+<text x="70" y="84">nhân</text><text x="70" y="150">Trứng: nhân</text><text x="70" y="165">và nhiều ti thể</text>
+<text x="190" y="62">Tinh trùng</text><text x="190" y="104" font-size="11">gần như</text><text x="190" y="118" font-size="11">chỉ góp nhân</text>
+<text x="330" y="84">nhân</text><text x="330" y="150">Hợp tử:</text><text x="330" y="165">ti thể từ mẹ</text>
 </g>
 </svg>`;
 
