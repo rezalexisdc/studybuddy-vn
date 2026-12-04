@@ -1,5 +1,5 @@
 // Đề luyện thi tốt nghiệp THPT môn Toán, số 1. Câu hỏi do StudyBuddy tự soạn theo cấu trúc đề từ năm 2025.
-// Cách viết một đề: xem src/data/exams/index.js.
+// Cách viết một đề: xem src/data/README.md.
 const r = String.raw;
 
 export default {
@@ -195,7 +195,13 @@ export default {
     {
       q: r`Từ một tấm bìa hình vuông cạnh $12$ cm, bạn Lan cắt bỏ ở bốn góc bốn hình vuông bằng nhau rồi gấp lên thành một chiếc hộp không nắp. Thể tích lớn nhất của chiếc hộp là bao nhiêu centimét khối?`,
       answer: "128",
-      explain: r`Gọi cạnh hình vuông cắt bỏ là $x$ cm ($0 < x < 6$). $V(x) = x(12 - 2x)^2$, $V'(x) = (12 - 2x)(12 - 6x) = 0 \Leftrightarrow x = 2$. Giá trị lớn nhất là $V(2) = 2 \cdot 8^2 = 128$.`,
+      steps: [
+        r`Gọi cạnh hình vuông cắt bỏ là $x$ (cm), điều kiện $0 < x < 6$.`,
+        r`Hộp có đáy là hình vuông cạnh $12 - 2x$ và chiều cao $x$, nên $V(x) = x(12 - 2x)^2$.`,
+        r`Tính đạo hàm: $V'(x) = (12 - 2x)^2 - 4x(12 - 2x) = (12 - 2x)(12 - 6x)$.`,
+        r`Trên $(0; 6)$: $V'(x) = 0 \Leftrightarrow x = 2$. $V'$ đổi dấu từ dương sang âm tại $x = 2$ nên $V$ đạt giá trị lớn nhất tại đó.`,
+        r`$V(2) = 2 \cdot 8^2 = 128$ (cm³).`,
+      ],
     },
     {
       q: r`Một cổng chào có dạng hình parabol, cao $4$ m và hai chân cổng cách nhau $4$ m. Diện tích phần mặt phẳng nằm trong cổng là bao nhiêu mét vuông (làm tròn kết quả đến hàng phần mười)?`,

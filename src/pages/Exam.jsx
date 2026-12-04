@@ -1,19 +1,18 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { subjectBySlug } from "../data/subjects.js";
-import { EXAM_FORMATS, findExam } from "../data/exams/index.js";
-import { answeredMap, formatPoints, scoreExam, shortIsCorrect } from "../utils/examScore.js";
+import { EXAM_FORMATS } from "../data/examFormats.js";
+import { findExam } from "../data/content.js";
+import { answeredMap, formatPoints, scoreExam } from "../utils/examScore.js";
 import { loadAttempt, saveAttempt } from "../utils/examAttempt.js";
-import MathText from "../components/MathText.jsx";
+import Question from "../components/Questions.jsx";
 import NotFound from "./NotFound.jsx";
 import "./Exam.css";
 
-const LETTERS = ["A", "B", "C", "D"];
-const STATEMENT_LETTERS = ["a", "b", "c", "d"];
-const PARTS = [
-  { key: "part1", n: 1, title: "Phần I. Trắc nghiệm nhiều lựa chọn", hint: "Mỗi câu chỉ chọn một phương án." },
-  { key: "part2", n: 2, title: "Phần II. Trắc nghiệm đúng sai", hint: "Với mỗi ý a), b), c), d), chọn Đúng hoặc Sai." },
-  { key: "part3", n: 3, title: "Phần III. Trả lời ngắn", hint: "Điền kết quả là một số, tối đa 4 kí tự (kể cả dấu phẩy và dấu trừ)." },
+const ALL_PARTS = [
+  { key: "part1", n: 1, kind: "choice", title: "Phần I. Trắc nghiệm nhiều lựa chọn", hint: "Mỗi câu chỉ chọn một phương án." },
+  { key: "part2", n: 2, kind: "tf", title: "Phần II. Trắc nghiệm đúng sai", hint: "Với mỗi ý a), b), c), d), chọn Đúng hoặc Sai." },
+  { key: "part3", n: 3, kind: "short", title: "Phần III. Trả lời ngắn", hint: "Điền kết quả là một số, tối đa 4 kí tự (kể cả dấu phẩy và dấu trừ)." },
 ];
 
 const clock = (ms) => {
@@ -41,7 +40,7 @@ export default function Exam() {
     };
   }, [meta]);
 
-  if (!subject || !meta) return <NotFound />;
+  if (!subject || !meta || !EXAM_FORMATS[slug]) return <NotFound />;
   const exam = loaded?.meta === meta ? loaded.exam : null;
 
   return (
@@ -59,11 +58,15 @@ export default function Exam() {
 }
 
 function ExamRunner({ subject, meta, exam, format }) {
+  // A mock test ("thi thử") is timed and marked at the end. A practice test ("đề luyện") has no clock and
+  // lets the student check any question as they go.
+  const timed = meta.kind === "mock";
   const duration = format.minutes * 60 * 1000;
+  const PARTS = ALL_PARTS.filter((p) => format[p.key]);
   const [attempt, setAttempt] = useState(() => {
     const saved = loadAttempt(subject.slug, meta.id);
     // Time ran out while the page was closed: hand it in at the deadline.
-    if (saved && !saved.submittedAt && Date.now() - saved.startedAt >= duration) {
+    if (timed && saved && !saved.submittedAt && Date.now() - saved.startedAt >= duration) {
       return { ...saved, submittedAt: saved.startedAt + duration };
     }
     return saved;
@@ -73,7 +76,7 @@ function ExamRunner({ subject, meta, exam, format }) {
   // The question list starts open where it sits beside the questions (desktop), closed on a phone.
   const [navOpen, setNavOpen] = useState(() => window.matchMedia("(min-width: 1000px)").matches);
 
-  const doing = Boolean(attempt && !attempt.submittedAt);
+  const doing = Boolean(timed && attempt && !attempt.submittedAt);
   const startedAt = attempt?.startedAt;
 
   useEffect(() => {
@@ -105,11 +108,12 @@ function ExamRunner({ subject, meta, exam, format }) {
     setAttempt((a) => ({ ...a, submittedAt: Date.now() }));
     window.scrollTo(0, 0);
   };
+  const reveal = (key) => setAttempt((a) => ({ ...a, revealed: { ...a.revealed, [key]: true } }));
   const setAnswer = (key, value) => setAttempt((a) => ({ ...a, answers: { ...a.answers, [key]: value } }));
 
   const answers = useMemo(() => attempt?.answers ?? {}, [attempt]);
   const answered = useMemo(() => answeredMap(exam, answers), [exam, answers]);
-  const total = format.part1.count + format.part2.count + format.part3.count;
+  const total = PARTS.reduce((sum, p) => sum + format[p.key].count, 0);
 
   if (!attempt) {
     return (
@@ -119,8 +123,10 @@ function ExamRunner({ subject, meta, exam, format }) {
           <span className="exam-subject"> môn {subject.vi}</span>
         </h1>
         <p>
-          Đề soạn theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025. Bạn có {format.minutes} phút cho {total}{" "}
-          câu, thang điểm 10. Hết giờ, bài sẽ tự nộp.
+          Đề soạn theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025, gồm {total} câu, thang điểm 10.{" "}
+          {timed
+            ? `Đây là đề thi thử: bạn có ${format.minutes} phút, hết giờ bài sẽ tự nộp, nộp xong mới xem được đáp án.`
+            : `Đây là đề luyện: không tính giờ (đề thi thật làm trong ${format.minutes} phút). Làm xong câu nào bạn có thể xem ngay đáp án và lời giải câu đó.`}
         </p>
         <table className="exam-table exam-format">
           <thead>
@@ -134,23 +140,25 @@ function ExamRunner({ subject, meta, exam, format }) {
             <tr>
               <th scope="row">I. Trắc nghiệm nhiều lựa chọn</th>
               <td>{format.part1.count}</td>
-              <td>Mỗi câu đúng được 0,25 điểm.</td>
+              <td>Mỗi câu đúng được {formatPoints(format.part1.each)} điểm.</td>
             </tr>
             <tr>
               <th scope="row">II. Trắc nghiệm đúng sai</th>
               <td>{format.part2.count}</td>
               <td>Mỗi câu có 4 ý. Đúng 1 ý được 0,1 điểm, 2 ý được 0,25 điểm, 3 ý được 0,5 điểm, cả 4 ý được 1 điểm.</td>
             </tr>
-            <tr>
-              <th scope="row">III. Trả lời ngắn</th>
-              <td>{format.part3.count}</td>
-              <td>Mỗi câu đúng được 0,5 điểm.</td>
-            </tr>
+            {format.part3 && (
+              <tr>
+                <th scope="row">III. Trả lời ngắn</th>
+                <td>{format.part3.count}</td>
+                <td>Mỗi câu đúng được {formatPoints(format.part3.each)} điểm.</td>
+              </tr>
+            )}
           </tbody>
         </table>
         <p className="muted">
           Chuẩn bị giấy nháp và máy tính cầm tay. Bài làm được lưu trên máy này, nên lỡ tắt trang bạn vẫn làm tiếp
-          được, nhưng đồng hồ không dừng lại.
+          được{timed ? ", nhưng đồng hồ không dừng lại" : ""}.
         </p>
         <button type="button" className="btn btn-ink exam-start" onClick={start}>
           Bắt đầu làm bài
@@ -177,7 +185,7 @@ function ExamRunner({ subject, meta, exam, format }) {
             <h2>
               Bạn được {formatPoints(score.total)} / 10 điểm
             </h2>
-            <p className="muted">
+            <p className="muted" hidden={!timed}>
               Thời gian làm bài: {Math.max(1, Math.round((attempt.submittedAt - startedAt) / 60000))} phút.
             </p>
             <table className="exam-table">
@@ -207,15 +215,17 @@ function ExamRunner({ subject, meta, exam, format }) {
                     {formatPoints(score.part2.points)} / {score.part2.max}
                   </td>
                 </tr>
-                <tr>
-                  <th scope="row">III. Trả lời ngắn</th>
-                  <td>
-                    Đúng {score.part3.correct.filter(Boolean).length}/{format.part3.count} câu
-                  </td>
-                  <td>
-                    {formatPoints(score.part3.points)} / {score.part3.max}
-                  </td>
-                </tr>
+                {format.part3 && (
+                  <tr>
+                    <th scope="row">III. Trả lời ngắn</th>
+                    <td>
+                      Đúng {score.part3.correct.filter(Boolean).length}/{format.part3.count} câu
+                    </td>
+                    <td>
+                      {formatPoints(score.part3.points)} / {score.part3.max}
+                    </td>
+                  </tr>
+                )}
               </tbody>
             </table>
             <p>Kéo xuống để xem đáp án và lời giải từng câu.</p>
@@ -229,16 +239,19 @@ function ExamRunner({ subject, meta, exam, format }) {
             <ol className="exam-questions">
               {exam[part.key].map((q, i) => (
                 <li key={i} id={`q-${part.n}-${i}`} className="exam-q">
-                  <p className="exam-q-text">
-                    <strong>Câu {i + 1}.</strong> <MathText text={q.q} />
-                  </p>
-                  {q.table && <DataTable table={q.table} />}
-                  {part.n === 1 && (
-                    <ChoiceQuestion q={q} name={`1.${i}`} value={answers[`1.${i}`]} done={done} onChange={setAnswer} />
-                  )}
-                  {part.n === 2 && <TrueFalseQuestion q={q} index={i} answers={answers} done={done} onChange={setAnswer} />}
-                  {part.n === 3 && (
-                    <ShortQuestion q={q} name={`3.${i}`} value={answers[`3.${i}`]} done={done} onChange={setAnswer} />
+                  <Question
+                    q={q}
+                    kind={part.kind}
+                    label={`Câu ${i + 1}.`}
+                    name={`${part.n}.${i}`}
+                    answers={answers}
+                    done={done || Boolean(attempt.revealed?.[`${part.n}.${i}`])}
+                    onChange={setAnswer}
+                  />
+                  {!timed && !done && !attempt.revealed?.[`${part.n}.${i}`] && (
+                    <button type="button" className="btn btn-quiet exam-check" onClick={() => reveal(`${part.n}.${i}`)}>
+                      Xem đáp án câu này
+                    </button>
                   )}
                 </li>
               ))}
@@ -251,6 +264,8 @@ function ExamRunner({ subject, meta, exam, format }) {
         <div className="exam-panel-row">
           {done ? (
             <p className="exam-clock">{formatPoints(score.total)} điểm</p>
+          ) : !timed ? (
+            <p className="exam-clock exam-clock-off">Luyện tập</p>
           ) : (
             <p className="exam-clock" data-low={left < 5 * 60 * 1000 || undefined}>
               <span className="visually-hidden">Thời gian còn lại </span>
@@ -328,155 +343,4 @@ function resultState(correct, format) {
   if (typeof correct === "boolean") return correct ? "right" : "wrong";
   if (correct === format.part2.statements) return "right";
   return correct > 0 ? "partial" : "wrong";
-}
-
-function DataTable({ table }) {
-  return (
-    <div className="exam-table-scroll">
-      <table className="exam-table exam-data">
-        <tbody>
-          {[table.head, ...table.rows].map((row, r) => (
-            <tr key={r}>
-              {row.map((cell, c) =>
-                c === 0 ? (
-                  <th key={c} scope="row">
-                    <MathText text={cell} />
-                  </th>
-                ) : (
-                  <td key={c}>
-                    <MathText text={cell} />
-                  </td>
-                )
-              )}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
-}
-
-function Verdict({ ok, children }) {
-  return (
-    <p className="exam-verdict" data-ok={ok}>
-      <strong>{ok ? "✓ Đúng." : "✗ Chưa đúng."}</strong> {children}
-    </p>
-  );
-}
-
-function Explain({ text }) {
-  return (
-    <p className="exam-explain">
-      <strong>Lời giải.</strong> <MathText text={text} />
-    </p>
-  );
-}
-
-function ChoiceQuestion({ q, name, value, done, onChange }) {
-  return (
-    <>
-      <div className="exam-options" role="radiogroup">
-        {q.options.map((option, k) => (
-          <label
-            key={k}
-            className="exam-option"
-            data-mark={done ? (k === q.answer ? "right" : k === value ? "wrong" : undefined) : undefined}
-          >
-            <input
-              type="radio"
-              name={name}
-              checked={value === k}
-              disabled={done}
-              onChange={() => onChange(name, k)}
-            />
-            <span className="exam-letter">{LETTERS[k]}</span>
-            <MathText text={option} />
-          </label>
-        ))}
-      </div>
-      {done && (
-        <>
-          <Verdict ok={value === q.answer}>
-            {value === undefined ? "Bạn chưa chọn. " : ""}Đáp án: {LETTERS[q.answer]}.
-          </Verdict>
-          <Explain text={q.explain} />
-        </>
-      )}
-    </>
-  );
-}
-
-function TrueFalseQuestion({ q, index, answers, done, onChange }) {
-  return (
-    <ul className="exam-statements">
-      {q.statements.map((s, j) => {
-        const name = `2.${index}.${j}`;
-        const value = answers[name];
-        return (
-          <li key={j}>
-            <p className="exam-statement-text">
-              <strong>{STATEMENT_LETTERS[j]})</strong> <MathText text={s.text} />
-            </p>
-            <div className="exam-tf" role="radiogroup" aria-label={`Ý ${STATEMENT_LETTERS[j]}`}>
-              {[true, false].map((choice) => (
-                <label
-                  key={String(choice)}
-                  className="exam-tf-choice"
-                  data-mark={done ? (choice === s.answer ? "right" : choice === value ? "wrong" : undefined) : undefined}
-                >
-                  <input
-                    type="radio"
-                    name={name}
-                    checked={value === choice}
-                    disabled={done}
-                    onChange={() => onChange(name, choice)}
-                  />
-                  {choice ? "Đúng" : "Sai"}
-                </label>
-              ))}
-            </div>
-            {done && (
-              <>
-                <Verdict ok={value === s.answer}>
-                  {value === undefined ? "Bạn chưa chọn. " : ""}Ý này {s.answer ? "đúng" : "sai"}.
-                </Verdict>
-                <Explain text={s.explain} />
-              </>
-            )}
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-function ShortQuestion({ q, name, value, done, onChange }) {
-  const typed = String(value ?? "").trim();
-  return (
-    <>
-      <label className="exam-short">
-        <span>Kết quả:</span>
-        <input
-          type="text"
-          inputMode="text"
-          autoComplete="off"
-          autoCapitalize="off"
-          enterKeyHint="done"
-          maxLength={6}
-          placeholder="ví dụ 1,25"
-          value={value ?? ""}
-          disabled={done}
-          onChange={(e) => onChange(name, e.target.value.replace(/[^0-9,.-]/g, ""))}
-        />
-      </label>
-      {done && (
-        <>
-          <Verdict ok={shortIsCorrect(value, q.answer)}>
-            {typed === "" ? "Bạn chưa trả lời. " : ""}Đáp án: {q.answer}.
-          </Verdict>
-          <Explain text={q.explain} />
-        </>
-      )}
-    </>
-  );
 }

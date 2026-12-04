@@ -10,6 +10,7 @@ import NotFound from "./pages/NotFound.jsx";
 
 // Lazy: the test page pulls in KaTeX, which no other page needs.
 const Exam = lazy(() => import("./pages/Exam.jsx"));
+const Lesson = lazy(() => import("./pages/Lesson.jsx"));
 
 export default function App() {
   return (
@@ -24,6 +25,14 @@ export default function App() {
             element={
               <Suspense fallback={<p className="muted">Đang tải…</p>}>
                 <Exam />
+              </Suspense>
+            }
+          />
+          <Route
+            path="/mon/:slug/bai/:lessonId"
+            element={
+              <Suspense fallback={<p className="muted">Đang tải…</p>}>
+                <Lesson />
               </Suspense>
             }
           />

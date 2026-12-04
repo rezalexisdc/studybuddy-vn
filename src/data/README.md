@@ -1,0 +1,90 @@
+# Subject content: how to write it
+
+Everything a subject teaches lives in `src/data/subjects/<slug>/` (slugs are in `src/data/subjects.js`).
+The site finds files by name, so adding a file is all it takes. No list or router to edit.
+
+```
+subjects/<slug>/curriculum.js         road map: chapters and lessons per grade, exam preparation stages
+subjects/<slug>/lessons/<id>.js       one lesson
+subjects/<slug>/exams/de-NN.js        practice test ("đề luyện"): untimed, each question can be checked alone
+subjects/<slug>/exams/thi-thu-NN.js   mock test ("đề thi thử"): timed, marked at the end
+```
+
+`subjects/toan/` is the reference: copy its files as templates.
+Check your work with `npm run check:content -- <slug>`, plus `npm run lint` and `npm run build`.
+
+## Text
+- Vietnamese, written for a 15 to 18 year old on a phone: short sentences, plain words.
+- Maths, units with exponents and chemical formulas go in `$...$` (KaTeX; `mhchem` is not loaded, so write
+  `$\mathrm{H_2SO_4}$`). Write strings as ``r`...` `` with `const r = String.raw;` so backslashes need no escaping.
+  Never put `${` in such a string. Vietnamese decimals use a comma: `$0{,}25$`.
+- A table: `table: { head: ["Nhóm", "$[0;2)$"], rows: [["Tần số", "3"]] }` (first column is the row label).
+- A drawing: `figure: "<svg viewBox=...>...</svg>"`. SVG only, drawn by you, with a `viewBox` and no fixed
+  width/height; use `currentColor` for lines and text so it works in the dark theme. No photos, no images copied
+  from books or the web.
+
+## curriculum.js
+```js
+export default {
+  grades: {
+    10: [{ title: "Chương 1. ...", lessons: [{ id: "10-menh-de", title: "Mệnh đề" }] }],
+    11: [...],
+    12: [...],
+  },
+  examPrep: {
+    intro: "...",
+    stages: [{ title: "...", text: "...", lessons: [{ id, title }] }], // lessons optional
+  },
+};
+```
+Follow the 2018 curriculum (Chương trình GDPT 2018) chapter by chapter, in teaching order. List every lesson of
+all three grades even before it is written: a listed lesson without a file shows as "Sắp có". Lesson ids are
+lowercase `a-z0-9-`, start with the grade (`12-cuc-tri`), are unique in the subject, and equal the file name.
+`examPrep` is the guided path to the graduation exam: stages in order, each pointing at the lessons to revise.
+
+## lessons/<id>.js
+```js
+export default {
+  title: "...",
+  goals: ["..."],            // what the student can do afterwards
+  blocks: [
+    { type: "heading", text },
+    { type: "text", text },
+    { type: "list", items: [...] },
+    { type: "key", title, text },                     // a definition, rule or formula to remember
+    { type: "example", q, steps: [...], figure, table }, // worked example, shown step by step
+    { type: "figure", svg, caption },
+    { type: "table", table },
+  ],
+  practice: [                // 3 to 6 questions, each checked on its own
+    { kind: "choice", q, options: [4 strings], answer: 0-3, explain / steps },
+    { kind: "tf", q, statements: [{ text, answer: true/false, explain / steps } x4] },
+    { kind: "short", q, answer: "1,25", explain / steps },
+  ],
+};
+```
+A lesson teaches one idea: explain it, show one or two worked examples, then let the student practise.
+
+## exams/*.js
+```js
+export default { part1: [choice...], part2: [tf...], part3: [short...] };
+```
+Same question shapes as lesson practice, without `kind`. The number of questions per part must match the
+subject's entry in `src/data/examFormats.js` (subjects without Part III leave `part3` out).
+Short answers are numbers of at most 4 characters, as on the real answer sheet, so say how to round.
+
+## Solutions: `explain` and `steps`
+Every question (and every true/false statement) needs `explain` (one short paragraph), `steps`, or both.
+`steps` is a list of strings, or `{ text, figure }`, played one at a time by the step-by-step player. Use it for
+anything that is calculated or reasoned in several moves (Toán, Vật lí, Hóa học, Sinh học genetics, Địa lí
+calculations...): one move per step, 3 to 7 steps, each step short enough to read at a glance, the last step
+stating the answer. Recall questions only need `explain`.
+
+## Rules
+- **Original questions only.** Never copy from the ministry's papers, textbooks, or prep books. Follow the format
+  and the level; write your own questions and numbers.
+- **The answer key must be right.** Recompute every numeric answer with a separate script, and re-read every
+  fact against a second source. One wrong key costs the site its trust.
+- Balance the keys (A/B/C/D roughly even; true/false mixed).
+- Stay inside your subject's folder. If the shared pages can't show something you need, don't edit them:
+  write the need in `subjects/<slug>/NOTES.md` and carry on with what works.

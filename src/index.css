@@ -260,6 +260,26 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   gap: 12px;
 }
 .exam-link { min-height: 96px; }
+
+/* Road map on the subject page: chapters, each with its lessons as a grid that fills the row. */
+.chapters { display: grid; gap: 32px; }
+.chapter h2 { font-size: var(--step-1); font-weight: 700; margin-bottom: 12px; }
+.lesson-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 10px;
+}
+.lesson-link { min-height: 84px; padding: 12px 14px; }
+.lesson-link-title { font-weight: 600; line-height: 1.35; }
+.lesson-link-soon { background: transparent; border-style: dashed; color: var(--muted); }
+.lesson-link-soon:hover { border-color: var(--border); }
+
+.prep-stages { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+.prep-stages h3 { font-size: var(--step-0); font-weight: 700; margin: 0 0 4px; }
+.prep-stages p { margin: 0 0 10px; max-width: 80ch; color: var(--muted); }
 .muted { color: var(--muted); }
 
 .empty {

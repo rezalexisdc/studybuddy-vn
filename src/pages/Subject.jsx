@@ -1,20 +1,35 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { GRADES, subjectBySlug } from "../data/subjects.js";
-import { EXAM_FORMATS, examsFor } from "../data/exams/index.js";
+import { EXAM_FORMATS } from "../data/examFormats.js";
+import { examsFor, hasLesson, loadCurriculum } from "../data/content.js";
 import { loadAttempt } from "../utils/examAttempt.js";
+import { isLessonDone } from "../utils/lessonDone.js";
 import { formatPoints } from "../utils/examScore.js";
 import NotFound from "./NotFound.jsx";
 
+// Subject page: the road map. One tab per grade (chapters and lessons from the subject's curriculum.js)
+// and an "Ôn thi tốt nghiệp" tab (exam preparation stages, practice tests, mock tests).
 export default function Subject() {
   const { slug } = useParams();
   const subject = subjectBySlug(slug);
   const exams = examsFor(slug);
-  // "de" = the graduation-exam practice tests; shown first for subjects that have some.
-  const [tab, setTab] = useState(exams.length ? "de" : 10);
+  const [tab, setTab] = useState(exams.length ? "thi" : 10);
+  const [loaded, setLoaded] = useState(null);
+
+  useEffect(() => {
+    let current = true;
+    loadCurriculum(slug)
+      .then((curriculum) => current && setLoaded({ slug, curriculum }))
+      .catch(() => current && setLoaded({ slug, curriculum: null }));
+    return () => {
+      current = false;
+    };
+  }, [slug]);
 
   if (!subject) return <NotFound />;
-  const format = EXAM_FORMATS[slug];
+  const ready = loaded?.slug === slug;
+  const curriculum = ready ? loaded.curriculum : null;
 
   return (
     <section className="subject" style={{ "--cover": subject.cover }}>
@@ -24,51 +39,137 @@ export default function Subject() {
       <h1>{subject.vi}</h1>
       <p className="tile-en">{subject.en}</p>
 
-      <div className="grades" role="tablist" aria-label="Chọn lớp">
-        {exams.length > 0 && (
-          <button type="button" role="tab" aria-selected={tab === "de"} className="grade" onClick={() => setTab("de")}>
-            Luyện đề thi tốt nghiệp
-          </button>
-        )}
+      <div className="grades" role="tablist" aria-label="Chọn lớp hoặc ôn thi">
         {GRADES.map((g) => (
-          <button
-            key={g}
-            type="button"
-            role="tab"
-            aria-selected={tab === g}
-            className="grade"
-            onClick={() => setTab(g)}
-          >
+          <button key={g} type="button" role="tab" aria-selected={tab === g} className="grade" onClick={() => setTab(g)}>
             Lớp {g}
           </button>
         ))}
+        <button type="button" role="tab" aria-selected={tab === "thi"} className="grade" onClick={() => setTab("thi")}>
+          Ôn thi tốt nghiệp
+        </button>
       </div>
 
-      {tab === "de" ? (
-        <div role="tabpanel">
+      <div role="tabpanel">
+        {!ready ? (
+          <p className="muted">Đang tải…</p>
+        ) : tab === "thi" ? (
+          <ExamPrep slug={slug} subject={subject} exams={exams} prep={curriculum?.examPrep} />
+        ) : curriculum?.grades?.[tab]?.length ? (
+          <Chapters slug={slug} chapters={curriculum.grades[tab]} />
+        ) : (
+          <ComingSoon text={`Bài học ${subject.vi} lớp ${tab} đang được soạn.`} />
+        )}
+      </div>
+    </section>
+  );
+}
+
+function ComingSoon({ text }) {
+  return (
+    <div className="empty paper">
+      <p>{text}</p>
+      <p className="muted">Trong lúc chờ, bạn có thể xem các môn khác.</p>
+      <Link to="/" className="btn btn-ink">
+        Xem các môn khác
+      </Link>
+    </div>
+  );
+}
+
+function Chapters({ slug, chapters }) {
+  return (
+    <div className="chapters">
+      {chapters.map((chapter, i) => (
+        <section key={i} className="chapter">
+          <h2>{chapter.title}</h2>
+          <LessonLinks slug={slug} lessons={chapter.lessons} />
+        </section>
+      ))}
+    </div>
+  );
+}
+
+// A lesson is a link once its file exists; until then it is listed as coming.
+function LessonLinks({ slug, lessons }) {
+  return (
+    <ol className="lesson-links">
+      {lessons.map((lesson) => (
+        <li key={lesson.id}>
+          {hasLesson(slug, lesson.id) ? (
+            <Link to={`/mon/${slug}/bai/${lesson.id}`} className="tile lesson-link">
+              <span className="lesson-link-title">{lesson.title}</span>
+              <span className="tile-en">{isLessonDone(slug, lesson.id) ? "✓ Đã học xong" : "Vào học"}</span>
+            </Link>
+          ) : (
+            <span className="tile lesson-link lesson-link-soon">
+              <span className="lesson-link-title">{lesson.title}</span>
+              <span className="tile-en">Sắp có</span>
+            </span>
+          )}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+function ExamPrep({ slug, subject, exams, prep }) {
+  const format = EXAM_FORMATS[slug];
+  const practice = exams.filter((e) => e.kind === "practice");
+  const mock = exams.filter((e) => e.kind === "mock");
+  if (!prep && exams.length === 0) return <ComingSoon text={`Phần ôn thi tốt nghiệp môn ${subject.vi} đang được soạn.`} />;
+
+  return (
+    <div className="chapters">
+      {prep && (
+        <section className="chapter">
+          <h2>Lộ trình ôn thi</h2>
+          {prep.intro && <p className="exam-list-intro">{prep.intro}</p>}
+          <ol className="prep-stages">
+            {prep.stages.map((stage, i) => (
+              <li key={i}>
+                <h3>
+                  Chặng {i + 1}. {stage.title}
+                </h3>
+                {stage.text && <p>{stage.text}</p>}
+                {stage.lessons?.length > 0 && <LessonLinks slug={slug} lessons={stage.lessons} />}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {practice.length > 0 && (
+        <section className="chapter">
+          <h2>Đề luyện</h2>
           <p className="exam-list-intro">
-            Đề soạn theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025: {format.part1.count} câu trắc nghiệm nhiều
-            lựa chọn, {format.part2.count} câu đúng sai và {format.part3.count} câu trả lời ngắn, làm trong{" "}
-            {format.minutes} phút. Nộp bài xong bạn xem được điểm và lời giải từng câu.
+            Đề theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025
+            {format ? `, gồm ${format.part1.count + format.part2.count + (format.part3?.count ?? 0)} câu` : ""}. Không
+            tính giờ: làm xong câu nào bạn xem được ngay đáp án và lời giải từng bước của câu đó.
           </p>
           <ul className="exam-list">
-            {exams.map((exam) => (
+            {practice.map((exam) => (
               <ExamLink key={exam.id} slug={slug} exam={exam} />
             ))}
           </ul>
-        </div>
-      ) : (
-        <div className="empty paper" role="tabpanel">
-          <p>
-            Bài học {subject.vi} lớp {tab} đang được soạn.
-          </p>
-          <p className="muted">Trong lúc chờ, bạn có thể xem các môn khác.</p>
-          <Link to="/" className="btn btn-ink">
-            Xem các môn khác
-          </Link>
-        </div>
+        </section>
       )}
-    </section>
+
+      {mock.length > 0 && (
+        <section className="chapter">
+          <h2>Đề thi thử</h2>
+          <p className="exam-list-intro">
+            Làm như thi thật{format ? `: ${format.minutes} phút` : ""}, hết giờ bài tự nộp. Nộp bài xong bạn xem được
+            điểm, đáp án và lời giải.
+          </p>
+          <ul className="exam-list">
+            {mock.map((exam) => (
+              <ExamLink key={exam.id} slug={slug} exam={exam} />
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
   );
 }
 
