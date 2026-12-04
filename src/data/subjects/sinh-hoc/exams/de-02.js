@@ -32,10 +32,10 @@ const foodWeb = `<svg viewBox="0 0 360 285" xmlns="http://www.w3.org/2000/svg" f
 export default {
   part1: [
     {
-      q: r`Trong quá trình tái bản DNA, enzyme nối các đoạn Okazaki lại thành một mạch liên tục là`,
-      options: [r`helicase.`, r`RNA polymerase.`, r`ligase.`, r`DNA polymerase.`],
+      q: r`Trong một phân tử DNA mạch kép, theo nguyên tắc bổ sung, tỉ lệ nào sau đây luôn bằng 1?`,
+      options: [r`$\dfrac{A + T}{G + C}$.`, r`$\dfrac{A}{G}$.`, r`$\dfrac{A + G}{T + C}$.`, r`$\dfrac{T}{C}$.`],
       answer: 2,
-      explain: r`Mạch ra chậm được tổng hợp thành từng đoạn ngắn (đoạn Okazaki). Enzyme ligase nối các đoạn này lại với nhau. Helicase chỉ tháo xoắn và tách hai mạch; DNA polymerase lắp nucleotide để kéo dài mạch mới.`,
+      explain: r`Trong DNA mạch kép, $A = T$ và $G = C$, nên $A + G = T + C$ và tỉ lệ $\dfrac{A + G}{T + C} = 1$. Tỉ lệ $\dfrac{A + T}{G + C}$ thay đổi tuỳ loài.`,
     },
     {
       q: r`Một codon trên mRNA có trình tự $5'$-AUG-$3'$. Anticodon (bộ ba đối mã) của tRNA khớp bổ sung với codon này là`,
@@ -62,25 +62,24 @@ export default {
       explain: r`Lặp đoạn làm một đoạn nhiễm sắc thể được lặp lại, nên số bản sao của các gene trong đoạn đó tăng lên. Đảo đoạn chỉ làm đoạn bị đứt quay $180^\circ$ rồi nối lại, số gene không đổi.`,
     },
     {
-      q: r`Ở đậu Hà Lan, allele $A$ (hạt vàng) trội hoàn toàn so với allele $a$ (hạt xanh). Cho một cây hạt vàng lai với cây hạt xanh, đời con có tỉ lệ 1 hạt vàng : 1 hạt xanh. Kiểu gene của cây hạt vàng đem lai là`,
-      options: [r`$AA$.`, r`$Aa$.`, r`$aa$.`, r`$AA$ hoặc $Aa$.`],
-      answer: 1,
-      steps: [
-        r`Cây hạt xanh có kiểu gene $aa$, chỉ cho giao tử $a$. Đây là phép lai phân tích.`,
-        r`Đời con có hạt xanh ($aa$), nên cây hạt vàng phải cho được giao tử $a$.`,
-        r`Cây hạt vàng có allele $A$ và cho được giao tử $a$: kiểu gene là $Aa$.`,
-        r`Kiểm tra: $Aa \times aa$ cho $\frac{1}{2}Aa : \frac{1}{2}aa$, đúng tỉ lệ $1 : 1$. (Nếu là $AA$ thì đời con toàn hạt vàng.)`,
+      q: r`Ở một loài hoa, kiểu gene $AA$ cho hoa đỏ, $Aa$ cho hoa hồng, $aa$ cho hoa trắng. Cho hai cây hoa hồng lai với nhau, đời con có tỉ lệ kiểu hình là`,
+      options: [
+        r`3 hoa đỏ : 1 hoa trắng.`,
+        r`1 hoa đỏ : 2 hoa hồng : 1 hoa trắng.`,
+        r`1 hoa hồng : 1 hoa trắng.`,
+        r`$100\%$ hoa hồng.`,
       ],
+      answer: 1,
+      explain: r`$Aa \times Aa$ cho $\frac{1}{4}AA : \frac{2}{4}Aa : \frac{1}{4}aa$. Vì trội không hoàn toàn, mỗi kiểu gene cho một kiểu hình riêng, nên tỉ lệ kiểu hình cũng là 1 đỏ : 2 hồng : 1 trắng.`,
     },
     {
-      q: r`Ở người, nhóm máu hệ ABO do ba allele $I^A$, $I^B$, $I^O$ quy định; $I^A$ và $I^B$ đồng trội và đều trội so với $I^O$. Bố có kiểu gene $I^AI^O$, mẹ có kiểu gene $I^BI^O$. Con của họ có thể có tối đa bao nhiêu loại nhóm máu?`,
-      options: [r`1.`, r`2.`, r`3.`, r`4.`],
+      q: r`Một cơ thể có kiểu gene $AaBbDD$, các cặp gene nằm trên các cặp nhiễm sắc thể khác nhau. Cơ thể này giảm phân bình thường tạo ra tối đa bao nhiêu loại giao tử?`,
+      options: [r`2.`, r`8.`, r`6.`, r`4.`],
       answer: 3,
       steps: [
-        r`Bố $I^AI^O$ cho hai loại giao tử: $I^A$ và $I^O$. Mẹ $I^BI^O$ cho hai loại giao tử: $I^B$ và $I^O$.`,
-        r`Các kiểu gene của con: $I^AI^B$, $I^AI^O$, $I^BI^O$, $I^OI^O$.`,
-        r`Nhóm máu tương ứng: AB, A, B, O.`,
-        r`Vậy con có thể có tối đa 4 loại nhóm máu.`,
+        r`Cặp $Aa$ cho 2 loại giao tử ($A$, $a$); cặp $Bb$ cho 2 loại ($B$, $b$).`,
+        r`Cặp $DD$ đồng hợp chỉ cho 1 loại ($D$).`,
+        r`Số loại giao tử: $2 \cdot 2 \cdot 1 = 4$ ($ABD$, $AbD$, $aBD$, $abD$).`,
       ],
     },
     {
@@ -112,10 +111,10 @@ export default {
       explain: r`Hoá thạch là di tích của sinh vật đã sống trong các thời đại trước, nên là bằng chứng trực tiếp. Bằng chứng giải phẫu so sánh, tế bào học và sinh học phân tử là các bằng chứng gián tiếp.`,
     },
     {
-      q: r`Một trận cháy rừng làm chết phần lớn cá thể của một quần thể sóc nhỏ. Việc cá thể nào sống sót hoàn toàn do may rủi, không phụ thuộc vào kiểu gene. Sau trận cháy, tần số các allele của quần thể thay đổi mạnh so với trước. Nhân tố tiến hoá đã tác động ở đây là`,
-      options: [r`đột biến.`, r`chọn lọc tự nhiên.`, r`dòng gene.`, r`phiêu bạt di truyền.`],
+      q: r`Một số cá thể chim sẻ từ đất liền bay ra một hòn đảo, giao phối với các cá thể của quần thể chim sẻ cùng loài trên đảo và đưa thêm allele mới vào quần thể này. Nhân tố tiến hoá đã tác động lên quần thể trên đảo là`,
+      options: [r`đột biến.`, r`chọn lọc tự nhiên.`, r`phiêu bạt di truyền.`, r`dòng gene.`],
       answer: 3,
-      explain: r`Tần số allele thay đổi do yếu tố ngẫu nhiên, không liên quan đến allele có lợi hay có hại: đó là phiêu bạt di truyền. Chọn lọc tự nhiên thì giữ lại cá thể có kiểu gene thích nghi hơn.`,
+      explain: r`Dòng gene (di - nhập gene) là sự trao đổi cá thể hoặc giao tử giữa các quần thể cùng loài. Nó có thể mang allele mới đến, làm thay đổi tần số allele và làm phong phú vốn gene của quần thể nhận.`,
     },
     {
       q: r`Theo thuyết tiến hoá tổng hợp hiện đại, đơn vị tiến hoá cơ sở là`,
@@ -124,15 +123,15 @@ export default {
       explain: r`Tiến hoá nhỏ là quá trình biến đổi tần số allele và thành phần kiểu gene của quần thể. Một cá thể không thay đổi kiểu gene trong đời nó, nên quần thể mới là đơn vị tiến hoá cơ sở.`,
     },
     {
-      q: r`Cá rô phi nuôi ở nước ta chỉ sống được khi nhiệt độ nước từ $5{,}6\,^\circ\mathrm{C}$ đến $42\,^\circ\mathrm{C}$. Khoảng nhiệt độ này được gọi là`,
+      q: r`Tập hợp sinh vật nào sau đây là một quần thể?`,
       options: [
-        r`khoảng thuận lợi về nhiệt độ của cá rô phi.`,
-        r`giới hạn sinh thái về nhiệt độ của cá rô phi.`,
-        r`khoảng chống chịu về nhiệt độ của cá rô phi.`,
-        r`ổ sinh thái của cá rô phi.`,
+        r`Các loài cá sống trong một hồ nước.`,
+        r`Các cây thông nhựa cùng sống trên một đồi thông.`,
+        r`Các con chim sống trong một khu rừng.`,
+        r`Các loài cây trong một vườn quốc gia.`,
       ],
       answer: 1,
-      explain: r`Giới hạn sinh thái là khoảng giá trị của một nhân tố sinh thái mà trong đó sinh vật tồn tại được. Khoảng thuận lợi và khoảng chống chịu chỉ là các phần nằm bên trong giới hạn này.`,
+      explain: r`Quần thể là tập hợp các cá thể cùng một loài, cùng sống trong một khoảng không gian, vào một thời điểm và có khả năng sinh sản tạo thế hệ mới. Ba tập hợp còn lại gồm nhiều loài khác nhau.`,
     },
     {
       q: r`Trên một bãi đá ven biển, các tổ chim hải âu nằm cách nhau những khoảng gần bằng nhau vì mỗi cặp chim đều bảo vệ vùng quanh tổ của mình. Kiểu phân bố cá thể của quần thể chim này là`,
@@ -163,27 +162,22 @@ export default {
       explain: r`Pha sáng chuyển năng lượng ánh sáng thành năng lượng trong ATP và NADPH. Pha tối dùng ATP và NADPH để khử $\mathrm{CO_2}$ thành carbohydrate. $\mathrm{O_2}$ cũng sinh ra ở pha sáng nhưng thoát ra ngoài, không dùng cho pha tối.`,
     },
     {
-      q: r`Châu chấu trao đổi khí với môi trường chủ yếu qua`,
-      options: [r`hệ thống ống khí.`, r`mang.`, r`phổi.`, r`bề mặt cơ thể.`],
+      q: r`Ở người, quá trình tiêu hoá hoá học và hấp thụ chất dinh dưỡng diễn ra chủ yếu ở`,
+      options: [r`ruột non.`, r`dạ dày.`, r`ruột già.`, r`thực quản.`],
       answer: 0,
-      explain: r`Côn trùng có hệ thống ống khí phân nhánh nhỏ dần, dẫn không khí từ các lỗ thở đến tận các tế bào. Trao đổi khí qua bề mặt cơ thể gặp ở giun đất, qua mang ở cá, qua phổi ở bò sát, chim, thú.`,
+      explain: r`Ruột non nhận dịch tuỵ, dịch mật và dịch ruột có đủ enzyme phân giải các chất, và có niêm mạc nhiều nếp gấp, lông ruột nên diện tích hấp thụ rất lớn. Ruột già chủ yếu hấp thụ lại nước.`,
     },
     {
-      q: r`Tiêm vaccine giúp cơ thể phòng được bệnh truyền nhiễm chủ yếu vì vaccine`,
-      options: [
-        r`trực tiếp tiêu diệt mầm bệnh đang có trong cơ thể.`,
-        r`chứa sẵn một lượng lớn kháng thể chống lại mầm bệnh.`,
-        r`kích thích cơ thể tạo ra kháng thể và tế bào nhớ đặc hiệu với mầm bệnh.`,
-        r`làm tăng số lượng hồng cầu trong máu.`,
-      ],
+      q: r`Khi cơ thể mất nhiều nước, áp suất thẩm thấu của máu tăng. Hormone nào sau đây được tiết ra nhiều hơn, làm tăng tái hấp thụ nước ở ống thận?`,
+      options: [r`Insulin.`, r`Glucagon.`, r`ADH (hormone chống bài niệu).`, r`Thyroxine.`],
       answer: 2,
-      explain: r`Vaccine chứa kháng nguyên của mầm bệnh (đã làm yếu, bất hoạt hoặc chỉ một phần). Cơ thể đáp ứng bằng cách tạo kháng thể và tế bào nhớ, nên lần sau gặp đúng mầm bệnh đó sẽ đáp ứng nhanh và mạnh hơn. Thứ chứa sẵn kháng thể là huyết thanh, không phải vaccine.`,
+      explain: r`Khi áp suất thẩm thấu của máu tăng, vùng dưới đồi kích thích tuyến yên giải phóng ADH. ADH làm ống thận tái hấp thụ nhiều nước hơn, nước tiểu ít và đặc lại. Insulin và glucagon điều hoà đường huyết.`,
     },
   ],
 
   part2: [
     {
-      q: r`Sơ đồ phả hệ dưới đây theo dõi một bệnh di truyền ở người do một gene có hai allele ($A$, $a$) quy định. Không có đột biến mới phát sinh. Người số 6 và người số 7 đang chờ sinh con đầu lòng (số 9).`,
+      q: r`Sơ đồ phả hệ dưới đây theo dõi một bệnh di truyền ở người do một gene có hai allele ($A$, $a$) quy định (ô vuông là nam, hình tròn là nữ). Không có đột biến mới phát sinh. Người số 6 và người số 7 đang chờ sinh con đầu lòng (số 9).`,
       figure: pedigree,
       statements: [
         {
