@@ -22,7 +22,7 @@ export default {
       explain: r`Với thuế gián thu (ví dụ thuế giá trị gia tăng), người nộp thuế và người chịu thuế không phải là một: người bán nộp, người mua chịu. Thuế thu nhập cá nhân và thuế thu nhập doanh nghiệp là thuế trực thu, vì người có thu nhập vừa chịu thuế vừa nộp thuế.`,
     },
     {
-      q: r`Chị N nộp hồ sơ đăng kí thành lập doanh nghiệp để kinh doanh một mặt hàng mà pháp luật không cấm. Chị N đã thực hiện pháp luật theo hình thức nào?`,
+      q: r`Thấy nhu cầu về rau sạch tăng, chị N quyết định thành lập doanh nghiệp để kinh doanh mặt hàng này, một mặt hàng mà pháp luật không cấm. Khi tự mình lựa chọn ngành nghề và quyết định kinh doanh như vậy, chị N đã thực hiện pháp luật theo hình thức nào?`,
       options: [r`Sử dụng pháp luật.`, r`Thi hành pháp luật.`, r`Tuân thủ pháp luật.`, r`Áp dụng pháp luật.`],
       answer: 0,
       explain: r`Kinh doanh là quyền của công dân. Chị N làm điều pháp luật cho phép, tức là thực hiện quyền của mình, nên đây là sử dụng pháp luật. Thi hành pháp luật là làm điều pháp luật bắt buộc, tuân thủ pháp luật là không làm điều pháp luật cấm, áp dụng pháp luật là việc của cơ quan, người có thẩm quyền.`,

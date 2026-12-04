@@ -88,10 +88,10 @@ export default {
       explain: r`Cạnh tranh không lành mạnh là hành vi trái pháp luật, trái nguyên tắc thiện chí, trung thực, gây thiệt hại cho doanh nghiệp khác hoặc người tiêu dùng. Tung tin sai sự thật để hạ uy tín đối thủ thuộc loại này. Ba hành vi còn lại là cạnh tranh lành mạnh bằng chất lượng, giá cả và dịch vụ.`,
     },
     {
-      q: r`Loại hình bảo hiểm nào dưới đây do Nhà nước tổ chức, nhằm bù đắp một phần thu nhập khi người lao động bị mất việc làm, đồng thời hỗ trợ họ học nghề và tìm việc làm?`,
-      options: [r`Bảo hiểm thất nghiệp.`, r`Bảo hiểm y tế.`, r`Bảo hiểm nhân thọ.`, r`Bảo hiểm tài sản.`],
+      q: r`Loại hình bảo hiểm nào dưới đây do Nhà nước tổ chức, không vì mục đích lợi nhuận, nhằm chi trả chi phí khám bệnh, chữa bệnh cho người tham gia theo quy định của pháp luật?`,
+      options: [r`Bảo hiểm y tế.`, r`Bảo hiểm thất nghiệp.`, r`Bảo hiểm nhân thọ.`, r`Bảo hiểm tài sản.`],
       answer: 0,
-      explain: r`Bảo hiểm thất nghiệp bù đắp một phần thu nhập cho người lao động mất việc và hỗ trợ họ học nghề, tìm việc làm mới. Bảo hiểm y tế chi trả chi phí khám, chữa bệnh. Bảo hiểm nhân thọ và bảo hiểm tài sản là bảo hiểm thương mại do doanh nghiệp bảo hiểm cung cấp.`,
+      explain: r`Bảo hiểm y tế do Nhà nước tổ chức, không vì mục đích lợi nhuận, quỹ bảo hiểm y tế chi trả chi phí khám bệnh, chữa bệnh cho người có thẻ. Bảo hiểm thất nghiệp bù đắp một phần thu nhập khi người lao động mất việc. Bảo hiểm nhân thọ và bảo hiểm tài sản là bảo hiểm thương mại do doanh nghiệp bảo hiểm cung cấp.`,
     },
     {
       q: r`Công ty X đăng tin tuyển nhân viên kế toán. Chị M có đủ bằng cấp và kinh nghiệm theo yêu cầu nhưng bị loại ngay từ vòng hồ sơ vì công ty "chỉ nhận nam". Công ty X đã vi phạm quy định về bình đẳng giới trong lĩnh vực nào dưới đây?`,
@@ -159,7 +159,7 @@ export default {
       ],
     },
     {
-      q: r`Quốc gia N là quốc gia ven biển. Một tàu cá của quốc gia M đánh bắt hải sản tại điểm cách đường cơ sở của N 150 hải lí mà không được N cho phép. Cùng lúc, một tàu chở hàng của quốc gia P chỉ đi ngang qua khu vực này. Theo Công ước của Liên hợp quốc về Luật Biển năm 1982, nhận định nào dưới đây là đúng?`,
+      q: r`Quốc gia ven biển N có vùng đặc quyền kinh tế rộng 200 hải lí tính từ đường cơ sở. Một tàu cá của quốc gia M đánh bắt hải sản tại điểm cách đường cơ sở của N 150 hải lí mà không được N cho phép. Cùng lúc, một tàu chở hàng của quốc gia P chỉ đi ngang qua khu vực này. Theo Công ước của Liên hợp quốc về Luật Biển năm 1982, nhận định nào dưới đây là đúng?`,
       options: [
         r`Cả hai tàu đều vi phạm vì khu vực này là lãnh hải thuộc chủ quyền hoàn toàn của N.`,
         r`Không tàu nào vi phạm vì khu vực này là biển quốc tế, mọi quốc gia đều được tự do đánh bắt.`,

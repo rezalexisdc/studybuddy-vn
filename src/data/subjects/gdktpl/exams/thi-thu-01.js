@@ -359,7 +359,7 @@ export default {
           ],
         },
         {
-          text: r`Giả sử lực lượng lao động giữ nguyên 800 nghìn người và toàn bộ số vị trí kĩ thuật còn thiếu được lấp đầy bằng những người đang thất nghiệp sau khi đào tạo lại, tỉ lệ thất nghiệp của tỉnh M sẽ giảm xuống dưới 3,0%.`,
+          text: r`Giả sử lực lượng lao động giữ nguyên 800 nghìn người và toàn bộ 3 nghìn vị trí kĩ thuật còn thiếu được lấp đầy bằng những người đang thất nghiệp sau khi đào tạo lại, tỉ lệ thất nghiệp của tỉnh M sẽ giảm xuống dưới 3,0%.`,
           answer: false,
           steps: [
             r`Số vị trí còn thiếu: 5 - 2 = 3 (nghìn).`,
