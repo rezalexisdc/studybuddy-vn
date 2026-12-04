@@ -55,7 +55,7 @@ const balanceFig = r`<svg viewBox="0 0 340 230" xmlns="http://www.w3.org/2000/sv
 <rect x="80" y="172" width="150" height="10"/>
 <path d="M95 72H125V142H185V72H215V172H95Z"/>
 <path d="M131 100H145M165 100H179M131 118H172" stroke-width="1.3"/>
-<path d="M161 97L250 62M215 150L262 158M250 195L270 195" stroke-width="1"/>
+<path d="M161 97L250 62M215 150L262 158M250 195L260 195" stroke-width="1"/>
 </g>
 <path d="M171 114l9 4-9 4z"/>
 <circle cx="155" cy="100" r="6"/>
@@ -66,7 +66,7 @@ const balanceFig = r`<svg viewBox="0 0 340 230" xmlns="http://www.w3.org/2000/sv
 <text x="254" y="74">(giữ cố định)</text>
 <text x="266" y="158">nam châm</text>
 <text x="266" y="172">chữ U</text>
-<text x="274" y="199">cân điện tử</text>
+<text x="264" y="199">cân điện tử</text>
 </svg>`;
 
 export default {
@@ -351,7 +351,7 @@ export default {
       ],
     },
     {
-      q: r`Để đo cảm ứng từ giữa hai cực của một nam châm chữ U, một học sinh đặt nam châm lên cân điện tử như hình bên. Một đoạn dây dẫn thẳng, nằm ngang, được giữ cố định trên giá (không chạm vào nam châm và cân), vuông góc với các đường sức từ. Phần dây nằm trong từ trường dài $5{,}0\ \mathrm{cm}$; coi từ trường giữa hai cực là đều. Khi chưa có dòng điện, cân chỉ $150{,}00\ \mathrm{g}$. Khi cho dòng điện $2{,}0\ \mathrm{A}$ chạy qua dây, cân chỉ $151{,}00\ \mathrm{g}$. Lấy $g = 9{,}8\ \mathrm{m/s^2}$.`,
+      q: r`Để đo cảm ứng từ giữa hai cực của một nam châm chữ U, một học sinh đặt nam châm lên cân điện tử như hình bên. Các đường sức từ giữa hai cực nằm ngang, hướng từ cực N sang cực S. Một đoạn dây dẫn thẳng, nằm ngang, được giữ cố định trên giá (không chạm vào nam châm và cân), vuông góc với các đường sức từ. Phần dây nằm trong từ trường dài $5{,}0\ \mathrm{cm}$; coi từ trường giữa hai cực là đều. Khi chưa có dòng điện, cân chỉ $150{,}00\ \mathrm{g}$. Khi cho dòng điện $2{,}0\ \mathrm{A}$ chạy qua dây, cân chỉ $151{,}00\ \mathrm{g}$. Lấy $g = 9{,}8\ \mathrm{m/s^2}$.`,
       figure: balanceFig,
       statements: [
         {
