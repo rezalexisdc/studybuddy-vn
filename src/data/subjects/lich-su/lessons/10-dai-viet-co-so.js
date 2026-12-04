@@ -153,7 +153,7 @@ export default {
       q: "Trong các thế kỉ XVI - XVII, tôn giáo nào từ phương Tây bắt đầu được truyền vào Đại Việt?",
       options: ["Phật giáo", "Đạo giáo", "Thiên Chúa giáo", "Nho giáo"],
       answer: 2,
-      explain: "Thiên Chúa giáo theo chân các giáo sĩ phương Tây vào Đại Việt từ thế kỉ XVI. Phật giáo, Đạo giáo, Nho giáo đã có mặt từ thời Bắc thuộc và đều đến từ châu Á.",
+      explain: "Thiên Chúa giáo theo chân các giáo sĩ phương Tây vào Đại Việt từ thế kỉ XVI. Phật giáo, Đạo giáo, Nho giáo đã có mặt từ thời Bắc thuộc, du nhập từ Ấn Độ và Trung Hoa.",
     },
     {
       kind: "tf",

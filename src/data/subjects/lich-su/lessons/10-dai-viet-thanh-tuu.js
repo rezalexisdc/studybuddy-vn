@@ -61,7 +61,7 @@ export default {
           ["1076", "Nhà Lý lập Quốc Tử Giám"],
           ["1247", "Nhà Trần đặt lệ lấy tam khôi: Trạng nguyên, Bảng nhãn, Thám hoa"],
           ["1484", "Vua Lê Thánh Tông cho dựng bia tiến sĩ ở Văn Miếu"],
-          ["Cuối thế kỉ XVIII", "Vua Quang Trung ban Chiếu lập học, đưa chữ Nôm vào thi cử"],
+          ["Cuối thế kỉ XVIII", "Vua Quang Trung ban Chiếu lập học, đề cao chữ Nôm"],
         ],
       },
     },

@@ -80,16 +80,16 @@ export default {
     { type: "heading", text: "Kết quả và ý nghĩa" },
     {
       type: "text",
-      text: "Các cuộc cách mạng tư sản đều lật đổ được chế độ cũ và thiết lập chế độ tư bản chủ nghĩa. Nhưng nhà nước lập ra sau cách mạng không giống nhau, và mức độ triệt để cũng khác nhau.",
+      text: "Ba cuộc cách mạng tiêu biểu ở Anh, Bắc Mỹ, Pháp đều lật đổ được chế độ cũ và thiết lập chế độ tư bản chủ nghĩa. Nhưng nhà nước lập ra sau cách mạng không giống nhau, và mức độ triệt để cũng khác nhau.",
     },
     {
       type: "table",
       table: {
-        head: ["Nơi diễn ra", "Hình thức, mốc chính", "Kết quả"],
+        head: ["Nơi", "Mốc chính", "Kết quả"],
         rows: [
-          ["Anh (thế kỉ XVII)", "Nội chiến. Năm 1649 xử tử vua Sác-lơ I. Chính biến năm 1688.", "Quân chủ lập hiến. Còn ngôi vua nên chưa triệt để."],
-          ["Bắc Mỹ (cuối thế kỉ XVIII)", "Chiến tranh giành độc lập. Ngày 4-7-1776: Tuyên ngôn Độc lập.", "Nước Mỹ ra đời. Hiến pháp năm 1787: cộng hoà tổng thống."],
-          ["Pháp (cuối thế kỉ XVIII)", "Ngày 14-7-1789 phá ngục Ba-xti. Tháng 9-1792 lập nền cộng hoà.", "Xoá quân chủ chuyên chế, lập cộng hoà. Triệt để nhất."],
+          ["Anh (thế kỉ XVII)", "Nội chiến. 1649: xử tử vua Sác-lơ I. 1688: chính biến.", "Quân chủ lập hiến, chưa triệt để."],
+          ["Bắc Mỹ (cuối thế kỉ XVIII)", "Chiến tranh giành độc lập. 4-7-1776: Tuyên ngôn Độc lập.", "Nước Mỹ ra đời, cộng hoà tổng thống (Hiến pháp 1787)."],
+          ["Pháp (cuối thế kỉ XVIII)", "14-7-1789: phá ngục Ba-xti. 9-1792: lập cộng hoà.", "Xoá chuyên chế, lập cộng hoà. Triệt để nhất."],
         ],
       },
     },

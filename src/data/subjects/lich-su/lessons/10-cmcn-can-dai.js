@@ -35,7 +35,7 @@ export default {
         rows: [
           ["1764", "Giêm Ha-gri-vơ chế tạo máy kéo sợi Gien-ni"],
           ["1769", "Ác-crai-tơ chế tạo máy kéo sợi chạy bằng sức nước"],
-          ["1784", "Giêm Oát hoàn thiện máy hơi nước (ông chế tạo từ năm 1769)"],
+          ["1784", "Giêm Oát chế tạo máy hơi nước dùng được cho nhiều ngành sản xuất"],
           ["1785", "Ét-mơn Các-rai chế tạo máy dệt chạy bằng sức nước"],
           ["1807", "Rô-bớt Phơn-tơn (Mỹ) chế tạo tàu thuỷ chạy bằng hơi nước"],
           ["1814", "Xti-phen-xơn chế tạo thành công đầu máy xe lửa chạy bằng hơi nước"],
@@ -138,7 +138,7 @@ export default {
         "Vì nó dùng dầu mỏ thay cho than đá",
       ],
       answer: 1,
-      explain: "Máy hơi nước cho sức kéo mạnh, ổn định, đặt được ở bất cứ đâu và chạy quanh năm. Phát minh mở đầu trong ngành dệt là máy kéo sợi Gien-ni, không phải máy hơi nước. Dây chuyền và dầu mỏ thuộc về lần thứ hai.",
+      explain: "Máy hơi nước cho sức kéo mạnh, ổn định, đặt được ở bất cứ đâu và chạy quanh năm. Ngành dệt đã có máy kéo sợi Gien-ni và máy kéo sợi chạy bằng sức nước từ trước máy hơi nước của Giêm Oát. Dây chuyền và dầu mỏ thuộc về lần thứ hai.",
     },
     {
       kind: "choice",
