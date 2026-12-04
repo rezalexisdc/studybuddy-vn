@@ -344,7 +344,7 @@ export default {
           text: "Ngay khi lập kế hoạch cuối năm 1974 - đầu năm 1975, Bộ Chính trị đã quyết định phải giải phóng miền Nam trước mùa mưa năm 1975.",
           answer: false,
           explain:
-            "Kế hoạch ban đầu là giải phóng miền Nam trong hai năm 1975 - 1976. Quyết định giải phóng trước mùa mưa năm 1975 chỉ được đưa ra sau các thắng lợi ở Tây Nguyên và Huế - Đà Nẵng.",
+            "Kế hoạch ban đầu là giải phóng miền Nam trong hai năm 1975 - 1976. Quyết định giải phóng trước mùa mưa năm 1975 chỉ được đưa ra vào cuối tháng 3-1975, khi cuộc Tổng tiến công đang thắng lớn.",
         },
         {
           text: "Việc rút ngắn kế hoạch hai năm xuống còn chưa đầy hai tháng cho thấy sự chỉ đạo chiến lược linh hoạt, biết nắm bắt và chớp thời cơ của Đảng.",

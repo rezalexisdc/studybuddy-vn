@@ -37,7 +37,7 @@ export default {
         head: ["Hình thức", "Ví dụ"],
         rows: [
           ["Tượng đài, quảng trường", "Quảng trường và tượng đài Hồ Chí Minh ở Mát-xcơ-va (Nga); tượng Người trong một công viên ở Mông-tơ-rơi (Pháp); công viên mang tên Người ở La Ha-ba-na (Cu-ba); quảng trường mang tên Người ở An-ta-na-na-ri-vô (Ma-đa-ga-xca)."],
-          ["Đường phố, trường học", "Nhiều đường phố, trường học ở các nước mang tên Hồ Chí Minh, như ở thủ đô của Mô-dăm-bích và Ăng-gô-la."],
+          ["Đường phố, trường học", "Ở nhiều nước có đường phố, trường học mang tên Hồ Chí Minh. Ví dụ: thủ đô của Mô-dăm-bích và thủ đô của Ăng-gô-la đều có đại lộ Hồ Chí Minh."],
           ["Khu di tích, nhà lưu niệm", "Những nơi Người từng sống và hoạt động ở Thái Lan, Trung Quốc và một số nước khác được giữ gìn làm nơi tưởng niệm."],
           ["Sách báo, nghệ thuật", "Nhiều cuốn sách, bài thơ, bài hát, bộ phim của tác giả nước ngoài viết về Người."],
         ],

@@ -44,7 +44,7 @@ export default {
     { type: "heading", text: "Tiến trình hoạt động cách mạng" },
     {
       type: "text",
-      text: "Có thể chia sự nghiệp của Hồ Chí Minh thành năm chặng. Mốc chia chặng là những bước ngoặt: tìm thấy con đường cứu nước (1920), Đảng ra đời (1930), về nước (1941), nước Việt Nam Dân chủ Cộng hoà ra đời (1945) và miền Bắc được giải phóng (1954).",
+      text: "Có thể chia sự nghiệp của Hồ Chí Minh thành sáu chặng. Mốc chia chặng là những bước ngoặt: tìm thấy con đường cứu nước (1920), Đảng ra đời (1930), về nước (1941), nước Việt Nam Dân chủ Cộng hoà ra đời (1945) và miền Bắc được giải phóng (1954).",
     },
     {
       type: "table",
@@ -84,7 +84,7 @@ export default {
   practice: [
     {
       kind: "choice",
-      q: "Hồ Chí Minh sinh ra và lớn lên ở tỉnh nào?",
+      q: "Quê hương của Hồ Chí Minh thuộc tỉnh nào?",
       options: ["Hà Tĩnh", "Nghệ An", "Thanh Hoá", "Quảng Bình"],
       answer: 1,
       explain: "Người sinh ngày 19-5-1890 tại xã Kim Liên, huyện Nam Đàn, tỉnh Nghệ An.",
@@ -99,7 +99,7 @@ export default {
         "Các phong trào yêu nước liên tiếp thất bại, cách mạng khủng hoảng về đường lối.",
       ],
       answer: 3,
-      explain: "Phong trào Cần vương, khởi nghĩa Yên Thế, các phong trào của Phan Bội Châu, Phan Châu Trinh đều thất bại, cho thấy cần một con đường mới. Pháp nổ súng xâm lược từ năm 1858, còn chính đảng của giai cấp công nhân đến năm 1930 mới ra đời.",
+      explain: "Phong trào Cần vương, các phong trào của Phan Bội Châu, Phan Châu Trinh đều thất bại, cho thấy cần một con đường mới. Pháp nổ súng xâm lược từ năm 1858, còn chính đảng của giai cấp công nhân đến năm 1930 mới ra đời.",
     },
     {
       kind: "choice",

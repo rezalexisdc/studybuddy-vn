@@ -166,7 +166,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Tháng 8-1945, phát xít Nhật đầu hàng Đồng minh. Quân Nhật ở Đông Dương hoang mang, chính quyền tay sai rệu rã, trong khi quân Đồng minh chưa kịp kéo vào. Khoảng thời gian ấy rất ngắn. Tại Tân Trào (Tuyên Quang), dù đang ốm nặng, Hồ Chí Minh vẫn nói với các đồng chí của mình rằng lúc này thời cơ thuận lợi đã tới, dù hi sinh tới đâu cũng phải kiên quyết giành cho được độc lập. Hội nghị toàn quốc của Đảng và Đại hội Quốc dân họp tại đây ngay sau đó đã tán thành chủ trương Tổng khởi nghĩa. Chỉ trong nửa cuối tháng 8, chính quyền trong cả nước đã về tay nhân dân.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Tháng 8-1945, phát xít Nhật đầu hàng Đồng minh. Quân Nhật ở Đông Dương hoang mang, chính quyền tay sai rệu rã, trong khi quân Đồng minh chưa kịp kéo vào. Khoảng thời gian ấy rất ngắn. Trước đó ít lâu, tại Tân Trào (Tuyên Quang), dù đang ốm nặng, Hồ Chí Minh đã căn dặn các đồng chí của mình rằng thời cơ thuận lợi đã tới, dù hi sinh tới đâu cũng phải kiên quyết giành cho được độc lập. Giữa tháng 8, Hội nghị toàn quốc của Đảng và Đại hội Quốc dân họp tại đây đã tán thành chủ trương Tổng khởi nghĩa. Chỉ trong nửa cuối tháng 8, chính quyền trong cả nước đã về tay nhân dân.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo đoạn tư liệu, chủ trương Tổng khởi nghĩa được quyết định tại Tân Trào.",
