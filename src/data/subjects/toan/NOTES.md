@@ -41,7 +41,10 @@ are things the shared pages could do better, plus one thing this folder adds.
 10. **Probability trees with word labels.** `tree()` in `figures.js` draws the middle labels over the branch
    lines when they are words ("Trúng"/"Trượt"); `11-cong-thuc-nhan-xac-suat` shrinks them with a `.replace()`.
    Fine for now; a font-size option in `tree()` would be cleaner.
-11. **Progress** is per device (localStorage), as CLAUDE.md says; nothing needed from Toán.
+11. **Grade 10 bảng biến thiên** have only the x and y rows, but `bbt()` always draws an f′ row, so
+   `10-ham-so-bac-hai` has its own small `bbt2`. `tree()` also cuts off long leaf labels, so the outfit tree in
+   `10-quy-tac-dem` is hand-drawn. Both would go away with options in `figures.js` (or the HTML block in item 3).
+12. **Progress** is per device (localStorage), as CLAUDE.md says; nothing needed from Toán.
 
 ## Content decisions worth knowing
 - The road map follows the 2018 programme's content, in the order most schools teach it. The three textbook
