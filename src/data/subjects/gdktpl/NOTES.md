@@ -33,11 +33,20 @@ questions that mention it (search the folder for the law's name).
 - Luật Hôn nhân và gia đình 2014; Luật Bình đẳng giới 2006; Luật Trẻ em 2016; Luật Giáo dục 2019 (amended 2025);
   Luật Khám bệnh, chữa bệnh 2023; Luật Di sản văn hoá 2024 (from 1 Jul 2025); Luật Bảo vệ môi trường 2020.
 - Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân 2015 (amended 2025); Luật Khiếu nại 2011;
-  Luật Tố cáo 2018; Luật Tiếp cận thông tin 2016; Luật Thực hiện dân chủ ở cơ sở 2022; Luật Báo chí;
-  Luật Tín ngưỡng, tôn giáo 2016; Luật Nghĩa vụ quân sự 2015; Luật Quốc phòng 2018; Luật Quốc tịch Việt Nam
+  Luật Tố cáo 2018 (both amended 2025, from 1 Jul 2026); Luật Tiếp cận thông tin 2016; Luật Thực hiện dân chủ ở
+  cơ sở 2022; Luật Báo chí; Luật Tín ngưỡng, tôn giáo 2016; Luật Nghĩa vụ quân sự 2015; Luật Quốc phòng 2018; Luật Quốc tịch Việt Nam
   2008 (amended 2025); Luật Biên giới quốc gia 2003; Luật Biển Việt Nam 2012.
 - International: Hiến chương Liên hợp quốc, Tuyên bố 1970 về các nguyên tắc của luật quốc tế, UNCLOS 1982,
   các hiệp định WTO, Công ước Viên 1980 (CISG).
+
+## Laws passed but not yet in force (December 2026): recheck when they start
+- Luật Tín ngưỡng, tôn giáo 2026 (07/2026/QH16, passed 23 Apr 2026) replaces the 2016 law from 1 Jan 2027.
+  Lesson `11-binh-dang-ton-giao` mentions it; recheck `11-tu-do-tin-nguong-ton-giao` too.
+- Luật Thực hiện dân chủ ở cơ sở (sửa đổi), passed 20 Nov 2026, in force 1 Mar 2027. Mentioned in
+  `11-tham-gia-quan-li-nha-nuoc`.
+- Bộ luật Hình sự (sửa đổi), passed 20 Nov 2026, in force 1 Mar 2027 (reported in the news; text not read).
+- A law passed 21 Nov 2026 (in force 1 Mar 2027) amends the Luật Bình đẳng giới and Bộ luật Lao động; reported to
+  change only which ministry is in charge. Check `11-binh-dang-gioi` when its text is published.
 
 ## How the content was checked
 - Every test and every lesson's practice questions were answered a second time by a reviewer who could not see
