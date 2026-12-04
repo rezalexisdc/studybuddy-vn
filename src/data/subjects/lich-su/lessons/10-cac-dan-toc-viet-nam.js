@@ -44,7 +44,7 @@ export default {
           ["Nam Á", "Môn - Khơ-me", "Khơ-me, Ba-na, Xơ-đăng, Cơ-ho, Hrê, Mnông"],
           ["Mông - Dao", "Mông - Dao", "Hmông, Dao, Pà Thẻn"],
           ["Thái - Ka-đai", "Tày - Thái", "Tày, Thái, Nùng, Sán Chay, Giáy, Lào"],
-          ["Thái - Ka-đai", "Ka-đai", "La Chí, La Ha, Cơ Lao, Pu Péo"],
+          ["Thái - Ka-đai", "Ka-đai", "La Chí, La Ha, Cờ Lao, Pu Péo"],
           ["Nam Đảo", "Mã Lai - Đa Đảo", "Gia-rai, Ê-đê, Chăm, Ra-glai, Chu-ru"],
           ["Hán - Tạng", "Hán", "Hoa, Ngái, Sán Dìu"],
           ["Hán - Tạng", "Tạng - Miến", "Hà Nhì, La Hủ, Lô Lô, Phù Lá, Cống, Si La"],

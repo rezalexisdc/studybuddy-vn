@@ -77,7 +77,7 @@ export default {
         head: ["Chữ viết", "Đặc điểm"],
         rows: [
           ["Chữ Hán", "Chữ viết chính thức trong văn bản nhà nước, giáo dục, thi cử"],
-          ["Chữ Nôm", "Do người Việt sáng tạo trên cơ sở chữ Hán để ghi tiếng Việt; được dùng rộng rãi trong sáng tác văn học từ thế kỉ XIII"],
+          ["Chữ Nôm", "Do người Việt sáng tạo trên cơ sở chữ Hán để ghi tiếng Việt; được dùng trong sáng tác văn học từ thời Trần (thế kỉ XIII)"],
           ["Chữ Quốc ngữ", "Dùng chữ cái La-tinh ghi âm tiếng Việt; hình thành từ thế kỉ XVII, gắn với hoạt động của các giáo sĩ phương Tây"],
         ],
       },

@@ -181,7 +181,7 @@ export default {
           explain: "Tư liệu nêu rõ chương trình làm đường, đưa điện, xây trường học và trạm y tế cho các xã đặc biệt khó khăn.",
         },
         {
-          text: "Việc mở trường phổ thông dân tộc nội trú thuộc nhóm chính sách xã hội, nhằm nâng cao dân trí và đào tạo nguồn cán bộ cho vùng dân tộc thiểu số.",
+          text: "Việc mở trường phổ thông dân tộc nội trú nhằm nâng cao dân trí và tạo nguồn cán bộ cho vùng dân tộc thiểu số.",
           answer: true,
           explain: "Giáo dục thuộc lĩnh vực xã hội trong chính sách dân tộc. Trường nội trú giúp học sinh vùng khó khăn có điều kiện học tập, tạo nguồn cán bộ người dân tộc thiểu số.",
         },
