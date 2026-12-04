@@ -167,19 +167,19 @@ export default {
       ],
     },
     {
-      q: r`Công ty sữa V nộp thuế đầy đủ và đóng bảo hiểm cho người lao động đúng quy định. Ngoài ra, mỗi năm công ty tự nguyện trích một phần lợi nhuận để tặng sữa cho trẻ em vùng khó khăn. Việc tặng sữa thể hiện hình thức trách nhiệm xã hội nào của doanh nghiệp?`,
+      q: r`Công ty sữa V nộp thuế đầy đủ và đóng bảo hiểm cho người lao động đúng quy định. Ngoài ra, mỗi năm công ty tự nguyện trích một phần lợi nhuận để làm từ thiện: tặng sữa miễn phí cho trẻ em vùng khó khăn. Hoạt động từ thiện này thể hiện hình thức trách nhiệm xã hội nào của doanh nghiệp?`,
       options: [
         r`Trách nhiệm kinh tế.`,
         r`Trách nhiệm pháp lí.`,
         r`Trách nhiệm đạo đức.`,
-        r`Trách nhiệm nhân văn (từ thiện, tự nguyện).`,
+        r`Trách nhiệm nhân văn (từ thiện, tình nguyện).`,
       ],
       answer: 3,
       steps: [
-        r`Câu hỏi chỉ hỏi về việc tặng sữa: công ty V tự nguyện bỏ lợi nhuận ra giúp trẻ em khó khăn, không ai bắt buộc.`,
-        r`Trách nhiệm xã hội của doanh nghiệp có bốn hình thức: kinh tế (làm ra sản phẩm tốt, có lãi), pháp lí (làm đúng luật, như nộp thuế, đóng bảo hiểm), đạo đức (kinh doanh trung thực, công bằng) và nhân văn (tự nguyện đóng góp cho cộng đồng).`,
-        r`Nộp thuế, đóng bảo hiểm là trách nhiệm pháp lí. Còn làm từ thiện, đóng góp cho cộng đồng là trách nhiệm nhân văn.`,
-        r`Vậy việc tặng sữa thể hiện trách nhiệm nhân văn (từ thiện, tự nguyện).`,
+        r`Câu hỏi chỉ hỏi về hoạt động từ thiện: công ty V tự nguyện bỏ lợi nhuận ra tặng sữa cho trẻ em khó khăn, không ai bắt buộc.`,
+        r`Trách nhiệm xã hội của doanh nghiệp có bốn hình thức: kinh tế (làm ra sản phẩm tốt, có lãi), pháp lí (làm đúng luật, như nộp thuế, đóng bảo hiểm), đạo đức (giữ đạo đức ngay trong việc kinh doanh: trung thực, công bằng, không gây hại) và nhân văn (làm từ thiện, tình nguyện, đóng góp cho cộng đồng).`,
+        r`Nộp thuế, đóng bảo hiểm là trách nhiệm pháp lí. Tặng sữa miễn phí không phải là cách công ty làm ăn buôn bán, nên không thuộc trách nhiệm đạo đức. Đó là hoạt động từ thiện, thuộc trách nhiệm nhân văn.`,
+        r`Vậy hoạt động này thể hiện trách nhiệm nhân văn (từ thiện, tình nguyện).`,
       ],
     },
     {
@@ -417,7 +417,7 @@ export default {
           answer: false,
           steps: [
             r`Ô tô được mua sau khi cưới bằng tiền lương của hai vợ chồng, nên là tài sản chung.`,
-            r`Theo Luật Hôn nhân và gia đình 2014, vợ chồng bình đẳng với nhau trong việc chiếm hữu, sử dụng, định đoạt tài sản chung, không phân biệt ai có thu nhập cao hơn. Việc định đoạt tài sản chung do vợ chồng thoả thuận.`,
+            r`Theo Luật Hôn nhân và gia đình 2014, vợ chồng bình đẳng với nhau trong việc chiếm hữu, sử dụng, định đoạt tài sản chung, không phân biệt ai có thu nhập cao hơn. Việc định đoạt tài sản chung do vợ chồng thoả thuận. Với tài sản phải đăng kí quyền sở hữu như ô tô, thoả thuận này còn phải lập thành văn bản.`,
             r`Anh Q bán ô tô mà không bàn với vợ là tự ý định đoạt tài sản chung.`,
             r`Vậy nhận định sai.`,
           ],

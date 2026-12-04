@@ -51,8 +51,8 @@ export default {
     {
       type: "list",
       items: [
-        r`Bắt buộc: dành cho người có quan hệ lao động (ví dụ làm việc theo hợp đồng lao động). Các chế độ: ốm đau, thai sản, hưu trí, tử tuất, tai nạn lao động và bệnh nghề nghiệp.`,
-        r`Tự nguyện: dành cho người không thuộc diện bắt buộc như nông dân, người buôn bán nhỏ, lao động tự do. Các chế độ chính: hưu trí, tử tuất, trợ cấp thai sản.`,
+        r`Bắt buộc: chủ yếu dành cho người có quan hệ lao động (ví dụ làm việc theo hợp đồng lao động). Từ 1/7/2025, chủ hộ kinh doanh có đăng kí kinh doanh cũng thuộc diện này. Các chế độ: ốm đau, thai sản, hưu trí, tử tuất, tai nạn lao động và bệnh nghề nghiệp.`,
+        r`Tự nguyện: dành cho người không thuộc diện bắt buộc như nông dân, người bán hàng rong, lao động tự do. Các chế độ chính: hưu trí, tử tuất, trợ cấp thai sản.`,
         r`Theo Luật Bảo hiểm xã hội 2024, người đủ tuổi nghỉ hưu cần đóng bảo hiểm xã hội từ đủ 15 năm trở lên để được hưởng lương hưu hằng tháng.`,
         r`Luật này còn có trợ cấp hưu trí xã hội: khoản trợ cấp hằng tháng do ngân sách nhà nước chi cho người cao tuổi không có lương hưu, đủ điều kiện theo luật. Người hưởng không phải đóng.`,
       ],
@@ -130,7 +130,7 @@ export default {
     },
     {
       kind: "choice",
-      q: r`Ông T, 45 tuổi, bán hàng ăn sáng tại nhà, không làm việc cho ai theo hợp đồng lao động. Ông muốn đóng tiền hằng tháng vào quỹ do Nhà nước tổ chức để khi hết tuổi lao động có lương hưu. Ông T nên tham gia loại hình nào?`,
+      q: r`Ông T, 45 tuổi, là nông dân, làm ruộng và nuôi cá của gia đình, không làm việc cho ai theo hợp đồng lao động. Ông muốn đóng tiền hằng tháng vào quỹ do Nhà nước tổ chức để khi hết tuổi lao động có lương hưu. Ông T nên tham gia loại hình nào?`,
       options: [
         r`Bảo hiểm thất nghiệp.`,
         r`Bảo hiểm xã hội bắt buộc.`,
@@ -139,7 +139,7 @@ export default {
       ],
       answer: 3,
       steps: [
-        r`Ông T tự kinh doanh nhỏ, không có hợp đồng lao động, nên không thuộc diện bảo hiểm xã hội bắt buộc và bảo hiểm thất nghiệp.`,
+        r`Ông T là nông dân tự làm ruộng, không có hợp đồng lao động, nên không thuộc diện bảo hiểm xã hội bắt buộc và bảo hiểm thất nghiệp.`,
         r`Ông muốn có lương hưu từ quỹ do Nhà nước tổ chức: lương hưu là chế độ của bảo hiểm xã hội.`,
         r`Bảo hiểm phi nhân thọ là bảo hiểm thương mại về tài sản, trách nhiệm dân sự, không trả lương hưu.`,
         r`Vậy ông T nên tham gia bảo hiểm xã hội tự nguyện.`,
