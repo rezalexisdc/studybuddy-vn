@@ -116,7 +116,7 @@ export default {
     {
       type: "key",
       title: "Thành tựu đi cùng trách nhiệm",
-      text: r`Công nghệ tế bào giúp nhân giống nhanh, bảo tồn loài quý, tạo giống mới và chữa bệnh. Nhưng nhân bản vô tính người và việc sử dụng phôi người gây nhiều tranh cãi về đạo đức, nên nhiều nước, trong đó có Việt Nam, cấm nhân bản vô tính người.`,
+      text: r`Công nghệ tế bào giúp nhân giống nhanh, bảo tồn loài quý, tạo giống mới và chữa bệnh. Nhưng nhân bản vô tính người và việc sử dụng phôi người gây nhiều tranh cãi về đạo đức, nên nhiều nước đã cấm nhân bản vô tính người.`,
     },
     { type: "heading", text: "Những chỗ dễ nhầm" },
     {

@@ -28,4 +28,13 @@ The optional "chuyên đề học tập" (3 per grade) are not included.
   4 Dec 2026 with separate scripts: no key errors, small wording fixes only.
 - Commit 75f269e ("work in progress snapshot, grade 11 chapter 2") holds the finished chapter 2 lessons: their
   numbers were recomputed by a separate script and their figures checked rendered after that commit. They are
-  reviewed, despite the commit message. The same holds for snapshot c3a165b (grade 11 chapter 4 plant lessons) snapshot bfa3ba6 (10-gioi-thieu-sinh-hoc) and snapshot eba31f6 (grade 10 cell structure lessons).
+  reviewed, despite the commit message. The same holds for snapshot c3a165b (grade 11 chapter 4 plant lessons), bfa3ba6 (10-gioi-thieu-sinh-hoc), eba31f6 (grade 10 cell structure lessons)
+  and 183a9a0 (grade 10 cell division lessons).
+- 4 Dec 2026: all 97 lessons, 3 practice tests and 3 mock tests are written. Every numeric answer was recomputed
+  by a separate script and every figure was looked at rendered. Mock test 3 had five questions that repeated mock
+  test 2; they were replaced. Part III still reuses two calculation types across papers (mark-recapture density,
+  birth/death rate of a deer population) with different numbers.
+- Conventions: aerobic respiration "khoảng 30-32 ATP" (questions that need a number state 32 and the NADH/FADH2
+  values); spelling "ti thể"; basic levels of organisation "tế bào, cơ thể, quần thể, quần xã, hệ sinh thái".
+- KaTeX `\text{}` rejects Vietnamese letters with diacritics (strict mode); write the words outside the math.
+- Possible next steps: more practice and mock tests; grade 10 is not examined, so its lessons are foundation only.
