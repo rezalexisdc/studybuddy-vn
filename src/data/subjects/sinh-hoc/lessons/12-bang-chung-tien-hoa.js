@@ -127,7 +127,7 @@ export default {
       steps: [
         r`Hỏi câu quan trọng nhất cho từng cặp: hai cơ quan có cùng nguồn gốc không?`,
         r`(1) Cánh dơi và tay người đều là chi trước của thú, cùng kiểu sắp xếp xương: cùng nguồn gốc, khác chức năng. Đây là cơ quan tương đồng.`,
-        r`(2) Cánh chim là chi trước có xương, cánh ong là phần phát triển từ lớp vỏ ngoài của lưng, không có xương: khác nguồn gốc, cùng chức năng bay. Đây là cơ quan tương tự.`,
+        r`(2) Cánh chim là chi trước có xương, cánh ong là nếp gấp của lớp vỏ ngoài (vỏ kitin) ở phần ngực, không có xương: khác nguồn gốc, cùng chức năng bay. Đây là cơ quan tương tự.`,
         r`(3) Gai xương rồng và tua cuốn đậu Hà Lan đều là lá biến dạng: cơ quan tương đồng.`,
         r`(4) Gai xương rồng là lá biến dạng, gai hoa hồng do biểu bì thân tạo thành: khác nguồn gốc, cơ quan tương tự.`,
         r`Kết luận: cặp (1) và (3) là cơ quan tương đồng nên là bằng chứng về nguồn gốc chung. Cặp (2) và (4) là cơ quan tương tự, chỉ phản ánh tiến hoá hội tụ.`,

@@ -140,7 +140,7 @@ export default {
     },
     {
       type: "example",
-      q: r`Trên một bãi đá ven biển có 15 loài động vật sống bám, trong đó có vẹm và một loài sao biển ăn vẹm. Trong một thí nghiệm, người ta bắt hết sao biển ra khỏi một ô thí nghiệm và giữ như vậy trong 5 năm. Kết quả: vẹm phủ kín gần hết mặt đá, số loài sống bám chỉ còn 8. Ở ô đối chứng (vẫn có sao biển), số loài vẫn là 15. Sao biển giữ vai trò gì trong quần xã này? Giải thích.`,
+      q: r`Trên một bãi đá ven biển có một loài sao biển ăn vẹm và 15 loài động vật sống bám trên đá, trong đó có vẹm. Trong một thí nghiệm, người ta bắt hết sao biển ra khỏi một ô thí nghiệm và giữ như vậy trong 5 năm. Kết quả: vẹm phủ kín gần hết mặt đá, số loài sống bám chỉ còn 8. Ở ô đối chứng (vẫn có sao biển), số loài sống bám vẫn là 15. Sao biển giữ vai trò gì trong quần xã này? Giải thích.`,
       steps: [
         r`So sánh hai ô: chỉ khác nhau ở chỗ có hay không có sao biển. Vậy việc mất sao biển là nguyên nhân làm số loài giảm từ 15 xuống 8.`,
         r`Sao biển ăn vẹm. Khi còn sao biển, số lượng vẹm bị kìm lại (khống chế sinh học), mặt đá còn chỗ trống cho các loài khác bám.`,
