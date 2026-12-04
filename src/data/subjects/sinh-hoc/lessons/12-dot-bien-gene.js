@@ -137,7 +137,7 @@ export default {
         r`Đột biến thay thế không làm đổi chiều dài gene. Nếu đề cho chiều dài không đổi, hãy nghĩ ngay đến thay thế.`,
         r`Không phải đột biến thay thế nào cũng làm đổi số liên kết hydrogen: thay A-T bằng T-A thì $H$ giữ nguyên.`,
         r`Không phải đột biến gene nào cũng làm đổi protein (đột biến đồng nghĩa), và không phải đột biến nào cũng có hại.`,
-        r`Thêm hoặc mất đúng 3 cặp nucleotide liền nhau không làm lệch khung đọc: chuỗi polypeptide chỉ thêm hoặc mất một amino acid. Đây không còn là đột biến điểm.`,
+        r`Thêm hoặc mất đúng 3 cặp nucleotide liền nhau không làm lệch khung đọc: chuỗi polypeptide thường chỉ thêm hoặc mất một amino acid (có thể đổi thêm một amino acid ở chỗ đột biến). Đây không còn là đột biến điểm.`,
         r`Cơ thể mang gene đột biến chưa chắc là thể đột biến: allele đột biến lặn ở thể dị hợp không biểu hiện ra kiểu hình.`,
       ],
     },

@@ -341,7 +341,7 @@ export default {
           explain: r`Glucose máu tăng sau bữa ăn kích thích các tế bào $\beta$ của đảo tuỵ tiết insulin. Insulin làm tế bào cơ thể tăng hấp thụ glucose và làm gan chuyển glucose thành glycogen dự trữ, nên glucose máu trở về khoảng $5$ mmol/L.`,
         },
         {
-          text: r`Ở người A, khi glucose máu xuống $4{,}8$ mmol/L ở phút 150, tuyến tuỵ tăng tiết glucagon làm gan phân giải glycogen thành glucose đưa vào máu.`,
+          text: r`Ở người A, khi glucose máu xuống $4{,}8$ mmol/L ở phút 150 (thấp hơn mức ban đầu), tuyến tuỵ tăng tiết glucagon làm gan phân giải glycogen thành glucose đưa vào máu.`,
           answer: true,
           explain: r`Khi glucose máu giảm xuống thấp hơn mức ổn định ban đầu, các tế bào $\alpha$ của đảo tuỵ tăng tiết glucagon. Glucagon làm gan phân giải glycogen thành glucose, nhờ đó glucose máu tăng trở lại $5{,}0$ mmol/L ở phút 180. Đây là cơ chế điều hoà ngược giữ cân bằng nội môi.`,
         },

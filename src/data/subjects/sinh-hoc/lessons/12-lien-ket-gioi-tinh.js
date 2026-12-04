@@ -45,7 +45,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Lai thuận", "Lai nghịch"],
+        head: ["Phép lai", "Lai thuận", "Lai nghịch"],
         rows: [
           [r`$P$`, "♀ mắt đỏ × ♂ mắt trắng", "♀ mắt trắng × ♂ mắt đỏ"],
           [r`$F_1$`, "100% mắt đỏ", "Tất cả ♀ mắt đỏ, tất cả ♂ mắt trắng"],
