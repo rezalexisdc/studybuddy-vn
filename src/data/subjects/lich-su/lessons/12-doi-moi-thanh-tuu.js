@@ -141,7 +141,7 @@ export default {
         "Từ nước thiếu lương thực, Việt Nam trở thành nước xuất khẩu gạo",
         "Hoàn thành phổ cập giáo dục tiểu học",
         "Ban hành Hiến pháp năm 2013",
-        "Tham gia lực lượng gìn giữ hoà bình của Liên hợp quốc",
+        "Cử lực lượng tham gia hoạt động gìn giữ hoà bình của Liên hợp quốc",
       ],
       answer: 0,
       explain: "Xuất khẩu gạo (từ năm 1989) là thành tựu kinh tế. Phổ cập giáo dục thuộc lĩnh vực xã hội, Hiến pháp năm 2013 thuộc lĩnh vực chính trị, còn tham gia gìn giữ hoà bình thuộc lĩnh vực đối ngoại, hội nhập quốc tế.",

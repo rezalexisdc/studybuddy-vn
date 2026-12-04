@@ -126,7 +126,7 @@ export default {
       q: "Ba chương trình kinh tế lớn được đề ra trong những năm đầu Đổi mới là gì?",
       options: [
         "Lương thực - thực phẩm, hàng tiêu dùng, hàng xuất khẩu",
-        "Công nghiệp nặng, giao thông vận tải, quốc phòng",
+        "Công nghiệp nặng, giao thông vận tải, công nghiệp quốc phòng",
         "Điện lực, dầu khí, luyện kim",
         "Công nghệ thông tin, du lịch, tài chính",
       ],

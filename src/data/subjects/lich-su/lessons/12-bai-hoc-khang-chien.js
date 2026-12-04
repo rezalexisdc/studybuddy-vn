@@ -158,8 +158,8 @@ export default {
       kind: "choice",
       q: "Trong mối quan hệ giữa sức mạnh dân tộc và sức mạnh thời đại, nhận định nào đúng?",
       options: [
-        "Sức mạnh thời đại giữ vai trò quyết định, sức mạnh dân tộc chỉ hỗ trợ",
-        "Sức mạnh dân tộc giữ vai trò quyết định, sức mạnh thời đại góp phần làm tăng thêm sức mạnh ấy",
+        "Sức mạnh thời đại giữ vai trò quyết định, sức mạnh dân tộc chỉ có tác dụng hỗ trợ thêm",
+        "Sức mạnh dân tộc giữ vai trò quyết định, sức mạnh thời đại là quan trọng",
         "Hai nguồn sức mạnh này tách rời, không liên quan đến nhau",
         "Chỉ cần sức mạnh dân tộc, không cần tranh thủ sự ủng hộ quốc tế",
       ],

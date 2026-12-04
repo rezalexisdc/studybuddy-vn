@@ -11,7 +11,7 @@ export default {
     { type: "heading", text: "Thế giới sau năm 1991 đi theo hướng nào?" },
     {
       type: "text",
-      text: "Năm 1991, Liên Xô tan rã, trật tự hai cực không còn. Thế giới không lập tức có ngay một trật tự mới. Thay vào đó, quan hệ quốc tế vận động theo bốn xu thế chính dưới đây.",
+      text: "Năm 1991, Liên Xô tan rã, trật tự hai cực không còn. Thế giới không lập tức có ngay một trật tự mới. Thay vào đó, quan hệ quốc tế vận động theo các xu thế chính dưới đây.",
     },
     {
       type: "table",
@@ -98,7 +98,7 @@ export default {
     {
       type: "key",
       title: "Ghi nhớ nhanh",
-      text: "Sau Chiến tranh lạnh, thế giới có bốn xu thế chính: đa cực, lấy phát triển kinh tế làm trọng tâm, đối thoại và hợp tác, toàn cầu hoá. Mỹ muốn lập trật tự đơn cực nhưng không thành. Trung Quốc, EU, Nga, Nhật Bản, Ấn Độ cùng các tổ chức quốc tế và khu vực ngày càng có ảnh hưởng. Xu thế đa cực đem lại cả thời cơ lẫn thách thức. Việt Nam chọn độc lập, tự chủ, đa phương hoá, đa dạng hoá quan hệ.",
+      text: "Sau Chiến tranh lạnh, thế giới có các xu thế chính: đa cực, lấy phát triển kinh tế làm trọng tâm, đối thoại và hợp tác, toàn cầu hoá. Mỹ muốn lập trật tự đơn cực nhưng không thành. Trung Quốc, EU, Nga, Nhật Bản, Ấn Độ cùng các tổ chức quốc tế và khu vực ngày càng có ảnh hưởng. Xu thế đa cực đem lại cả thời cơ lẫn thách thức. Việt Nam chọn độc lập, tự chủ, đa phương hoá, đa dạng hoá quan hệ.",
     },
   ],
   practice: [

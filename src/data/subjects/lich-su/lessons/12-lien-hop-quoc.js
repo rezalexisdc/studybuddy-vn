@@ -73,8 +73,8 @@ export default {
     },
     {
       type: "key",
-      title: "Mục tiêu hàng đầu và năm nguyên tắc",
-      text: "Mục tiêu hàng đầu của Liên hợp quốc là duy trì hoà bình và an ninh quốc tế. Năm nguyên tắc cơ bản: bình đẳng chủ quyền; tận tâm thực hiện nghĩa vụ quốc tế; giải quyết tranh chấp bằng biện pháp hoà bình; không đe doạ hoặc sử dụng vũ lực; không can thiệp vào công việc nội bộ của các nước.",
+      title: "Mục tiêu hàng đầu và các nguyên tắc",
+      text: "Mục tiêu hàng đầu của Liên hợp quốc là duy trì hoà bình và an ninh quốc tế. Các nguyên tắc cơ bản: bình đẳng chủ quyền; tận tâm thực hiện nghĩa vụ quốc tế; giải quyết tranh chấp bằng biện pháp hoà bình; không đe doạ hoặc sử dụng vũ lực; không can thiệp vào công việc nội bộ của các nước.",
     },
     { type: "heading", text: "Vai trò của Liên hợp quốc" },
     {
@@ -82,15 +82,13 @@ export default {
       text: "Từ năm 1945 đến nay, Liên hợp quốc hoạt động trên ba lĩnh vực lớn. Khi làm bài, hãy xếp mỗi văn kiện hay hoạt động vào đúng lĩnh vực của nó.",
     },
     {
-      type: "table",
-      table: {
-        head: ["Lĩnh vực", "Việc làm tiêu biểu"],
-        rows: [
-          ["Hoà bình, an ninh quốc tế", "Làm trung gian giải quyết xung đột, triển khai lực lượng gìn giữ hoà bình. Thúc đẩy giải trừ quân bị, ví dụ Hiệp ước Không phổ biến vũ khí hạt nhân (1968). Ra Tuyên bố về trao trả độc lập cho các nước và các dân tộc thuộc địa (1960), thúc đẩy xoá bỏ chủ nghĩa thực dân."],
-          ["Phát triển kinh tế, xã hội", "Hỗ trợ vốn, tri thức, kĩ thuật cho các nước qua các cơ quan chuyên môn. Đề ra các Mục tiêu Phát triển Thiên niên kỉ (2000) và 17 Mục tiêu Phát triển bền vững trong Chương trình nghị sự 2030 (thông qua năm 2015)."],
-          ["Quyền con người, văn hoá, xã hội", "Thông qua Tuyên ngôn Quốc tế Nhân quyền (1948) và nhiều công ước về quyền con người. Thúc đẩy giáo dục, y tế, bảo vệ di sản, chăm sóc trẻ em qua các tổ chức như UNESCO, WHO, UNICEF."],
-        ],
-      },
+      type: "list",
+      items: [
+        "Hoà bình, an ninh quốc tế: làm trung gian giải quyết xung đột, triển khai lực lượng gìn giữ hoà bình. Thúc đẩy giải trừ quân bị, ví dụ Hiệp ước Không phổ biến vũ khí hạt nhân (1968).",
+        "Cũng thuộc lĩnh vực hoà bình, an ninh: ra Tuyên bố về trao trả độc lập cho các nước và các dân tộc thuộc địa (1960), thúc đẩy xoá bỏ chủ nghĩa thực dân.",
+        "Phát triển kinh tế, xã hội: hỗ trợ vốn, tri thức, kĩ thuật cho các nước qua các cơ quan chuyên môn. Đề ra các Mục tiêu Phát triển Thiên niên kỉ (2000) và 17 Mục tiêu Phát triển bền vững (thông qua năm 2015).",
+        "Quyền con người, văn hoá, xã hội: thông qua Tuyên ngôn Quốc tế Nhân quyền (1948) và nhiều công ước về quyền con người. Thúc đẩy giáo dục, y tế, bảo vệ di sản, chăm sóc trẻ em qua UNESCO, WHO, UNICEF.",
+      ],
     },
     {
       type: "text",
@@ -120,7 +118,7 @@ export default {
     {
       type: "key",
       title: "Ghi nhớ nhanh",
-      text: "Liên hợp quốc ra đời khi Chiến tranh thế giới thứ hai sắp kết thúc, do nhu cầu gìn giữ hoà bình. Hiến chương được thông qua ở Xan Phran-xi-xcô, có hiệu lực ngày 24-10-1945. Mục tiêu hàng đầu là duy trì hoà bình và an ninh quốc tế, dựa trên năm nguyên tắc cơ bản. Vai trò gồm ba lĩnh vực: hoà bình và an ninh, phát triển, quyền con người. Việt Nam gia nhập ngày 20-9-1977, là thành viên thứ 149.",
+      text: "Liên hợp quốc ra đời khi Chiến tranh thế giới thứ hai sắp kết thúc, do nhu cầu gìn giữ hoà bình. Hiến chương được thông qua ở Xan Phran-xi-xcô, có hiệu lực ngày 24-10-1945. Mục tiêu hàng đầu là duy trì hoà bình và an ninh quốc tế, dựa trên các nguyên tắc cơ bản. Vai trò gồm ba lĩnh vực: hoà bình và an ninh, phát triển, quyền con người. Việt Nam gia nhập ngày 20-9-1977, là thành viên thứ 149.",
     },
   ],
   practice: [

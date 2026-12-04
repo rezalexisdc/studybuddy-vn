@@ -122,8 +122,8 @@ export default {
       kind: "choice",
       q: "Ngày 7-1-1979 gắn với sự kiện nào sau đây?",
       options: [
-        "Trung Quốc tuyên bố rút quân khỏi Việt Nam",
-        "Thủ đô Phnôm Pênh được giải phóng, chế độ Pôn Pốt bị lật đổ",
+        "Trung Quốc tuyên bố rút quân khỏi các tỉnh biên giới phía Bắc Việt Nam",
+        "Phnôm Pênh được giải phóng, chế độ Pôn Pốt bị lật đổ",
         "Quân Pôn Pốt đánh chiếm đảo Thổ Chu",
         "Quốc hội thông qua Luật Biển Việt Nam",
       ],
@@ -135,8 +135,8 @@ export default {
       q: "Ngày 17-2-1979, quân Trung Quốc mở cuộc tấn công dọc tuyến biên giới nào của Việt Nam?",
       options: [
         "Từ Hà Tiên (Kiên Giang) đến Tây Ninh",
-        "Từ Quảng Trị đến Kon Tum",
-        "Từ Điện Biên đến Nghệ An",
+        "Từ Hướng Hoá (Quảng Trị) đến Ngọc Hồi (Kon Tum)",
+        "Từ Sông Mã (Sơn La) đến Kỳ Sơn (Nghệ An)",
         "Từ Phong Thổ (Lai Châu) đến Móng Cái (Quảng Ninh)",
       ],
       answer: 3,
@@ -168,7 +168,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Từ sau năm 1975, Việt Nam bảo vệ chủ quyền biển, đảo bằng nhiều biện pháp. Về pháp lí, năm 1977 Chính phủ ra tuyên bố về các vùng biển của Việt Nam; năm 1994 Quốc hội phê chuẩn Công ước Liên hợp quốc về Luật Biển năm 1982; năm 2012 Quốc hội thông qua Luật Biển Việt Nam. Trên thực địa, lực lượng hải quân kiên trì giữ đảo, có lúc phải chịu hi sinh lớn như ở Gạc Ma năm 1988. Về ngoại giao, Việt Nam cùng các nước ASEAN kí với Trung Quốc Tuyên bố về ứng xử của các bên ở Biển Đông năm 2002. Chủ trương nhất quán của Việt Nam là giải quyết tranh chấp bằng biện pháp hoà bình, trên cơ sở luật pháp quốc tế.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Từ sau năm 1975, Việt Nam bảo vệ chủ quyền biển, đảo bằng nhiều biện pháp. Về pháp lí, năm 1977 Chính phủ ra tuyên bố về các vùng biển; năm 1994 Quốc hội phê chuẩn Công ước Liên hợp quốc về Luật Biển năm 1982; năm 2012 Quốc hội thông qua Luật Biển Việt Nam. Trên thực địa, lực lượng hải quân kiên trì giữ đảo, có lúc phải chịu hi sinh lớn như ở Gạc Ma năm 1988. Về ngoại giao, Việt Nam cùng các nước ASEAN kí với Trung Quốc Tuyên bố về ứng xử của các bên ở Biển Đông năm 2002. Chủ trương nhất quán là giải quyết tranh chấp bằng biện pháp hoà bình, trên cơ sở luật pháp quốc tế.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, Việt Nam phê chuẩn Công ước Liên hợp quốc về Luật Biển năm 1982 vào năm 1994.",
