@@ -80,7 +80,7 @@ export default {
         head: ["Nội dung", "Quần đảo Hoàng Sa", "Quần đảo Trường Sa"],
         rows: [
           ["Vị trí", "Phía bắc Biển Đông, ngang bờ biển miền Trung", "Phía nam Biển Đông, rộng hơn Hoàng Sa nhiều lần"],
-          ["Quy mô", "Khoảng 37 đảo, đá, bãi cạn; gồm nhóm An Vĩnh (phía đông) và nhóm Lưỡi Liềm (phía tây)", "Khoảng 100 đảo, đá, bãi cạn, bãi ngầm"],
+          ["Quy mô", "Hơn 37 đảo, đá, bãi cạn; gồm nhóm An Vĩnh (phía đông) và nhóm Lưỡi Liềm (phía tây)", "Hơn 100 đảo, đá, bãi cạn, bãi ngầm"],
           ["Đảo lớn nhất", "Phú Lâm", "Ba Bình"],
           ["Thuộc", "Thành phố Đà Nẵng", "Tỉnh Khánh Hoà"],
         ],

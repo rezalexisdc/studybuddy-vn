@@ -56,7 +56,7 @@ export default {
     {
       type: "key",
       title: "Bức tranh chung",
-      text: "Đến cuối thế kỉ XIX - đầu thế kỉ XX, hầu hết các nước Đông Nam Á đã trở thành thuộc địa của thực dân phương Tây. Pháp mất gần nửa thế kỉ (1858 - 1893) để chiếm xong ba nước Đông Dương. Xiêm là nước duy nhất trong khu vực giữ được độc lập.",
+      text: "Đến cuối thế kỉ XIX - đầu thế kỉ XX, hầu hết các nước Đông Nam Á đã trở thành thuộc địa của thực dân phương Tây. Pháp mất 35 năm (1858 - 1893) để chiếm xong ba nước Đông Dương. Xiêm là nước duy nhất trong khu vực giữ được độc lập.",
     },
     { type: "heading", text: "Thực dân cai trị thuộc địa như thế nào?" },
     {

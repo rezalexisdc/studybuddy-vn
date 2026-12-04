@@ -43,7 +43,7 @@ export default {
         head: ["Thời gian", "Nét chính"],
         rows: [
           ["Cuối thế kỉ XIX đến năm 1920", "Phong trào theo ý thức hệ phong kiến dần nhường chỗ cho khuynh hướng tư sản. Tiêu biểu: phong trào do Hô-xê Ri-dan, Bô-ni-pha-xi-ô khởi xướng và cuộc cách mạng 1896 - 1898 ở Phi-líp-pin; phong trào của Phan Bội Châu, Phan Châu Trinh ở Việt Nam."],
-          ["Năm 1920 đến năm 1945", "Xuất hiện thêm khuynh hướng vô sản. Đảng Cộng sản ra đời ở In-đô-nê-xi-a (1920), rồi ở Việt Nam, Mã Lai, Xiêm, Phi-líp-pin (1930). Từ năm 1940, nhân dân chống phát xít Nhật. Năm 1945, một số nước tuyên bố độc lập."],
+          ["Năm 1920 đến năm 1945", "Xuất hiện thêm khuynh hướng vô sản. Đảng Cộng sản ra đời ở In-đô-nê-xi-a (1920), rồi ở Việt Nam, Mã Lai, Xiêm, Phi-líp-pin (đầu những năm 30 của thế kỉ XX). Từ năm 1940, nhân dân chống phát xít Nhật. Năm 1945, một số nước tuyên bố độc lập."],
           ["Năm 1945 đến năm 1975", "Chống thực dân quay lại tái chiếm, lần lượt hoàn thành giành độc lập. Riêng Bru-nây tuyên bố độc lập năm 1984."],
         ],
       },
@@ -154,7 +154,7 @@ export default {
         "nhân dân chỉ đấu tranh chống phát xít Nhật.",
       ],
       answer: 0,
-      explain: "Từ năm 1920, đảng cộng sản lần lượt ra đời ở In-đô-nê-xi-a (1920), Việt Nam, Mã Lai, Xiêm, Phi-líp-pin (1930), nên khuynh hướng vô sản xuất hiện bên cạnh khuynh hướng tư sản. Nhật chỉ vào Đông Nam Á từ năm 1940.",
+      explain: "Từ năm 1920, đảng cộng sản lần lượt ra đời ở In-đô-nê-xi-a (1920), rồi Việt Nam, Mã Lai, Xiêm, Phi-líp-pin (đầu những năm 30 của thế kỉ XX), nên khuynh hướng vô sản xuất hiện bên cạnh khuynh hướng tư sản. Nhật chỉ vào Đông Nam Á từ năm 1940.",
     },
     {
       kind: "choice",
