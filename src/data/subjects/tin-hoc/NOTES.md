@@ -86,3 +86,5 @@ SQLite, and the stated results compared with the real output.
 - Facts written from memory and worth a check by a teacher: GIMP 2.10 menu and export wording (GIF animation,
   Fuzzy Select, Heal), Google Sites behaviour (publish again after edits, new pages added to the navigation),
   HeidiSQL menu names, Windows sharing menu names. The lessons say names can differ between versions.
+- Luật An ninh mạng is named without a year: the 2018 law may have been replaced by a newer cyber-security law
+  (passed late 2025, possibly in force from 2026). Not verified here; the lessons only state what such laws forbid.
