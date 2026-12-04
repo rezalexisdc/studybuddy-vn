@@ -40,7 +40,7 @@ export default {
           ["Năm 1836", "Vua Minh Mạng sai Phạm Hữu Nhật đưa thuyền ra Hoàng Sa đo đạc, cắm cột mốc chủ quyền"],
           ["Năm 1933", "Chính quyền Pháp, thay mặt Việt Nam, sáp nhập quần đảo Trường Sa vào tỉnh Bà Rịa"],
           ["Năm 1938", "Lập đơn vị hành chính ở quần đảo Hoàng Sa, thuộc tỉnh Thừa Thiên"],
-          ["Năm 1951", "Tại Hội nghị Xan Phran-xi-xcô, đại diện Việt Nam tuyên bố chủ quyền với hai quần đảo, không nước nào phản đối"],
+          ["Năm 1951", "Tại Hội nghị Xan Phran-xi-xcô, Thủ tướng Trần Văn Hữu, trưởng phái đoàn Việt Nam, tuyên bố chủ quyền với hai quần đảo; không đại biểu nào dự hội nghị phản đối tuyên bố này"],
           ["Từ năm 1956", "Chính quyền Việt Nam Cộng hoà tiếp quản, quản lí hai quần đảo sau khi Pháp rút"],
           ["Tháng 4-1975", "Quân Giải phóng giải phóng các đảo ở Trường Sa do quân đội Sài Gòn đóng giữ"],
           ["Năm 1982", "Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam thành lập huyện Hoàng Sa và huyện Trường Sa"],
@@ -74,7 +74,7 @@ export default {
     {
       type: "key",
       title: "UNCLOS 1982 và Luật Biển Việt Nam 2012",
-      text: "UNCLOS 1982 là công ước của Liên hợp quốc, được coi như hiến pháp về biển và đại dương; theo đó nước ven biển có lãnh hải rộng 12 hải lí và vùng đặc quyền kinh tế rộng 200 hải lí tính từ đường cơ sở. Việt Nam phê chuẩn năm 1994. Luật Biển Việt Nam 2012 là luật trong nước, cụ thể hoá công ước ấy cho các vùng biển, đảo của Việt Nam.",
+      text: "UNCLOS 1982 là công ước của Liên hợp quốc, được coi như hiến pháp về biển và đại dương; theo đó lãnh hải của nước ven biển rộng không quá 12 hải lí, vùng đặc quyền kinh tế kéo dài không quá 200 hải lí, đều tính từ đường cơ sở. Việt Nam phê chuẩn năm 1994. Luật Biển Việt Nam 2012 là luật trong nước, cụ thể hoá công ước ấy cho các vùng biển, đảo của Việt Nam.",
     },
 
     { type: "heading", text: "Chủ trương: giải quyết tranh chấp bằng biện pháp hoà bình" },
@@ -129,7 +129,7 @@ export default {
         "Tuyên bố chủ quyền của Việt Nam đối với quần đảo Hoàng Sa và quần đảo Trường Sa",
       ],
       answer: 3,
-      explain: "Tại hội nghị năm 1951, đại diện Việt Nam tuyên bố chủ quyền với hai quần đảo và không nước nào phản đối. DOC được kí năm 2002, Công ước Luật Biển được Việt Nam phê chuẩn năm 1994, hai huyện đảo được lập năm 1982.",
+      explain: "Tại hội nghị năm 1951, Thủ tướng Trần Văn Hữu, trưởng phái đoàn Việt Nam, tuyên bố chủ quyền với hai quần đảo và không đại biểu nào dự hội nghị phản đối tuyên bố này. DOC được kí năm 2002, Công ước Luật Biển được Việt Nam phê chuẩn năm 1994, hai huyện đảo được lập năm 1982.",
     },
     {
       kind: "choice",
