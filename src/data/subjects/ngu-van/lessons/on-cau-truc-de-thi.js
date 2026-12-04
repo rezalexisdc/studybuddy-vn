@@ -41,7 +41,7 @@ export default {
     },
     {
       type: "text",
-      text: "Hướng dẫn chấm chia điểm câu viết thành nhiều phần. Đoạn văn 2 điểm thường được chia: xác định đúng vấn đề (0,25), nội dung (1,25), kĩ năng lập luận (0,5), hình thức và diễn đạt (0,25). Bài văn 4 điểm thường được chia: xác định đúng vấn đề (0,25), nội dung (2,5), kĩ năng (0,75), hình thức, diễn đạt và sáng tạo (0,75). Mỗi phần nội dung lại tách thành từng ý, mỗi ý một mức điểm.",
+      text: "Hướng dẫn chấm chia điểm câu viết thành nhiều phần. Đoạn văn 2 điểm thường được chia: nội dung 1,25 (gồm 0,25 cho việc xác định đúng vấn đề và 1 điểm cho các ý triển khai), kĩ năng lập luận 0,5, hình thức và diễn đạt 0,25. Bài văn 4 điểm thường được chia: nội dung 2,5 (gồm 0,25 cho việc xác định đúng vấn đề và 2,25 cho các ý triển khai), kĩ năng 0,75, hình thức, diễn đạt và sáng tạo 0,75. Mỗi phần nội dung lại tách thành từng ý, mỗi ý một mức điểm.",
     },
     {
       type: "key",
@@ -105,7 +105,7 @@ export default {
       q: "Trong hướng dẫn chấm, phần nào của bài văn 4 điểm thường có nhiều điểm nhất?",
       options: ["Xác định đúng vấn đề nghị luận", "Nội dung: các ý triển khai vấn đề", "Chính tả, ngữ pháp", "Mở bài và kết bài"],
       answer: 1,
-      explain: "Phần nội dung (triển khai vấn đề thành các ý, có lí lẽ và dẫn chứng) thường chiếm khoảng 2,5 trên 4 điểm. Vì vậy đủ ý quan trọng hơn câu chữ bay bổng.",
+      explain: "Phần nội dung (xác định vấn đề rồi triển khai thành các ý, có lí lẽ và dẫn chứng) thường chiếm khoảng 2,5 trên 4 điểm. Vì vậy đủ ý quan trọng hơn câu chữ bay bổng.",
     },
   ],
 };
