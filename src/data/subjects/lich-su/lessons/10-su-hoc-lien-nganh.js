@@ -139,12 +139,12 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Tháng 12-2002, các nhà khảo cổ bắt đầu khai quật khu vực 18 Hoàng Diệu (Hà Nội). Dưới lòng đất hiện ra nền móng cung điện, giếng nước, gạch ngói và đồ gốm của nhiều thời kì nằm chồng lên nhau, từ thời Đại La đến các triều Lý, Trần, Lê. Để hiểu những dấu tích ấy, các nhà sử học đối chiếu chúng với những bộ sử cũ. Các nhà kiến trúc dựa vào chân cột và nền móng để hình dung dáng vẻ cung điện. Một số mẫu vật được đưa vào phòng thí nghiệm để xác định niên đại. Năm 2010, Khu Trung tâm Hoàng thành Thăng Long - Hà Nội được UNESCO ghi vào danh mục Di sản văn hoá thế giới.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Tháng 12-2002, các nhà khảo cổ bắt đầu khai quật khu vực 18 Hoàng Diệu (Hà Nội). Dưới lòng đất hiện ra nền móng cung điện, giếng nước, gạch ngói và đồ gốm của nhiều thời kì nằm chồng lên nhau, từ thời Đại La qua các triều Lý, Trần, Lê đến thời Nguyễn. Để hiểu những dấu tích ấy, các nhà sử học đối chiếu chúng với những bộ sử cũ. Các nhà kiến trúc dựa vào chân cột và nền móng để hình dung dáng vẻ cung điện. Một số mẫu vật được đưa vào phòng thí nghiệm để xác định niên đại. Năm 2010, Khu Trung tâm Hoàng thành Thăng Long - Hà Nội được UNESCO ghi vào danh mục Di sản văn hoá thế giới.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Cuộc khai quật ở 18 Hoàng Diệu chỉ tìm thấy dấu tích của một triều đại duy nhất.",
           answer: false,
-          explain: "Tư liệu cho biết dấu tích của nhiều thời kì nằm chồng lên nhau, từ thời Đại La đến các triều Lý, Trần, Lê.",
+          explain: "Tư liệu cho biết dấu tích của nhiều thời kì nằm chồng lên nhau, từ thời Đại La qua các triều Lý, Trần, Lê đến thời Nguyễn.",
         },
         {
           text: "Việc đối chiếu dấu tích khảo cổ với các bộ sử cũ cho thấy Khảo cổ học và Sử học bổ sung cho nhau.",

@@ -152,7 +152,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Trong các thế kỉ XVII - XVIII, Hội An là thương cảng sầm uất, nơi thuyền buôn nhiều nước ghé đến. Về sau cảng suy tàn, nhưng những dãy nhà gỗ, hội quán và Chùa Cầu vẫn còn khá nguyên vẹn. Các nhà nghiên cứu đã khảo sát, lập hồ sơ về lịch sử và giá trị của khu phố. Năm 1999, Đô thị cổ Hội An được UNESCO ghi vào danh mục Di sản văn hoá thế giới. Từ đó, khách du lịch đến ngày càng đông. Phần lớn tiền bán vé tham quan được dùng để tu bổ di tích và hỗ trợ người dân sửa nhà cổ. Việc tu sửa phải giữ đúng kiểu dáng và vật liệu truyền thống.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Trong các thế kỉ XVII - XVIII, Hội An là thương cảng sầm uất, nơi thuyền buôn nhiều nước ghé đến. Về sau cảng suy tàn, nhưng những dãy nhà gỗ, hội quán và Chùa Cầu vẫn còn khá nguyên vẹn. Các nhà nghiên cứu đã khảo sát, lập hồ sơ về lịch sử và giá trị của khu phố. Năm 1999, Đô thị cổ Hội An được UNESCO ghi vào danh mục Di sản văn hoá thế giới. Từ đó, khách du lịch đến ngày càng đông. Một phần tiền bán vé tham quan được dùng để tu bổ di tích và hỗ trợ người dân sửa nhà cổ. Việc tu sửa phải giữ đúng kiểu dáng và vật liệu truyền thống.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Đô thị cổ Hội An được UNESCO ghi vào danh mục Di sản văn hoá thế giới năm 1999.",

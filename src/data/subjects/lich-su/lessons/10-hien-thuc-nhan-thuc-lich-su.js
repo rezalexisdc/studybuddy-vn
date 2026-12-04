@@ -77,7 +77,7 @@ export default {
     {
       type: "list",
       items: [
-        "Sử liệu sơ cấp (sử liệu gốc): ra đời cùng thời với sự kiện, do người trong cuộc tạo ra. Ví dụ: bản thảo viết tay Lời kêu gọi toàn quốc kháng chiến (tháng 12-1946), ảnh chụp tại Điện Biên Phủ năm 1954.",
+        "Sử liệu sơ cấp (sử liệu gốc): ra đời cùng thời với sự kiện, do người trong cuộc tạo ra. Ví dụ: bản thảo Lời kêu gọi toàn quốc kháng chiến (tháng 12-1946), ảnh chụp tại Điện Biên Phủ năm 1954.",
         "Sử liệu thứ cấp: ra đời sau sự kiện, được biên soạn dựa trên sử liệu sơ cấp. Ví dụ: một cuốn sách nghiên cứu về cuộc kháng chiến chống Pháp viết năm 2000.",
       ],
     },
