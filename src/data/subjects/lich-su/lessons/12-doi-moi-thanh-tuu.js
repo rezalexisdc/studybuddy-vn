@@ -60,7 +60,7 @@ export default {
       type: "list",
       items: [
         "Xoá đói giảm nghèo: tỉ lệ hộ nghèo giảm từ hơn 58% (năm 1993) xuống còn dưới 3% (năm 2021). Việt Nam được Liên hợp quốc đánh giá là một điểm sáng về giảm nghèo.",
-        "Giáo dục: cả nước hoàn thành phổ cập giáo dục tiểu học năm 2000 và phổ cập giáo dục trung học cơ sở năm 2010.",
+        "Giáo dục: cả nước đã hoàn thành phổ cập giáo dục tiểu học, rồi phổ cập giáo dục trung học cơ sở; quy mô và chất lượng giáo dục được nâng lên.",
         "Y tế và đời sống: mạng lưới y tế mở rộng đến tuyến cơ sở, tuổi thọ trung bình tăng, thu nhập và mức sống của người dân được nâng lên rõ rệt.",
         "Văn hoá: xây dựng nền văn hoá tiên tiến, đậm đà bản sắc dân tộc. Nhiều di sản của Việt Nam được UNESCO ghi danh; giao lưu văn hoá với thế giới ngày càng rộng.",
       ],

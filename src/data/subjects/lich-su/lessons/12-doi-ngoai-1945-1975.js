@@ -11,21 +11,21 @@ export default {
     { type: "heading", text: "1945 - 1946: giữ vững chính quyền non trẻ" },
     {
       type: "text",
-      text: "Sau ngày 2-9-1945, nước Việt Nam Dân chủ Cộng hòa chưa được nước nào công nhận. Quân Trung Hoa Dân quốc kéo vào miền Bắc, quân Anh vào miền Nam và giúp Pháp quay lại xâm lược. Nhiệm vụ của đối ngoại lúc này là tránh phải đánh nhiều kẻ thù cùng một lúc.",
+      text: "Sau ngày 2-9-1945, nước Việt Nam Dân chủ Cộng hoà chưa được nước nào công nhận. Quân Trung Hoa Dân quốc kéo vào miền Bắc, quân Anh vào miền Nam và giúp Pháp quay lại xâm lược. Nhiệm vụ của đối ngoại lúc này là tránh phải đánh nhiều kẻ thù cùng một lúc.",
     },
     {
       type: "list",
       items: [
         "Chủ tịch Hồ Chí Minh nhiều lần gửi thư, điện đến Liên hợp quốc và người đứng đầu các nước lớn, đề nghị công nhận nền độc lập của Việt Nam.",
-        "Trước ngày 6-3-1946: hòa hoãn với quân Trung Hoa Dân quốc ở miền Bắc để tập trung đánh Pháp ở miền Nam.",
+        "Trước ngày 6-3-1946: hoà hoãn với quân Trung Hoa Dân quốc ở miền Bắc để tập trung đánh Pháp ở miền Nam.",
         "Ngày 6-3-1946: kí Hiệp định Sơ bộ với Pháp. Pháp công nhận Việt Nam là một quốc gia tự do; ta đồng ý cho 15 000 quân Pháp ra miền Bắc thay quân Trung Hoa Dân quốc.",
-        "Ngày 14-9-1946: sau khi Hội nghị Phông-ten-nơ-blô không có kết quả, Chủ tịch Hồ Chí Minh kí với Pháp bản Tạm ước để kéo dài thêm thời gian hòa bình.",
+        "Ngày 14-9-1946: sau khi Hội nghị Phông-ten-nơ-blô không có kết quả, Chủ tịch Hồ Chí Minh kí với Pháp bản Tạm ước để kéo dài thêm thời gian hoà bình.",
       ],
     },
     {
       type: "key",
-      title: "“Hòa để tiến”",
-      text: "Nhân nhượng có nguyên tắc: có thể nhường một số quyền lợi, nhưng không nhường độc lập, chủ quyền. Nhờ hai lần hòa hoãn, ta đuổi được quân Trung Hoa Dân quốc về nước và có thêm thời gian chuẩn bị cho cuộc kháng chiến lâu dài.",
+      title: "“Hoà để tiến”",
+      text: "Nhân nhượng có nguyên tắc: có thể nhường một số quyền lợi, nhưng không nhường độc lập, chủ quyền. Nhờ hai lần hoà hoãn, ta đuổi được quân Trung Hoa Dân quốc về nước và có thêm thời gian chuẩn bị cho cuộc kháng chiến lâu dài.",
     },
     { type: "heading", text: "1947 - 1954: phá thế bao vây, kết thúc chiến tranh" },
     {
@@ -56,12 +56,12 @@ export default {
         "Tăng cường quan hệ với Liên Xô, Trung Quốc và các nước xã hội chủ nghĩa, tranh thủ sự giúp đỡ về vật chất và tinh thần.",
         "Củng cố khối đoàn kết ba nước Đông Dương. Tháng 4-1970, Hội nghị cấp cao nhân dân ba nước Việt Nam, Lào, Cam-pu-chia họp, biểu thị quyết tâm cùng nhau chống Mỹ.",
         "Vận động nhân dân thế giới, kể cả nhân dân Mỹ, phản đối chiến tranh và ủng hộ Việt Nam.",
-        "Ở miền Nam, Mặt trận Dân tộc giải phóng miền Nam Việt Nam (1960) và Chính phủ Cách mạng lâm thời Cộng hòa miền Nam Việt Nam (1969) cũng mở rộng quan hệ quốc tế, phối hợp với ngoại giao miền Bắc.",
+        "Ở miền Nam, Mặt trận Dân tộc giải phóng miền Nam Việt Nam (1960) và Chính phủ Cách mạng lâm thời Cộng hoà miền Nam Việt Nam (1969) cũng mở rộng quan hệ quốc tế, phối hợp với ngoại giao miền Bắc.",
       ],
     },
     {
       type: "text",
-      text: "Từ năm 1967, Đảng chủ trương mở mặt trận ngoại giao, “vừa đánh vừa đàm”. Sau thắng lợi Xuân Mậu Thân 1968, Mỹ phải đến bàn thương lượng. Ngày 13-5-1968, cuộc đàm phán giữa Việt Nam Dân chủ Cộng hòa và Mỹ bắt đầu ở Pa-ri. Từ ngày 25-1-1969, hội nghị có bốn bên. Sau trận “Điện Biên Phủ trên không” cuối năm 1972, Mỹ buộc phải kí Hiệp định Pa-ri ngày 27-1-1973.",
+      text: "Từ năm 1967, Đảng chủ trương mở mặt trận ngoại giao, “vừa đánh vừa đàm”. Sau thắng lợi Xuân Mậu Thân 1968, Mỹ phải đến bàn thương lượng. Ngày 13-5-1968, cuộc đàm phán giữa Việt Nam Dân chủ Cộng hoà và Mỹ bắt đầu ở Pa-ri. Từ ngày 25-1-1969, hội nghị có bốn bên. Sau trận “Điện Biên Phủ trên không” cuối năm 1972, Mỹ buộc phải kí Hiệp định Pa-ri ngày 27-1-1973.",
     },
     {
       type: "table",
@@ -95,7 +95,7 @@ export default {
     {
       type: "key",
       title: "Ghi nhớ nhanh",
-      text: "1945 - 1946: hòa với Trung Hoa Dân quốc, rồi hòa với Pháp (Hiệp định Sơ bộ 6-3-1946, Tạm ước 14-9-1946) để có thời gian chuẩn bị kháng chiến. Năm 1950: Trung Quốc, Liên Xô công nhận Việt Nam, thế bao vây bị phá. Ngày 21-7-1954: Hiệp định Giơ-ne-vơ. Trong kháng chiến chống Mỹ: đoàn kết với các nước xã hội chủ nghĩa, ba nước Đông Dương và nhân dân thế giới, “vừa đánh vừa đàm”. Ngày 27-1-1973: Hiệp định Pa-ri.",
+      text: "1945 - 1946: hoà với Trung Hoa Dân quốc, rồi hoà với Pháp (Hiệp định Sơ bộ 6-3-1946, Tạm ước 14-9-1946) để có thời gian chuẩn bị kháng chiến. Năm 1950: Trung Quốc, Liên Xô công nhận Việt Nam, thế bao vây bị phá. Ngày 21-7-1954: Hiệp định Giơ-ne-vơ. Trong kháng chiến chống Mỹ: đoàn kết với các nước xã hội chủ nghĩa, ba nước Đông Dương và nhân dân thế giới, “vừa đánh vừa đàm”. Ngày 27-1-1973: Hiệp định Pa-ri.",
     },
   ],
   practice: [
@@ -109,11 +109,11 @@ export default {
         "Việt Nam được Liên hợp quốc kết nạp làm thành viên.",
       ],
       answer: 2,
-      explain: "Hòa với Pháp giúp ta đẩy quân Trung Hoa Dân quốc về nước, không phải đánh hai kẻ thù cùng lúc, có thêm thời gian chuẩn bị. Pháp mới chỉ công nhận Việt Nam là quốc gia tự do, chưa công nhận độc lập, thống nhất.",
+      explain: "Hoà với Pháp giúp ta đẩy quân Trung Hoa Dân quốc về nước, không phải đánh hai kẻ thù cùng lúc, có thêm thời gian chuẩn bị. Pháp mới chỉ công nhận Việt Nam là quốc gia tự do, chưa công nhận độc lập, thống nhất.",
     },
     {
       kind: "choice",
-      q: "Đầu năm 1950, nước đầu tiên công nhận và đặt quan hệ ngoại giao với Việt Nam Dân chủ Cộng hòa là",
+      q: "Đầu năm 1950, nước đầu tiên công nhận và đặt quan hệ ngoại giao với Việt Nam Dân chủ Cộng hoà là",
       options: ["Trung Quốc.", "Liên Xô.", "Thái Lan.", "Miến Điện."],
       answer: 0,
       explain: "Trung Quốc công nhận Việt Nam ngày 18-1-1950, Liên Xô ngày 30-1-1950. Ở Thái Lan và Miến Điện, trước đó ta mới đặt cơ quan đại diện, phòng thông tin.",
@@ -144,17 +144,17 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Sau thắng lợi của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968, Mỹ phải ngồi vào bàn thương lượng. Ngày 13-5-1968, cuộc đàm phán giữa Việt Nam Dân chủ Cộng hòa và Mỹ bắt đầu ở Pa-ri. Từ tháng 1-1969, hội nghị mở rộng thành bốn bên. Cuộc đấu trí kéo dài gần năm năm vì Mỹ luôn muốn thương lượng trên thế mạnh. Chỉ sau khi cuộc tập kích bằng máy bay B-52 vào Hà Nội, Hải Phòng cuối năm 1972 bị đánh bại, Mỹ mới chịu kí Hiệp định Pa-ri ngày 27-1-1973, cam kết tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Việt Nam và rút hết quân về nước.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Sau thắng lợi của cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân 1968, Mỹ phải ngồi vào bàn thương lượng. Ngày 13-5-1968, cuộc đàm phán giữa Việt Nam Dân chủ Cộng hoà và Mỹ bắt đầu ở Pa-ri. Từ tháng 1-1969, hội nghị mở rộng thành bốn bên. Cuộc đấu trí kéo dài gần năm năm vì Mỹ luôn muốn thương lượng trên thế mạnh. Chỉ sau khi cuộc tập kích bằng máy bay B-52 vào Hà Nội, Hải Phòng cuối năm 1972 bị đánh bại, Mỹ mới chịu kí Hiệp định Pa-ri ngày 27-1-1973, cam kết tôn trọng độc lập, chủ quyền, thống nhất, toàn vẹn lãnh thổ của Việt Nam và rút hết quân về nước.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Ngay từ khi bắt đầu, cuộc đàm phán ở Pa-ri đã là hội nghị bốn bên.",
           answer: false,
-          explain: "Theo đoạn tư liệu, lúc đầu (5-1968) chỉ có hai bên là Việt Nam Dân chủ Cộng hòa và Mỹ. Từ tháng 1-1969 mới có bốn bên.",
+          explain: "Theo đoạn tư liệu, lúc đầu (5-1968) chỉ có hai bên là Việt Nam Dân chủ Cộng hoà và Mỹ. Từ tháng 1-1969 mới có bốn bên.",
         },
         {
           text: "Hai bên tham gia thêm từ tháng 1-1969 là Mặt trận Dân tộc giải phóng miền Nam Việt Nam và chính quyền Sài Gòn.",
           answer: true,
-          explain: "Hội nghị bốn bên gồm Việt Nam Dân chủ Cộng hòa, Mặt trận Dân tộc giải phóng miền Nam Việt Nam (từ tháng 6-1969 là Chính phủ Cách mạng lâm thời), Mỹ và chính quyền Sài Gòn.",
+          explain: "Hội nghị bốn bên gồm Việt Nam Dân chủ Cộng hoà, Mặt trận Dân tộc giải phóng miền Nam Việt Nam (từ tháng 6-1969 là Chính phủ Cách mạng lâm thời), Mỹ và chính quyền Sài Gòn.",
         },
         {
           text: "Thắng lợi của trận “Điện Biên Phủ trên không” cuối năm 1972 trực tiếp buộc Mỹ phải kí Hiệp định Pa-ri.",
@@ -162,7 +162,7 @@ export default {
           explain: "Cuộc tập kích bằng B-52 là nỗ lực cuối cùng của Mỹ để ép ta nhượng bộ. Khi nó thất bại, Mỹ phải kí hiệp định.",
         },
         {
-          text: "Với Hiệp định Pa-ri, nhân dân Việt Nam đã hoàn thành cả hai nhiệm vụ “đánh cho Mỹ cút” và “đánh cho ngụy nhào”.",
+          text: "Với Hiệp định Pa-ri, nhân dân Việt Nam đã hoàn thành cả hai nhiệm vụ “đánh cho Mỹ cút” và “đánh cho nguỵ nhào”.",
           answer: false,
           explain: "Hiệp định Pa-ri buộc Mỹ rút quân, tức mới hoàn thành “đánh cho Mỹ cút”. Chính quyền Sài Gòn vẫn còn, phải đến mùa Xuân năm 1975 mới bị đánh đổ.",
         },

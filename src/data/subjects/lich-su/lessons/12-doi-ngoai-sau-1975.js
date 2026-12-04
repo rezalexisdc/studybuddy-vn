@@ -4,14 +4,14 @@ export default {
   goals: [
     "Trình bày được các hoạt động đối ngoại chủ yếu của Việt Nam trong giai đoạn 1975 - 1985.",
     "Trình bày được các hoạt động đối ngoại chủ yếu của Việt Nam từ khi Đổi mới (1986) đến nay.",
-    "Giải thích được vì sao Việt Nam chuyển sang đường lối đa phương hóa, đa dạng hóa quan hệ quốc tế.",
+    "Giải thích được vì sao Việt Nam chuyển sang đường lối đa phương hoá, đa dạng hoá quan hệ quốc tế.",
     "Nêu được ý nghĩa của hoạt động đối ngoại đối với vị thế của Việt Nam hiện nay.",
   ],
   blocks: [
     { type: "heading", text: "1975 - 1985: đối ngoại trong hoàn cảnh khó khăn" },
     {
       type: "text",
-      text: "Sau năm 1975, đất nước thống nhất nhưng bị chiến tranh tàn phá nặng nề. Việt Nam cần hòa bình và sự giúp đỡ từ bên ngoài để xây dựng lại. Trong khi đó, Chiến tranh lạnh vẫn tiếp diễn, Mỹ cấm vận Việt Nam, chiến tranh lại nổ ra ở biên giới Tây Nam và biên giới phía Bắc.",
+      text: "Sau năm 1975, đất nước thống nhất nhưng bị chiến tranh tàn phá nặng nề. Việt Nam cần hoà bình và sự giúp đỡ từ bên ngoài để xây dựng lại. Trong khi đó, Chiến tranh lạnh vẫn tiếp diễn, Mỹ cấm vận Việt Nam, chiến tranh lại nổ ra ở biên giới Tây Nam và biên giới phía Bắc.",
     },
     {
       type: "list",
@@ -31,20 +31,20 @@ export default {
     { type: "heading", text: "Từ năm 1986: đổi mới tư duy đối ngoại" },
     {
       type: "text",
-      text: "Cuối thập niên 80, đầu thập niên 90, thế giới thay đổi nhanh: Chiến tranh lạnh chấm dứt, Liên Xô tan rã, xu thế hòa dịu và toàn cầu hóa lan rộng. Nguồn viện trợ cũ không còn. Muốn phát triển, Việt Nam phải mở cửa và có thêm nhiều bạn.",
+      text: "Cuối thập niên 80, đầu thập niên 90, thế giới thay đổi nhanh: Chiến tranh lạnh chấm dứt, Liên Xô tan rã, xu thế hoà dịu và toàn cầu hoá lan rộng. Nguồn viện trợ cũ không còn. Muốn phát triển, Việt Nam phải mở cửa và có thêm nhiều bạn.",
     },
     {
       type: "list",
       items: [
         "Đại hội VI (12-1986) mở đầu công cuộc Đổi mới, trong đó có đổi mới về đối ngoại.",
-        "Đại hội VII (6-1991) tuyên bố: Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển.",
+        "Đại hội VII (6-1991) tuyên bố: Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hoà bình, độc lập và phát triển.",
         "Các đại hội sau bổ sung: Việt Nam là bạn, là đối tác tin cậy và là thành viên có trách nhiệm của cộng đồng quốc tế; chủ động và tích cực hội nhập quốc tế.",
       ],
     },
     {
       type: "key",
       title: "Đường lối đối ngoại thời Đổi mới",
-      text: "Độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ quốc tế. Nói gọn: giữ vững lợi ích quốc gia - dân tộc, làm bạn với mọi nước, không phân biệt chế độ chính trị.",
+      text: "Độc lập, tự chủ, hoà bình, hữu nghị, hợp tác và phát triển; đa phương hoá, đa dạng hoá quan hệ quốc tế. Nói gọn: giữ vững lợi ích quốc gia - dân tộc, làm bạn với mọi nước, không phân biệt chế độ chính trị.",
     },
     { type: "heading", text: "Những bước tiến lớn từ năm 1986 đến nay" },
     {
@@ -56,14 +56,14 @@ export default {
       table: {
         head: ["Thời gian", "Sự kiện"],
         rows: [
-          ["Tháng 11-1991", "Bình thường hóa quan hệ với Trung Quốc"],
-          ["Tháng 7-1995", "Bình thường hóa quan hệ với Mỹ; kí Hiệp định khung về hợp tác với Liên minh châu Âu (EU)"],
+          ["Tháng 11-1991", "Bình thường hoá quan hệ với Trung Quốc"],
+          ["Tháng 7-1995", "Bình thường hoá quan hệ với Mỹ; kí Hiệp định khung về hợp tác với Liên minh châu Âu (EU)"],
           ["Ngày 28-7-1995", "Trở thành thành viên thứ 7 của ASEAN"],
           ["Năm 1996", "Tham gia sáng lập Diễn đàn Hợp tác Á - Âu (ASEM)"],
           ["Năm 1998", "Gia nhập Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương (APEC)"],
           ["Năm 2007", "Trở thành thành viên thứ 150 của Tổ chức Thương mại Thế giới (WTO)"],
-          ["2008 - 2009 và 2020 - 2021", "Ủy viên không thường trực Hội đồng Bảo an Liên hợp quốc"],
-          ["Từ năm 2014", "Cử lực lượng tham gia hoạt động gìn giữ hòa bình của Liên hợp quốc"],
+          ["2008 - 2009 và 2020 - 2021", "Uỷ viên không thường trực Hội đồng Bảo an Liên hợp quốc"],
+          ["Từ năm 2014", "Cử lực lượng tham gia hoạt động gìn giữ hoà bình của Liên hợp quốc"],
         ],
       },
     },
@@ -74,13 +74,13 @@ export default {
         "Với láng giềng: giữ quan hệ đặc biệt với Lào, hợp tác toàn diện với Cam-pu-chia.",
         "Với ASEAN: là thành viên tích cực, đã đảm nhiệm vai trò Chủ tịch ASEAN (như các năm 2010 và 2020).",
         "Về kinh tế: kí nhiều hiệp định thương mại tự do, thu hút vốn đầu tư nước ngoài, mở rộng thị trường xuất khẩu.",
-        "Về chủ quyền: giải quyết các vấn đề biên giới, biển đảo bằng biện pháp hòa bình, trên cơ sở luật pháp quốc tế.",
+        "Về chủ quyền: giải quyết các vấn đề biên giới, biển đảo bằng biện pháp hoà bình, trên cơ sở luật pháp quốc tế.",
       ],
     },
     {
       type: "key",
       title: "Ý nghĩa",
-      text: "Từ chỗ bị bao vây, cấm vận, Việt Nam đã có quan hệ ngoại giao với hơn 190 nước. Đối ngoại góp phần giữ môi trường hòa bình, bảo vệ chủ quyền, đưa thêm vốn, công nghệ và thị trường về cho phát triển kinh tế, đồng thời nâng cao vị thế và uy tín của Việt Nam trên thế giới.",
+      text: "Từ chỗ bị bao vây, cấm vận, Việt Nam đã có quan hệ ngoại giao với hơn 190 nước. Đối ngoại góp phần giữ môi trường hoà bình, bảo vệ chủ quyền, đưa thêm vốn, công nghệ và thị trường về cho phát triển kinh tế, đồng thời nâng cao vị thế và uy tín của Việt Nam trên thế giới.",
     },
     {
       type: "example",
@@ -89,14 +89,14 @@ export default {
         "Đề hỏi điểm KHÁC của giai đoạn sau, nên loại những ý đã có từ giai đoạn 1975 - 1985.",
         "Quan hệ với láng giềng (Lào, Cam-pu-chia) và bảo vệ độc lập, chủ quyền là việc của cả hai giai đoạn: loại A và C.",
         "Việt Nam vào Liên hợp quốc từ năm 1977: loại D.",
-        "Trước Đổi mới, quan hệ chủ yếu là với Liên Xô và các nước xã hội chủ nghĩa. Từ Đổi mới, Việt Nam đa phương hóa, đa dạng hóa, muốn là bạn với tất cả các nước.",
+        "Trước Đổi mới, quan hệ chủ yếu là với Liên Xô và các nước xã hội chủ nghĩa. Từ Đổi mới, Việt Nam đa phương hoá, đa dạng hoá, muốn là bạn với tất cả các nước.",
         "Chọn B.",
       ],
     },
     {
       type: "key",
       title: "Ghi nhớ nhanh",
-      text: "1975 - 1985: hợp tác toàn diện với Liên Xô và các nước xã hội chủ nghĩa, vào Liên hợp quốc (20-9-1977), vào SEV (1978), nhưng bị bao vây, cấm vận. Từ năm 1986: đa phương hóa, đa dạng hóa, làm bạn với tất cả các nước. Mốc lớn: bình thường hóa với Trung Quốc (1991), với Mỹ và gia nhập ASEAN (1995), APEC (1998), WTO (2007). Kết quả: vị thế quốc tế của Việt Nam ngày càng cao.",
+      text: "1975 - 1985: hợp tác toàn diện với Liên Xô và các nước xã hội chủ nghĩa, vào Liên hợp quốc (20-9-1977), vào SEV (1978), nhưng bị bao vây, cấm vận. Từ năm 1986: đa phương hoá, đa dạng hoá, làm bạn với tất cả các nước. Mốc lớn: bình thường hoá với Trung Quốc (1991), với Mỹ và gia nhập ASEAN (1995), APEC (1998), WTO (2007). Kết quả: vị thế quốc tế của Việt Nam ngày càng cao.",
     },
   ],
   practice: [
@@ -113,11 +113,11 @@ export default {
       options: [
         "Việt Nam gia nhập Tổ chức Thương mại Thế giới (WTO).",
         "Việt Nam trở thành thành viên của ASEAN.",
-        "Việt Nam bình thường hóa quan hệ với Trung Quốc.",
+        "Việt Nam bình thường hoá quan hệ với Trung Quốc.",
         "Việt Nam gia nhập Diễn đàn APEC.",
       ],
       answer: 1,
-      explain: "Ngày 28-7-1995, Việt Nam trở thành thành viên thứ 7 của ASEAN. Bình thường hóa với Trung Quốc là năm 1991, gia nhập APEC năm 1998, WTO năm 2007.",
+      explain: "Ngày 28-7-1995, Việt Nam trở thành thành viên thứ 7 của ASEAN. Bình thường hoá với Trung Quốc là năm 1991, gia nhập APEC năm 1998, WTO năm 2007.",
     },
     {
       kind: "choice",
@@ -125,15 +125,15 @@ export default {
       options: [
         "Chỉ phát triển quan hệ với các nước xã hội chủ nghĩa.",
         "Tham gia liên minh quân sự với một nước lớn để bảo vệ chủ quyền.",
-        "Đa phương hóa, đa dạng hóa quan hệ quốc tế.",
+        "Đa phương hoá, đa dạng hoá quan hệ quốc tế.",
         "Hạn chế quan hệ kinh tế với bên ngoài để giữ độc lập, tự chủ.",
       ],
       answer: 2,
-      explain: "Từ Đổi mới, Việt Nam chủ trương là bạn với tất cả các nước, đa phương hóa, đa dạng hóa quan hệ, chủ động hội nhập quốc tế. Việt Nam không tham gia liên minh quân sự.",
+      explain: "Từ Đổi mới, Việt Nam chủ trương là bạn với tất cả các nước, đa phương hoá, đa dạng hoá quan hệ, chủ động hội nhập quốc tế. Việt Nam không tham gia liên minh quân sự.",
     },
     {
       kind: "choice",
-      q: "Việc Việt Nam hai lần được bầu làm Ủy viên không thường trực Hội đồng Bảo an Liên hợp quốc (2008 - 2009 và 2020 - 2021) chứng tỏ điều gì?",
+      q: "Việc Việt Nam hai lần được bầu làm Uỷ viên không thường trực Hội đồng Bảo an Liên hợp quốc (2008 - 2009 và 2020 - 2021) chứng tỏ điều gì?",
       options: [
         "Vị thế và uy tín quốc tế của Việt Nam ngày càng được nâng cao.",
         "Việt Nam đã có quyền phủ quyết các nghị quyết của Hội đồng Bảo an.",
@@ -141,11 +141,11 @@ export default {
         "Việt Nam đã tham gia một liên minh quân sự của các nước lớn.",
       ],
       answer: 0,
-      explain: "Ủy viên không thường trực do Đại hội đồng Liên hợp quốc bầu, nên trúng cử cho thấy sự tín nhiệm của cộng đồng quốc tế. Quyền phủ quyết chỉ thuộc về năm Ủy viên thường trực.",
+      explain: "Uỷ viên không thường trực do Đại hội đồng Liên hợp quốc bầu, nên trúng cử cho thấy sự tín nhiệm của cộng đồng quốc tế. Quyền phủ quyết chỉ thuộc về năm Uỷ viên thường trực.",
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Giữa thập niên 80, Việt Nam bị bao vây, cấm vận, trong khi kinh tế trong nước lâm vào khủng hoảng. Từ sau Đại hội VI (12-1986), Đảng từng bước đổi mới tư duy đối ngoại theo hướng thêm bạn, bớt thù. Đại hội VII (6-1991) tuyên bố Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển. Nhờ đó, Việt Nam bình thường hóa quan hệ với Trung Quốc năm 1991, với Mỹ năm 1995, gia nhập ASEAN năm 1995, tham gia APEC năm 1998 và trở thành thành viên Tổ chức Thương mại Thế giới năm 2007.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Giữa thập niên 80, Việt Nam bị bao vây, cấm vận, trong khi kinh tế trong nước lâm vào khủng hoảng. Từ sau Đại hội VI (12-1986), Đảng từng bước đổi mới tư duy đối ngoại theo hướng thêm bạn, bớt thù. Đại hội VII (6-1991) tuyên bố Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hoà bình, độc lập và phát triển. Nhờ đó, Việt Nam bình thường hoá quan hệ với Trung Quốc năm 1991, với Mỹ năm 1995, gia nhập ASEAN năm 1995, tham gia APEC năm 1998 và trở thành thành viên Tổ chức Thương mại Thế giới năm 2007.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo đoạn tư liệu, Việt Nam tham gia APEC trước khi gia nhập ASEAN.",
