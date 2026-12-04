@@ -60,7 +60,7 @@ export default {
     },
     {
       type: "text",
-      text: "Triều Hồ còn thống nhất đơn vị đo lường trong cả nước để việc buôn bán và thu thuế được thuận lợi. Nhà nước cũng lập cơ quan chữa bệnh cho dân, gọi là Quảng tế.",
+      text: "Triều Hồ còn thống nhất đơn vị đo lường trong cả nước để việc buôn bán và thu thuế được thuận lợi. Nhà nước cũng lập cơ quan chữa bệnh cho dân, gọi là Quảng tế thự.",
     },
     {
       type: "key",
