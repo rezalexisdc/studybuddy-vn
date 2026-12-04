@@ -20,7 +20,7 @@ export default {
       items: [
         "Ở triều đình, một số đại thần và công thần nắm quyền rất lớn, lấn át cả vua. Các phe phái tranh giành quyền lực, gây ra nhiều biến động trong cung đình.",
         "Ở địa phương, cả nước chỉ chia thành 5 đạo. Mỗi đạo rất rộng, người đứng đầu có nhiều quyền nên triều đình khó kiểm soát.",
-        "Đất nước đã ổn định và mở rộng, cần một bộ máy chặt chẽ, thống nhất hơn để quản lí.",
+        "Đất nước đã ổn định, cần một bộ máy chặt chẽ, thống nhất hơn để quản lí.",
       ],
     },
     {
@@ -39,7 +39,7 @@ export default {
         rows: [
           ["Trung ương", "Bãi bỏ các chức quan đại thần có quyền lực lớn như Tướng quốc, Đại hành khiển. Vua trực tiếp điều hành 6 bộ: Lại, Hộ, Lễ, Binh, Hình, Công."],
           ["Giám sát", "Đặt 6 tự giúp việc cho 6 bộ và 6 khoa để theo dõi, giám sát 6 bộ. Ngự sử đài giám sát quan lại nói chung."],
-          ["Địa phương", "Năm 1466, bỏ 5 đạo, chia cả nước thành 12 đạo thừa tuyên và phủ Trung Đô (kinh thành Thăng Long). Năm 1471, lập thêm thừa tuyên Quảng Nam, thành 13 đạo thừa tuyên."],
+          ["Địa phương", "Năm 1466, bỏ 5 đạo, chia cả nước thành 12 đạo thừa tuyên và phủ Trung Đô (vùng kinh đô). Năm 1471, lập thêm thừa tuyên Quảng Nam, thành 13 đạo thừa tuyên."],
           ["Dưới đạo", "Phủ, huyện (miền núi là châu), xã."],
         ],
       },
@@ -113,9 +113,9 @@ export default {
     {
       kind: "choice",
       q: "Bộ luật được ban hành năm 1483 dưới thời Lê Thánh Tông có tên là gì?",
-      options: ["Quốc triều hình luật", "Hình thư", "Hoàng Việt luật lệ", "Hình luật"],
+      options: ["Quốc triều hình luật", "Hình thư", "Hoàng Việt luật lệ", "Đại Việt sử kí toàn thư"],
       answer: 0,
-      explain: "Quốc triều hình luật (Luật Hồng Đức) ban hành năm 1483. Hình thư là luật thời Lý, Hình luật là luật thời Trần, Hoàng Việt luật lệ là luật thời Nguyễn.",
+      explain: "Quốc triều hình luật (Luật Hồng Đức) ban hành năm 1483. Hình thư là bộ luật thời Lý, Hoàng Việt luật lệ là bộ luật thời Nguyễn, còn Đại Việt sử kí toàn thư là một bộ sử chứ không phải bộ luật.",
     },
     {
       kind: "choice",
