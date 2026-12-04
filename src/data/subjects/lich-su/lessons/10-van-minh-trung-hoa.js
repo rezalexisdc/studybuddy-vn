@@ -85,9 +85,9 @@ export default {
       type: "list",
       items: [
         "Toán học: sách Cửu chương toán thuật (thời Hán) tổng hợp tri thức toán học. Thế kỉ V, Tổ Xung Chi tính được số pi nằm giữa 3,1415926 và 3,1415927.",
-        "Thiên văn và lịch: ghi chép sớm về nhật thực, nguyệt thực. Làm ra nông lịch, chia năm thành các tiết để làm ruộng. Trương Hành (thời Hán) chế ra dụng cụ báo động đất.",
+        "Thiên văn và lịch: ghi chép sớm về nhật thực, nguyệt thực. Làm ra nông lịch, chia năm thành các tiết để làm ruộng. Trương Hành (thời Hán) chế ra dụng cụ phát hiện động đất (địa động nghi).",
         "Y học: bộ Hoàng đế nội kinh, danh y Hoa Đà giỏi phẫu thuật, Lý Thời Trân (thời Minh) soạn Bản thảo cương mục về các vị thuốc.",
-        "Kiến trúc: Vạn Lý Trường Thành, lăng Tần Thuỷ Hoàng, Tử Cấm Thành ở Bắc Kinh. Hội hoạ và thư pháp (nghệ thuật viết chữ) cũng rất phát triển.",
+        "Kiến trúc: Vạn Lí Trường Thành, lăng Tần Thuỷ Hoàng, Tử Cấm Thành ở Bắc Kinh. Hội hoạ và thư pháp (nghệ thuật viết chữ) cũng rất phát triển.",
       ],
     },
     {

@@ -43,7 +43,7 @@ export default {
     {
       type: "list",
       items: [
-        "Có nhà nước: bộ máy quản lí xã hội thay cho tổ chức thị tộc, bộ lạc. Đây là dấu hiệu quan trọng nhất.",
+        "Có nhà nước: bộ máy quản lí xã hội thay cho tổ chức thị tộc, bộ lạc.",
         "Có chữ viết: nhờ chữ viết, tri thức được ghi lại và truyền đi chính xác hơn nhiều so với truyền miệng.",
         "Có đô thị: nơi tập trung dân cư, thủ công nghiệp, buôn bán và bộ máy cai trị.",
         "Có những tiến bộ về tổ chức xã hội, đạo đức và kĩ thuật.",
@@ -115,7 +115,7 @@ export default {
     },
     {
       kind: "choice",
-      q: "Dấu hiệu quan trọng nhất cho biết một xã hội đã bước vào thời kì văn minh là",
+      q: "Dấu hiệu nào sau đây cho biết một xã hội đã bước vào thời kì văn minh?",
       options: [
         "con người biết dùng lửa",
         "con người biết chế tác công cụ bằng đá",

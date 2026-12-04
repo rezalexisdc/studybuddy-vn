@@ -16,7 +16,7 @@ export default {
     {
       type: "key",
       title: "Thời gian và nơi khởi đầu",
-      text: "Phong trào Văn hoá Phục hưng khởi đầu ở I-ta-li-a, tiêu biểu là thành thị Phi-ren-xê, rồi lan sang Pháp, Anh, Đức, Tây Ban Nha, Hà Lan... và phát triển rực rỡ trong các thế kỉ XV - XVII.",
+      text: "Phong trào Văn hoá Phục hưng khởi đầu ở I-ta-li-a từ thế kỉ XIV, tiêu biểu là thành thị Phi-ren-xê, rồi lan sang Pháp, Anh, Đức, Tây Ban Nha, Hà Lan... Phong trào phát triển rực rỡ nhất trong thế kỉ XV - XVI và kéo dài đến thế kỉ XVII.",
     },
     { type: "heading", text: "Vì sao có phong trào Văn hoá Phục hưng?" },
     {
@@ -66,7 +66,7 @@ export default {
         head: ["Nghệ sĩ I-ta-li-a", "Tác phẩm tiêu biểu"],
         rows: [
           ["Lê-ô-na đơ Vanh-xi", "Tranh Bữa ăn tối cuối cùng, Nàng Mô-na Li-da (La Giô-công-đơ)"],
-          ["Mi-ken-lăng-giơ", "Tượng Đa-vít, tranh Sáng tạo thế giới trên trần nhà nguyện Xi-xtin"],
+          ["Mi-ken-lăng-giơ", "Tượng Đa-vít, các bức bích hoạ trên trần nhà nguyện Xi-xtin"],
           ["Ra-pha-en", "Tranh Trường học A-ten, các bức tranh Đức Mẹ"],
         ],
       },
@@ -94,7 +94,7 @@ export default {
     },
     {
       type: "text",
-      text: "Toán học, vật lí, y học cũng tiến nhanh. Về triết học, Ph. Bê-cơn (Anh) và Đê-các-tơ (Pháp) đề cao kinh nghiệm, thực nghiệm và lí trí của con người, mở đường cho triết học duy vật và khoa học thời cận đại.",
+      text: "Toán học, vật lí, y học cũng tiến nhanh. Về triết học, Ph. Bê-cơn (Anh) và Đê-các-tơ (Pháp) đề cao kinh nghiệm, thực nghiệm và lí trí của con người, mở đường cho tư tưởng và khoa học thời cận đại.",
     },
     { type: "heading", text: "Ý nghĩa" },
     {
@@ -119,7 +119,7 @@ export default {
     {
       type: "key",
       title: "Ghi nhớ nhanh",
-      text: "Phong trào Văn hoá Phục hưng khởi đầu ở I-ta-li-a rồi lan khắp Tây Âu, rực rỡ trong các thế kỉ XV - XVII. Nguyên nhân sâu xa: kinh tế tư bản chủ nghĩa hình thành, giai cấp tư sản cần một nền văn hoá mới, trong khi Giáo hội kìm hãm. Tư tưởng chủ đạo là chủ nghĩa nhân văn, đề cao con người. Tên tuổi lớn: Đan-tê, Sếch-xpia, Xéc-van-tét, Lê-ô-na đơ Vanh-xi, Mi-ken-lăng-giơ, Cô-péc-ních, Ga-li-lê. Đây là cuộc đấu tranh đầu tiên của tư sản chống phong kiến trên lĩnh vực văn hoá, tư tưởng.",
+      text: "Phong trào Văn hoá Phục hưng khởi đầu ở I-ta-li-a từ thế kỉ XIV rồi lan khắp Tây Âu, kéo dài đến thế kỉ XVII. Nguyên nhân sâu xa: kinh tế tư bản chủ nghĩa hình thành, giai cấp tư sản cần một nền văn hoá mới, trong khi Giáo hội kìm hãm. Tư tưởng chủ đạo là chủ nghĩa nhân văn, đề cao con người. Tên tuổi lớn: Đan-tê, Sếch-xpia, Xéc-van-tét, Lê-ô-na đơ Vanh-xi, Mi-ken-lăng-giơ, Cô-péc-ních, Ga-li-lê. Đây là cuộc đấu tranh đầu tiên của tư sản chống phong kiến trên lĩnh vực văn hoá, tư tưởng.",
     },
   ],
   practice: [

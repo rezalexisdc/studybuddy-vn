@@ -43,6 +43,9 @@ A teacher's read-through against the textbook in use would still be worth doing.
   China 1942-1943: left out or given only to the month.
 - Hoàng Sa and Trường Sa are described as belonging to Đà Nẵng and Khánh Hoà without naming the unit type:
   textbooks say "huyện đảo", the units became "đặc khu" in 2025.
+- Place names follow the province merger of July 2025 where it matters (e.g. Mỹ Sơn "nay thuộc Đà Nẵng, trước
+  thuộc Quảng Nam"); textbooks printed earlier use the old provinces. No question depends on a province name
+  that changed.
 - Quotations are kept only where the exact wording was confirmed: "Chúng ta thà hy sinh tất cả, chứ nhất định
   không chịu mất nước, nhất định không chịu làm nô lệ" (19-12-1946), "Không có gì quý hơn độc lập, tự do"
   (1966), "Đem sức ta mà tự giải phóng cho ta" (1945). The Tuyên ngôn Độc lập is paraphrased, not quoted.

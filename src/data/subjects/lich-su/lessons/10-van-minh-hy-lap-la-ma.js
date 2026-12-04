@@ -162,7 +162,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Ở A-ten vào thế kỉ V TCN, mọi công dân nam từ 18 tuổi trở lên đều có quyền dự Đại hội nhân dân. Tại đây họ thảo luận và biểu quyết những việc lớn của thành bang như chiến tranh, hoà bình hay bầu người giữ các chức vụ. Nhiều chức vụ được chọn bằng cách bốc thăm, và người làm việc công được trả lương, nên dân nghèo cũng có thể tham gia. Tuy vậy, phụ nữ, kiều dân và nô lệ đứng ngoài các quyền ấy. Số nô lệ ở A-ten rất đông, họ làm phần lớn công việc nặng nhọc nhưng không được coi là công dân.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Ở A-ten vào thế kỉ V TCN, mọi công dân nam trưởng thành đều có quyền dự Đại hội nhân dân. Tại đây họ thảo luận và biểu quyết những việc lớn của thành bang như chiến tranh, hoà bình hay bầu người giữ các chức vụ. Nhiều chức vụ được chọn bằng cách bốc thăm, và người làm việc công được trả lương, nên dân nghèo cũng có thể tham gia. Tuy vậy, phụ nữ, kiều dân và nô lệ đứng ngoài các quyền ấy. Số nô lệ ở A-ten rất đông, họ làm phần lớn công việc nặng nhọc nhưng không được coi là công dân.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Ở A-ten, Đại hội nhân dân là nơi công dân thảo luận và biểu quyết những việc lớn của thành bang.",
@@ -172,7 +172,7 @@ export default {
         {
           text: "Mọi người sống ở A-ten, kể cả phụ nữ và kiều dân, đều được dự Đại hội nhân dân.",
           answer: false,
-          explain: "Chỉ công dân nam từ 18 tuổi trở lên mới được dự. Tư liệu nêu phụ nữ, kiều dân và nô lệ đứng ngoài các quyền ấy.",
+          explain: "Chỉ công dân nam trưởng thành mới được dự. Tư liệu nêu phụ nữ, kiều dân và nô lệ đứng ngoài các quyền ấy.",
         },
         {
           text: "Thể chế chính trị của A-ten giống với chế độ quân chủ chuyên chế ở các quốc gia cổ đại phương Đông.",

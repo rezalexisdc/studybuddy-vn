@@ -40,11 +40,11 @@ export default {
     { type: "heading", text: "Chữ viết và văn học" },
     {
       type: "text",
-      text: "Từ hơn 3000 năm TCN, người Ai Cập đã có chữ viết. Đó là chữ tượng hình: dùng hình vẽ để diễn tả sự vật, về sau thêm các kí hiệu ghi ý và ghi âm. Chữ được khắc trên đá, viết trên gỗ, da và nhiều nhất là trên giấy làm từ thân cây pa-pi-rút mọc ven sông Nin.",
+      text: "Từ hơn 3000 năm TCN, người Ai Cập đã có chữ viết. Đó là chữ tượng hình: dùng hình vẽ để diễn tả sự vật, về sau thêm các kí hiệu ghi ý và ghi âm. Chữ được khắc trên đá, viết trên gỗ, da và trên giấy làm từ thân cây pa-pi-rút mọc ven sông Nin.",
     },
     {
       type: "text",
-      text: "Nhờ có chữ và giấy, người Ai Cập ghi lại được nhiều thần thoại, truyện kể, thơ ca. Hai truyện thường được nhắc đến là “Truyện hai anh em” và “Nói Thật và Nói Láo”. Chữ viết cũng là phương tiện để ghi chép việc cai trị và lưu giữ tri thức khoa học.",
+      text: "Nhờ có chữ và giấy, người Ai Cập ghi lại được nhiều thần thoại, truyện kể, thơ ca. Một truyện nổi tiếng còn lưu lại đến nay là “Truyện hai anh em”. Chữ viết cũng là phương tiện để ghi chép việc cai trị và lưu giữ tri thức khoa học.",
     },
     { type: "heading", text: "Khoa học: sinh ra từ nhu cầu đời sống" },
     {
@@ -122,7 +122,7 @@ export default {
         "Chữ Phạn, viết trên lá cọ",
       ],
       answer: 0,
-      explain: "Người Ai Cập dùng chữ tượng hình và viết nhiều nhất trên giấy làm từ cây pa-pi-rút. Chữ hình nêm trên đất sét là của Lưỡng Hà, chữ giáp cốt của Trung Hoa, chữ Phạn của Ấn Độ.",
+      explain: "Người Ai Cập dùng chữ tượng hình và thường viết trên giấy làm từ cây pa-pi-rút. Chữ hình nêm trên đất sét là của Lưỡng Hà, chữ giáp cốt của Trung Hoa, chữ Phạn của Ấn Độ.",
     },
     {
       kind: "choice",

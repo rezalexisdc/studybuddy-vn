@@ -78,7 +78,7 @@ export default {
       type: "list",
       items: [
         "Toán học: sáng tạo hệ thống 10 chữ số, quan trọng nhất là chữ số 0. Nhờ đó việc viết số và tính toán gọn hơn hẳn. Người Ả Rập học hệ chữ số này rồi truyền sang châu Âu, vì thế nó hay bị gọi nhầm là chữ số Ả Rập.",
-        "Thiên văn: sớm làm ra lịch, biết Trái Đất và Mặt Trăng có dạng hình cầu.",
+        "Thiên văn: sớm làm ra lịch, biết Trái Đất có dạng hình cầu và tự quay quanh trục của nó.",
         "Y học: biết dùng thảo dược để chữa bệnh và biết phẫu thuật.",
       ],
     },
