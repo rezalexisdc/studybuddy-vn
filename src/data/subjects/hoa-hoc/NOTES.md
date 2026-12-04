@@ -16,3 +16,8 @@ trả lời ngắn x 0,25 (tổng 10 điểm). Đề năm 2026 giữ cấu trúc
   quen thuộc ở dạng đơn chất, vật liệu gọi bằng tên tiếng Việt (sắt, đồng, nhôm, kẽm, bạc, vàng).
 - Thể tích khí ở điều kiện chuẩn (25 °C, 1 bar): 24,79 L/mol. Hằng số Faraday: 96 500 C/mol.
 - Nguyên tử khối dùng số nguyên như đề thi (Cl = 35,5; Cu = 64; Zn = 65; Ag = 108; Ba = 137).
+
+## Trang bài học: tiêu đề không hiện được công thức
+`Lesson.jsx` hiện `heading.text`, `key.title`, `example.title`, `figure.caption` và `title` của bài dưới dạng chữ
+thường (không qua `MathText`). Các bài Hóa học vì vậy dùng kí tự Unicode (KMnO₄, Fe²⁺) hoặc tránh công thức ở
+những chỗ đó. Nếu cho các trường này đi qua `MathText` thì viết được `$\mathrm{KMnO_4}$` như phần còn lại.
