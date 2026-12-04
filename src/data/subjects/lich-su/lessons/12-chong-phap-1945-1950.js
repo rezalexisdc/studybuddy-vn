@@ -58,7 +58,7 @@ export default {
     {
       type: "key",
       title: "Đường lối kháng chiến",
-      text: "Kháng chiến toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế. Đường lối được thể hiện trong ba văn kiện: Chỉ thị Toàn dân kháng chiến của Ban Thường vụ Trung ương Đảng (12-12-1946), Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh (19-12-1946) và tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (1947).",
+      text: "Kháng chiến toàn dân, toàn diện, trường kì, tự lực cánh sinh và tranh thủ sự ủng hộ của quốc tế. Đường lối được thể hiện trong ba văn kiện: Chỉ thị Toàn dân kháng chiến của Ban Thường vụ Trung ương Đảng (tháng 12-1946), Lời kêu gọi toàn quốc kháng chiến của Chủ tịch Hồ Chí Minh (19-12-1946) và tác phẩm Kháng chiến nhất định thắng lợi của Tổng Bí thư Trường Chinh (1947).",
     },
     {
       type: "text",
