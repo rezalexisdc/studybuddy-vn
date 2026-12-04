@@ -225,7 +225,12 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   gap: 8px;
   margin: 24px 0 16px;
   overflow-x: auto;
+  /* Room for the focus ring, which overflow-x would otherwise clip. */
+  padding: 4px;
+  margin-inline: -4px;
 }
+
+.grade { flex: none; }
 
 .grade {
   min-height: 44px;
@@ -243,6 +248,19 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   border-color: var(--sky);
   color: var(--on-sky);
 }
+
+/* Practice-test list on the subject page: plain .tile links that fill the row. */
+.exam-list-intro { max-width: 70ch; margin: 0 0 16px; }
+.exam-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.exam-link { min-height: 96px; }
+.muted { color: var(--muted); }
 
 .empty {
   border: 1px solid var(--border);

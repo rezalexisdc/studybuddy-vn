@@ -24,8 +24,21 @@ GitHub is the cloud copy of the code, so push often. Secrets that git ignores (`
 
 ## Subjects
 `src/data/subjects.js` lists the subjects grouped the way the THPT graduation exam groups them (2018 curriculum,
-from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home), `/mon/:slug` (subject page with
-Lớp 10/11/12 tabs; no content yet), `/admin` + `/admin/users` (admin only).
+from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home), `/mon/:slug` (subject page: a
+"Luyện đề thi tốt nghiệp" tab for subjects that have tests, then Lớp 10/11/12 tabs with no content yet),
+`/mon/:slug/de/:examId` (take a practice test), `/admin` + `/admin/users` (admin only).
+
+## Practice tests (đề luyện thi tốt nghiệp THPT, 4 Dec 2026)
+- Data in `src/data/exams/`: `index.js` holds the exam format (Quyết định 764/QĐ-BGDĐT, from 2025; Toán = 12
+  multiple-choice + 4 true/false + 6 short-answer, 90 min, 10 points), the list of tests and how to add one. One
+  file per test (`toan-de-01.js` …), maths written as `$...$` (KaTeX). Toán has 3 tests, all questions original
+  (never copy questions from the ministry's or publishers' papers).
+- After adding or editing a test run `npm run check:exams` (structure + every formula renders), and recompute
+  every answer independently: a wrong answer key is the worst bug this site can have.
+- `pages/Exam.jsx` + `.css`: intro, timer (auto hand-in), question list, official scoring
+  (`utils/examScore.js`), then answers and worked solutions. The attempt is kept in localStorage
+  (`utils/examAttempt.js`), not in Firestore yet. The page is lazy-loaded because of KaTeX.
+- Not done yet: questions with figures (graphs, bảng biến thiên), saving scores to the account, other subjects.
 
 ## Pages copied from EnglishTalk.vn (Dec 2026)
 - **Home was reset to a plain page on 3 Dec 2026**: the owner rejected the copied design (nhãn vở profile label,
@@ -90,4 +103,5 @@ defined in the same file.
       PNGs, redrawn from the Canva design "STUDYBUDDY.VN LOGOS". The site uses `public/logo.svg` (header),
       `public/icon.svg` (favicon) and PNG icons 192/512/maskable/apple-touch. Site colours still the violet
       notebook palette: matching them to the logo is the owner's call.
-- [ ] Content: lesson / practice / test format per subject and grade.
+- [x] Practice tests for the graduation exam: Toán has 3 (see "Practice tests"). Other subjects still to do.
+- [ ] Content: lessons and practice per subject and grade.
