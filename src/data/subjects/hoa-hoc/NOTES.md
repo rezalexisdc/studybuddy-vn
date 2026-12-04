@@ -21,3 +21,9 @@ trả lời ngắn x 0,25 (tổng 10 điểm). Đề năm 2026 giữ cấu trúc
 `Lesson.jsx` hiện `heading.text`, `key.title`, `example.title`, `figure.caption` và `title` của bài dưới dạng chữ
 thường (không qua `MathText`). Các bài Hóa học vì vậy dùng kí tự Unicode (KMnO₄, Fe²⁺) hoặc tránh công thức ở
 những chỗ đó. Nếu cho các trường này đi qua `MathText` thì viết được `$\mathrm{KMnO_4}$` như phần còn lại.
+
+## KaTeX: `\text{}` với chữ có dấu
+Ở chế độ strict của `check:content`, `\text{...}` trong công thức báo lỗi với một số chữ tiếng Việt có dấu (ví dụ
+"ả" trong "sản phẩm", "ặ" trong "đặc"), dù có chữ khác như "ố" lại qua được. Các bài Hóa học vì vậy viết những chữ
+này ra ngoài `$...$`. Nếu cho KaTeX `strict: "ignore"` (hoặc chỉ tắt cảnh báo `unknownSymbol`) thì viết được
+`$\mathrm{HNO_3}$ (\text{đặc})` gọn hơn.
