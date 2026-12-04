@@ -17,7 +17,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Hiện thực lịch sử", "Nhận thức lịch sử"],
+        head: ["Tiêu chí", "Hiện thực lịch sử", "Nhận thức lịch sử"],
         rows: [
           ["Là gì?", "Toàn bộ những gì đã diễn ra trong quá khứ", "Hiểu biết của con người về quá khứ, được kể lại, viết lại, dựng lại"],
           ["Tính chất", "Khách quan, không phụ thuộc ý muốn của ai", "Mang dấu ấn chủ quan của người tìm hiểu"],

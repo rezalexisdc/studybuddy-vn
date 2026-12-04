@@ -187,7 +187,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Tháng 9-2011, nhiều người biểu tình tụ tập tại một công viên gần phố Uôn, trung tâm tài chính của nước Mỹ, mở đầu phong trào “Chiếm lấy phố Uôn”. Họ nêu khẩu hiệu “99% chống lại 1%” để phản đối việc phần lớn của cải rơi vào tay một nhóm rất nhỏ những người giàu nhất, trong khi đa số người dân chịu cảnh thất nghiệp và nợ nần sau cuộc khủng hoảng tài chính năm 2008. Phong trào nhanh chóng lan ra nhiều thành phố của Mỹ và nhiều nước tư bản khác. Sau vài tháng, phong trào lắng xuống, nhưng vấn đề mà nó nêu ra vẫn còn nguyên đó.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Tháng 9-2011, nhiều người biểu tình tụ tập tại một công viên gần phố Uôn, trung tâm tài chính của nước Mỹ, mở đầu phong trào “Chiếm lấy phố Uôn”. Họ tự gọi mình là “99%”, nên phong trào còn có tên “99 chống lại 1”, để phản đối việc phần lớn của cải rơi vào tay một nhóm rất nhỏ những người giàu nhất, trong khi đa số người dân chịu cảnh thất nghiệp và nợ nần sau cuộc khủng hoảng tài chính năm 2008. Phong trào nhanh chóng lan ra nhiều thành phố của Mỹ và nhiều nước tư bản khác. Sau vài tháng, phong trào lắng xuống, nhưng vấn đề mà nó nêu ra vẫn còn nguyên đó.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Phong trào “Chiếm lấy phố Uôn” bắt đầu ở nước Mỹ vào năm 2011.",
@@ -195,9 +195,9 @@ export default {
           explain: "Đoạn tư liệu nêu rõ phong trào mở đầu vào tháng 9-2011 tại một công viên gần phố Uôn, trung tâm tài chính của nước Mỹ.",
         },
         {
-          text: "Khẩu hiệu “99% chống lại 1%” phản ánh tình trạng chênh lệch giàu nghèo, một thách thức của chủ nghĩa tư bản hiện đại.",
+          text: "Tên gọi “99 chống lại 1” phản ánh tình trạng chênh lệch giàu nghèo, một thách thức của chủ nghĩa tư bản hiện đại.",
           answer: true,
-          explain: "Khẩu hiệu đặt đa số người dân đối lập với nhóm rất nhỏ nắm phần lớn của cải. Bất bình đẳng, phân hoá giàu nghèo là một trong những thách thức lớn của chủ nghĩa tư bản hiện đại.",
+          explain: "Tên gọi này đặt đa số người dân đối lập với nhóm rất nhỏ nắm phần lớn của cải. Bất bình đẳng, phân hoá giàu nghèo là một trong những thách thức lớn của chủ nghĩa tư bản hiện đại.",
         },
         {
           text: "Theo đoạn tư liệu, phong trào chỉ diễn ra trong phạm vi nước Mỹ.",

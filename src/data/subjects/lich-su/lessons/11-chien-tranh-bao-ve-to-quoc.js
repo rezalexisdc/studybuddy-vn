@@ -125,7 +125,7 @@ export default {
         "Hành quân thần tốc ra Bắc vào dịp Tết.",
       ],
       answer: 0,
-      explain: "Biết nhà Tống chuẩn bị xâm lược, Lý Thường Kiệt đánh trước vào các căn cứ tập trung quân lương ở Khâm Châu, Liêm Châu, Ung Châu rồi rút về phòng thủ. “Vườn không nhà trống” là của nhà Trần, cọc ngầm Bạch Đằng là của Ngô Quyền, Lê Hoàn và nhà Trần, hành quân thần tốc là của Quang Trung.",
+      explain: "Biết nhà Tống chuẩn bị xâm lược, Lý Thường Kiệt đánh trước vào các căn cứ tập trung quân lương ở Khâm Châu, Liêm Châu, Ung Châu rồi rút về phòng thủ. “Vườn không nhà trống” là của nhà Trần, cọc ngầm trên sông Bạch Đằng gắn với Ngô Quyền (938) và nhà Trần (1288), hành quân thần tốc là của Quang Trung.",
     },
     {
       kind: "choice",

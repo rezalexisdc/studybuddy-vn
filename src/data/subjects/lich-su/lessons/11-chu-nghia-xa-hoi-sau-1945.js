@@ -35,7 +35,7 @@ export default {
       table: {
         head: ["Nước", "Mốc chính"],
         rows: [
-          ["Mông Cổ", "Đi theo con đường xã hội chủ nghĩa từ trước năm 1945, tiếp tục xây dựng chủ nghĩa xã hội sau chiến tranh."],
+          ["Mông Cổ", "Nước Cộng hoà Nhân dân Mông Cổ thành lập năm 1924. Sau Chiến tranh thế giới thứ hai, Mông Cổ đẩy mạnh xây dựng chủ nghĩa xã hội."],
           ["Triều Tiên", "Tháng 9-1948, nước Cộng hoà Dân chủ Nhân dân Triều Tiên thành lập ở phía bắc bán đảo, sau đó xây dựng chủ nghĩa xã hội."],
           ["Trung Quốc", "Ngày 1-10-1949, nước Cộng hoà Nhân dân Trung Hoa ra đời, đi lên chủ nghĩa xã hội."],
           ["Việt Nam", "Cách mạng tháng Tám năm 1945 lập ra nước Việt Nam Dân chủ Cộng hoà. Từ năm 1954, miền Bắc đi lên chủ nghĩa xã hội. Từ năm 1976, cả nước thống nhất đi lên chủ nghĩa xã hội."],
