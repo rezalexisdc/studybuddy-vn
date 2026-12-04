@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { GRADES, subjectBySlug } from "../data/subjects.js";
-import { EXAM_FORMATS } from "../data/examFormats.js";
+import { EXAM_FORMATS, ESSAY_FORMATS } from "../data/examFormats.js";
 import { examsFor, hasLesson, loadCurriculum } from "../data/content.js";
 import { loadAttempt } from "../utils/examAttempt.js";
 import { isLessonDone } from "../utils/lessonDone.js";
@@ -115,6 +115,7 @@ function LessonLinks({ slug, lessons }) {
 
 function ExamPrep({ slug, subject, exams, prep }) {
   const format = EXAM_FORMATS[slug];
+  const essay = ESSAY_FORMATS[slug]; // essay paper (Ngữ văn): written answers, marked by the student
   const practice = exams.filter((e) => e.kind === "practice");
   const mock = exams.filter((e) => e.kind === "mock");
   if (!prep && exams.length === 0) return <ComingSoon text={`Phần ôn thi tốt nghiệp môn ${subject.vi} đang được soạn.`} />;
@@ -144,8 +145,10 @@ function ExamPrep({ slug, subject, exams, prep }) {
           <h2>Đề luyện</h2>
           <p className="exam-list-intro">
             Đề theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025
-            {format ? `, gồm ${format.part1.count + format.part2.count + (format.part3?.count ?? 0)} câu` : ""}. Không
-            tính giờ: làm xong câu nào bạn xem được ngay đáp án và lời giải từng bước của câu đó.
+            {format ? `, gồm ${format.part1.count + format.part2.count + (format.part3?.count ?? 0)} câu` : ""}.{" "}
+            {essay
+              ? "Không tính giờ: viết xong câu nào bạn mở được ngay hướng dẫn chấm, dàn ý từng bước và bài mẫu của câu đó."
+              : "Không tính giờ: làm xong câu nào bạn xem được ngay đáp án và lời giải từng bước của câu đó."}
           </p>
           <ul className="exam-list">
             {practice.map((exam) => (
@@ -159,8 +162,10 @@ function ExamPrep({ slug, subject, exams, prep }) {
         <section className="chapter">
           <h2>Đề thi thử</h2>
           <p className="exam-list-intro">
-            Làm như thi thật{format ? `: ${format.minutes} phút` : ""}, hết giờ bài tự nộp. Nộp bài xong bạn xem được
-            điểm, đáp án và lời giải.
+            Làm như thi thật{format || essay ? `: ${(format ?? essay).minutes} phút` : ""}, hết giờ bài tự nộp.{" "}
+            {essay
+              ? "Nộp bài xong bạn tự chấm theo hướng dẫn chấm, có dàn ý và bài mẫu để so."
+              : "Nộp bài xong bạn xem được điểm, đáp án và lời giải."}
           </p>
           <ul className="exam-list">
             {mock.map((exam) => (
@@ -178,7 +183,9 @@ function ExamLink({ slug, exam }) {
   const status = !attempt
     ? "Chưa làm"
     : attempt.submittedAt
-      ? `Đã làm, được ${formatPoints(attempt.score ?? 0)} điểm`
+      ? attempt.score === undefined && ESSAY_FORMATS[slug]
+        ? "Đã nộp, chờ bạn tự chấm"
+        : `Đã làm, được ${formatPoints(attempt.score ?? 0)} điểm`
       : "Đang làm dở";
   return (
     <li>

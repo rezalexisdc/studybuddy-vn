@@ -11,6 +11,7 @@ import NotFound from "./pages/NotFound.jsx";
 // Lazy: the test page pulls in KaTeX, which no other page needs.
 const Exam = lazy(() => import("./pages/Exam.jsx"));
 const Lesson = lazy(() => import("./pages/Lesson.jsx"));
+const EssayExam = lazy(() => import("./pages/EssayExam.jsx"));
 
 export default function App() {
   return (
@@ -20,6 +21,15 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/mon/:slug" element={<Subject />} />
+          {/* Ngữ văn is an essay paper with its own test page; this static path outranks the one below. */}
+          <Route
+            path="/mon/ngu-van/de/:examId"
+            element={
+              <Suspense fallback={<p className="muted">Đang tải…</p>}>
+                <EssayExam slug="ngu-van" />
+              </Suspense>
+            }
+          />
           <Route
             path="/mon/:slug/de/:examId"
             element={

@@ -88,3 +88,40 @@ stating the answer. Recall questions only need `explain`.
 - Balance the keys (A/B/C/D roughly even; true/false mixed).
 - Stay inside your subject's folder. If the shared pages can't show something you need, don't edit them:
   write the need in `subjects/<slug>/NOTES.md` and carry on with what works.
+
+## Essay tests (Ngữ văn)
+Ngữ văn is an essay paper, so its tests have their own shape and their own page (`pages/EssayExam.jsx`, route
+`/mon/ngu-van/de/:examId`). File names are the same (`de-NN.js` untimed, `thi-thu-NN.js` 120 minutes). Nothing is
+marked automatically: after hand-in the student marks their own work against `guide`, one criterion at a time.
+
+```js
+export default {
+  reading: {                       // Phần I. Đọc hiểu, 4 points
+    passage: {
+      lead: "Đọc văn bản sau:",    // optional
+      title: "CHÂN QUÊ",           // optional
+      verse: true,                 // poem: one array item per stanza, lines split with \n
+      text: ["...", "..."],        // prose: one array item per paragraph
+      source: "(Nguyễn Bính, 1936)",
+      notes: ["..."],              // optional: about the author, old words
+    },
+    questions: [                   // exactly 5, adding up to 4 points (0.5 + 0.5 + 1 + 1 + 1)
+      { q, points, guide: [{ text, points }], outline: ["step", ...], sample },
+    ],
+  },
+  writing: [                       // Phần II. Viết, 6 points
+    { q, points: 2, words: 200, guide, outline, sample },            // paragraph
+    { q, points: 4, words: 600, passage, guide, outline, sample },   // essay; `passage` only when the task gives a text
+  ],
+};
+```
+- `guide` is the marking guide (đáp án và biểu điểm). Each item is one thing the marker gives points for; points
+  are multiples of 0.25 and must add up to the question's `points`. Say inside the text how partial credit works.
+- `outline` is shown by the step player: how to get to a good answer, one move per step (2+ steps for a reading
+  question, 5+ for a writing task). `sample` is a model answer; for writing tasks it must be about the asked length
+  (the checker counts: 170 to 250 and 520 to 720 chữ).
+- Questions 1 and 2 are recall, 3 and 4 understanding, 5 application. A literary reading text goes with a literary
+  paragraph and a social-issue essay; an argumentative or informational text goes with a social-issue paragraph
+  and a literary essay (which then carries its own `passage`).
+- Passages must be public-domain texts (author died more than 50 years ago), copied from a checked source, or
+  short texts written for the test. No `$` in essay test strings.

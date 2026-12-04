@@ -6,8 +6,8 @@ import "./StepPlayer.css";
 const PACE_MS = 2800;
 
 // A worked solution shown one step at a time: the student taps through it, or lets it play by itself.
-// `steps` is a list of strings (with $maths$) or { text, figure } objects.
-export default function StepPlayer({ steps }) {
+// `steps` is a list of strings (with $maths$) or { text, figure } objects. `title` renames the heading.
+export default function StepPlayer({ steps, title = "Lời giải từng bước" }) {
   const [shown, setShown] = useState(1);
   const [auto, setAuto] = useState(false);
   const finished = shown >= steps.length;
@@ -22,7 +22,7 @@ export default function StepPlayer({ steps }) {
   return (
     <div className="steps">
       <p className="steps-head">
-        <strong>Lời giải từng bước</strong>
+        <strong>{title}</strong>
         <span className="steps-progress">
           Bước {shown}/{steps.length}
         </span>
