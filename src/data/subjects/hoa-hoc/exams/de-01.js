@@ -12,8 +12,8 @@ const PIN_ZN_CU = `<svg viewBox="0 0 320 210" xmlns="http://www.w3.org/2000/svg"
 <text x="160" y="30" text-anchor="middle">V</text>
 <text x="46" y="80" text-anchor="middle">Zn</text><text x="274" y="80" text-anchor="middle">Cu</text>
 <text x="160" y="75" text-anchor="middle" font-size="12">cầu muối</text>
-<text x="80" y="203" text-anchor="middle" font-size="12">dung dịch ZnSO<tspan baseline-shift="sub" font-size="9">4</tspan></text>
-<text x="240" y="203" text-anchor="middle" font-size="12">dung dịch CuSO<tspan baseline-shift="sub" font-size="9">4</tspan></text>
+<text x="80" y="203" text-anchor="middle" font-size="12">dung dịch ZnSO<tspan dy="4" font-size="9">4</tspan></text>
+<text x="240" y="203" text-anchor="middle" font-size="12">dung dịch CuSO<tspan dy="4" font-size="9">4</tspan></text>
 </g></svg>`;
 
 export default {
