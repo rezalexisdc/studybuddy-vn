@@ -18,7 +18,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Di sản văn hoá vật thể", "Di sản văn hoá phi vật thể"],
+        head: ["Tiêu chí", "Di sản văn hoá vật thể", "Di sản văn hoá phi vật thể"],
         rows: [
           [
             "Là gì",

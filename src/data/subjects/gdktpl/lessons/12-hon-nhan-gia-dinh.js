@@ -64,7 +64,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Tài sản chung", "Tài sản riêng"],
+        head: ["Tiêu chí", "Tài sản chung", "Tài sản riêng"],
         rows: [
           [
             "Gồm những gì",
