@@ -49,3 +49,17 @@ programme requires and avoid series-specific figures.
 The session's network policy blocked direct page fetches of Vietnamese education sites, so the exam structure
 was established from web search results (the ministry's 2025 reference paper as described by secondary sources),
 not from reading the papers themselves. Worth one check by a person against the official đề tham khảo.
+
+## Status (4 Dec 2026)
+- Tests: 3 practice tests and 3 mock tests, all Nông nghiệp paper, keys balanced (6 A/B/C/D in Part I of each
+  mock test) and every Part II number recomputed by script.
+- Lessons: every lesson listed in `curriculum.js` for both orientations and all three grades has a file. Each has
+  explanation, `key` blocks, worked examples with `steps`, and 4 to 6 practice questions; all numbers were
+  recomputed by separate scripts before committing.
+- Figures that vary in practice (doses, prices, thresholds) are stated inside the question as assumptions ("giả
+  sử", "theo nhãn") rather than as norms. No national statistics except "độ che phủ rừng khoảng hơn 40%".
+
+## For the shared check script
+- `check-content.mjs` cannot see a backslash lost in a plain `"..."` string: `"\mathrm{P_2O_5}"` becomes
+  `"mathrm{P_2O_5}"`, which is still valid KaTeX text, so the student sees "mathrm". oxlint caught it here (bad
+  escape). A check that flags `mathrm`/`frac`/`dfrac` not preceded by a backslash would catch it in every subject.
