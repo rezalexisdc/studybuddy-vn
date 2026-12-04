@@ -18,15 +18,15 @@ export default {
     {
       type: "key",
       title: "Phương trình cân bằng nhiệt",
-      text: r`Khi các vật chỉ trao đổi nhiệt với nhau (không trao đổi nhiệt với môi trường), tổng nhiệt lượng các vật nóng toả ra bằng tổng nhiệt lượng các vật lạnh thu vào: $Q_{\text{toả}} = Q_{\text{thu}}$. Quá trình dừng lại khi các vật có cùng nhiệt độ $t$, gọi là nhiệt độ cân bằng.`,
+      text: r`Khi các vật chỉ trao đổi nhiệt với nhau (không trao đổi nhiệt với môi trường), tổng nhiệt lượng các vật nóng toả ra ($Q_{\text{ra}}$) bằng tổng nhiệt lượng các vật lạnh thu vào ($Q_{\text{thu}}$): $Q_{\text{ra}} = Q_{\text{thu}}$. Quá trình dừng lại khi các vật có cùng nhiệt độ $t$, gọi là nhiệt độ cân bằng.`,
     },
     {
       type: "list",
       items: [
         r`Bước 1: xác định vật nào toả nhiệt (nhiệt độ đầu cao hơn), vật nào thu nhiệt.`,
-        r`Bước 2: viết nhiệt lượng của từng vật, luôn lấy nhiệt độ cao trừ nhiệt độ thấp để được số dương. Vật toả: $Q_{\text{toả}} = m_1c_1(t_1 - t)$. Vật thu: $Q_{\text{thu}} = m_2c_2(t - t_2)$.`,
+        r`Bước 2: viết nhiệt lượng của từng vật, luôn lấy nhiệt độ cao trừ nhiệt độ thấp để được số dương. Vật toả: $Q_{\text{ra}} = m_1c_1(t_1 - t)$. Vật thu: $Q_{\text{thu}} = m_2c_2(t - t_2)$.`,
         r`Bước 3: nếu có vật chuyển thể thì cộng thêm $\lambda m$ hoặc $Lm$ vào đúng vế.`,
-        r`Bước 4: cho $Q_{\text{toả}} = Q_{\text{thu}}$ rồi giải tìm ẩn. Kiểm tra lại: nhiệt độ cân bằng phải nằm giữa hai nhiệt độ ban đầu.`,
+        r`Bước 4: cho $Q_{\text{ra}} = Q_{\text{thu}}$ rồi giải tìm ẩn. Kiểm tra lại: nhiệt độ cân bằng phải nằm giữa hai nhiệt độ ban đầu.`,
       ],
     },
     {
@@ -35,7 +35,7 @@ export default {
       steps: [
         r`Nhôm toả nhiệt (từ $100\ ^\circ\mathrm{C}$ xuống $30\ ^\circ\mathrm{C}$), nước thu nhiệt (từ $16\ ^\circ\mathrm{C}$ lên $30\ ^\circ\mathrm{C}$).`,
         r`$Q_{\text{thu}} = 0{,}22 \cdot 4\,200 \cdot (30 - 16) = 12\,936\ \mathrm{J}$.`,
-        r`$Q_{\text{toả}} = 0{,}21 \cdot c \cdot (100 - 30) = 14{,}7c$.`,
+        r`$Q_{\text{ra}} = 0{,}21 \cdot c \cdot (100 - 30) = 14{,}7c$.`,
         r`Cân bằng nhiệt: $14{,}7c = 12\,936$.`,
         r`$c = \dfrac{12\,936}{14{,}7} = 880\ \mathrm{J/(kg \cdot K)}$.`,
       ],
@@ -107,7 +107,7 @@ export default {
     {
       type: "key",
       title: "Ghi nhớ",
-      text: r`Hệ không trao đổi nhiệt với môi trường: $Q_{\text{toả}} = Q_{\text{thu}}$, các vật cuối cùng có cùng nhiệt độ. Quá trình nhiều giai đoạn: nhiệt độ thay đổi dùng $mc\Delta T$, chuyển thể dùng $\lambda m$ hoặc $Lm$, rồi cộng lại. Nguồn nhiệt công suất không đổi: $Q = \mathcal{P}\tau$; trên đồ thị, đoạn đi lên cho $c$, đoạn nằm ngang cho $\lambda$ hoặc $L$. Hiệu suất: $H = \dfrac{Q_{\text{ích}}}{Q_{\text{tp}}} \cdot 100\%$.`,
+      text: r`Hệ không trao đổi nhiệt với môi trường: $Q_{\text{ra}} = Q_{\text{thu}}$, các vật cuối cùng có cùng nhiệt độ. Quá trình nhiều giai đoạn: nhiệt độ thay đổi dùng $mc\Delta T$, chuyển thể dùng $\lambda m$ hoặc $Lm$, rồi cộng lại. Nguồn nhiệt công suất không đổi: $Q = \mathcal{P}\tau$; trên đồ thị, đoạn đi lên cho $c$, đoạn nằm ngang cho $\lambda$ hoặc $L$. Hiệu suất: $H = \dfrac{Q_{\text{ích}}}{Q_{\text{tp}}} \cdot 100\%$.`,
     },
     { type: "heading", text: "Lỗi hay gặp" },
     {
@@ -127,7 +127,7 @@ export default {
       options: [r`$50\ ^\circ\mathrm{C}$.`, r`$42{,}5\ ^\circ\mathrm{C}$.`, r`$57{,}5\ ^\circ\mathrm{C}$.`, r`$60\ ^\circ\mathrm{C}$.`],
       answer: 1,
       steps: [
-        r`Gọi $t$ là nhiệt độ cân bằng. Nước nóng toả: $Q_{\text{toả}} = 3c(80 - t)$. Nước lạnh thu: $Q_{\text{thu}} = 5c(t - 20)$.`,
+        r`Gọi $t$ là nhiệt độ cân bằng. Nước nóng toả: $Q_{\text{ra}} = 3c(80 - t)$. Nước lạnh thu: $Q_{\text{thu}} = 5c(t - 20)$.`,
         r`Cân bằng nhiệt: $3(80 - t) = 5(t - 20)$.`,
         r`$240 - 3t = 5t - 100 \Rightarrow 8t = 340$.`,
         r`$t = 42{,}5\ ^\circ\mathrm{C}$.`,
@@ -177,7 +177,7 @@ export default {
           answer: false,
           steps: [
             r`Thể lỏng: từ $400\ \mathrm{s}$ đến $500\ \mathrm{s}$, nhiệt độ tăng từ $80\ ^\circ\mathrm{C}$ lên $100\ ^\circ\mathrm{C}$, $\Delta T = 20\ \mathrm{K}$.`,
-            r`$c_{\text{lỏng}} = \dfrac{120 \cdot 100}{0{,}2 \cdot 20} = 3\,000\ \mathrm{J/(kg \cdot K)}$.`,
+            r`$c = \dfrac{120 \cdot 100}{0{,}2 \cdot 20} = 3\,000\ \mathrm{J/(kg \cdot K)}$.`,
             r`$3\,000 > 1\,200$ nên nhiệt dung riêng ở thể lỏng lớn hơn ở thể rắn. Nhìn đồ thị cũng thấy: đoạn thể lỏng kém dốc hơn.`,
           ],
         },
@@ -199,7 +199,7 @@ export default {
       q: r`Thả $0{,}1\ \mathrm{kg}$ nước đá ở $0\ ^\circ\mathrm{C}$ vào bình cách nhiệt chứa $0{,}5\ \mathrm{kg}$ nước ở $40\ ^\circ\mathrm{C}$. Nước đá tan hết. Bỏ qua nhiệt lượng truyền cho bình. Biết nhiệt nóng chảy riêng của nước đá là $3{,}34 \cdot 10^5\ \mathrm{J/kg}$, nhiệt dung riêng của nước là $4\,200\ \mathrm{J/(kg \cdot K)}$. Nhiệt độ của nước trong bình khi cân bằng nhiệt là bao nhiêu $^\circ\mathrm{C}$? Làm tròn kết quả đến hàng phần mười.`,
       answer: "20,1",
       steps: [
-        r`Gọi $t$ là nhiệt độ cân bằng. Nước ấm toả: $Q_{\text{toả}} = 0{,}5 \cdot 4\,200 \cdot (40 - t) = 84\,000 - 2\,100t$.`,
+        r`Gọi $t$ là nhiệt độ cân bằng. Nước ấm toả: $Q_{\text{ra}} = 0{,}5 \cdot 4\,200 \cdot (40 - t) = 84\,000 - 2\,100t$.`,
         r`Nước đá thu để tan hết: $\lambda m = 3{,}34 \cdot 10^5 \cdot 0{,}1 = 33\,400\ \mathrm{J}$.`,
         r`Phần nước vừa tan nóng lên từ $0\ ^\circ\mathrm{C}$ đến $t$: $0{,}1 \cdot 4\,200 \cdot t = 420t$.`,
         r`Cân bằng nhiệt: $84\,000 - 2\,100t = 33\,400 + 420t$.`,
