@@ -45,7 +45,7 @@ FROM ThanhVien JOIN CauLacBo
 WHERE PhongHop = 'P201';`),
       steps: [
         r`Ghép: mỗi thành viên nhận thêm thông tin câu lạc bộ của mình. An, Chi, Hoa ghép với C1 (Tin học, P201); Bình với C2 (Sân B); Dũng với C3 (P105).`,
-        r`$\texttt{WHERE PhongHop = 'P201'}$ giữ lại các dòng có phòng P201: An, Chi, Hoa.`,
+        r`$\texttt{WHERE PhongHop = "P201"}$ giữ lại các dòng có phòng P201: An, Chi, Hoa.`,
         r`$\texttt{SELECT HoTen, TenCLB}$ lấy hai cột.`,
         r`Kết quả 3 dòng: (An, Tin học), (Chi, Tin học), (Hoa, Tin học).`,
       ],
