@@ -33,7 +33,7 @@ export default {
       items: [
         r`Lông hút là tế bào biểu bì kéo dài, thành tế bào mỏng và không có lớp cutin, nên nước và chất tan dễ đi qua.`,
         r`Lông hút có không bào trung tâm lớn chứa nhiều chất tan, nên áp suất thẩm thấu cao hơn dung dịch đất.`,
-        r`Lông hút có nhiều ty thể, hô hấp mạnh, cung cấp ATP cho hút khoáng chủ động.`,
+        r`Lông hút có nhiều ti thể, hô hấp mạnh, cung cấp ATP cho hút khoáng chủ động.`,
         r`Lông hút rất dễ gãy và tiêu biến khi đất quá mặn, quá chua hoặc thiếu oxygen.`,
       ],
     },
@@ -125,7 +125,7 @@ export default {
         r`Thành tế bào dày, phủ lớp cutin.`,
         r`Không bào trung tâm lớn.`,
         r`Áp suất thẩm thấu cao.`,
-        r`Có nhiều ty thể, hô hấp mạnh.`,
+        r`Có nhiều ti thể, hô hấp mạnh.`,
       ],
       answer: 0,
       explain: r`Lông hút có thành mỏng, không có cutin để nước và chất tan đi qua dễ dàng. Thành dày có cutin là đặc điểm của biểu bì lá và thân.`,

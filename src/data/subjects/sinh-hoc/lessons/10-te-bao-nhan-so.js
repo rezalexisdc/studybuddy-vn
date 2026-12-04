@@ -60,7 +60,7 @@ export default {
         head: ["Thành phần", "Cấu tạo", "Chức năng"],
         rows: [
           ["Thành tế bào", "Peptidoglycan (carbohydrate liên kết với peptide ngắn)", "Giữ hình dạng, bảo vệ tế bào, chống vỡ khi hút nước"],
-          ["Màng sinh chất", "Lớp kép phospholipid và protein", "Kiểm soát chất ra vào; nơi diễn ra một số phản ứng chuyển hoá (hô hấp, quang hợp ở vi khuẩn lam)"],
+          ["Màng sinh chất", "Lớp kép phospholipid và protein", "Kiểm soát chất ra vào; ở một số vi khuẩn còn là nơi diễn ra hô hấp hoặc quang hợp"],
           ["Tế bào chất", "Bào tương, ribosome, hạt dự trữ", "Nơi diễn ra phần lớn phản ứng chuyển hoá; ribosome tổng hợp protein"],
           ["Vùng nhân", "Một phân tử DNA kép, dạng vòng", "Mang thông tin di truyền chính, điều khiển hoạt động sống"],
           ["Plasmid", "DNA kép, vòng, nhỏ, nằm ngoài vùng nhân", "Mang gene phụ, ví dụ gene kháng kháng sinh; không bắt buộc phải có"],

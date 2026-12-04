@@ -28,4 +28,4 @@ The optional "chuyên đề học tập" (3 per grade) are not included.
   4 Dec 2026 with separate scripts: no key errors, small wording fixes only.
 - Commit 75f269e ("work in progress snapshot, grade 11 chapter 2") holds the finished chapter 2 lessons: their
   numbers were recomputed by a separate script and their figures checked rendered after that commit. They are
-  reviewed, despite the commit message. The same holds for snapshot c3a165b (grade 11 chapter 4 plant lessons) and snapshot bfa3ba6 (10-gioi-thieu-sinh-hoc).
+  reviewed, despite the commit message. The same holds for snapshot c3a165b (grade 11 chapter 4 plant lessons) snapshot bfa3ba6 (10-gioi-thieu-sinh-hoc) and snapshot eba31f6 (grade 10 cell structure lessons).

@@ -6,7 +6,7 @@ const overview = `<svg viewBox="0 0 400 230" xmlns="http://www.w3.org/2000/svg" 
 <g fill="none" stroke-width="1.3"><rect x="150" y="8" width="100" height="28" rx="6"/><rect x="140" y="80" width="120" height="28" rx="6"/>
 <rect x="10" y="150" width="180" height="48" rx="6"/><rect x="220" y="150" width="170" height="48" rx="6"/></g>
 <g stroke="none" text-anchor="middle"><text x="200" y="27">Glucose</text><text x="200" y="99">2 pyruvic acid</text>
-<text x="100" y="169" font-weight="bold">Hô hấp hiếu khí</text><text x="100" y="187" font-size="11">ty thể: Krebs + chuỗi truyền e⁻</text>
+<text x="100" y="169" font-weight="bold">Hô hấp hiếu khí</text><text x="100" y="187" font-size="11">ti thể: Krebs + chuỗi truyền e⁻</text>
 <text x="305" y="169" font-weight="bold">Lên men</text><text x="305" y="187" font-size="11">ethanol + CO₂ hoặc lactic acid</text>
 <text x="100" y="218" font-size="11">CO₂, H₂O và nhiều ATP</text><text x="305" y="218" font-size="11">chỉ 2 ATP (từ đường phân)</text></g>
 <g stroke-width="1.4" marker-end="url(#hh-arr)"><line x1="200" y1="38" x2="200" y2="76"/><line x1="180" y1="110" x2="110" y2="146"/><line x1="220" y1="110" x2="295" y2="146"/></g>
@@ -43,7 +43,7 @@ export default {
     {
       type: "figure",
       svg: overview,
-      caption: r`Đường phân là chung. Có oxygen thì pyruvic acid vào ty thể và bị phân giải hoàn toàn; thiếu oxygen thì cây lên men.`,
+      caption: r`Đường phân là chung. Có oxygen thì pyruvic acid vào ti thể và bị phân giải hoàn toàn; thiếu oxygen thì cây lên men.`,
     },
     {
       type: "table",
@@ -51,8 +51,8 @@ export default {
         head: ["Giai đoạn", "Nơi diễn ra", "Kết quả chính (tính cho 1 glucose)"],
         rows: [
           ["Đường phân", "Tế bào chất", "Glucose thành 2 pyruvic acid; thu 2 ATP và 2 NADH"],
-          ["Chu trình Krebs", "Chất nền ty thể", r`Pyruvic acid bị phân giải hoàn toàn thành $\mathrm{CO_2}$; tạo NADH, $\mathrm{FADH_2}$ và một ít ATP`],
-          ["Chuỗi truyền electron", "Màng trong ty thể", r`Electron từ NADH, $\mathrm{FADH_2}$ đến $\mathrm{O_2}$ tạo $\mathrm{H_2O}$; tạo phần lớn ATP`],
+          ["Chu trình Krebs", "Chất nền ti thể", r`Pyruvic acid bị phân giải hoàn toàn thành $\mathrm{CO_2}$; tạo NADH, $\mathrm{FADH_2}$ và một ít ATP`],
+          ["Chuỗi truyền electron", "Màng trong ti thể", r`Electron từ NADH, $\mathrm{FADH_2}$ đến $\mathrm{O_2}$ tạo $\mathrm{H_2O}$; tạo phần lớn ATP`],
         ],
       },
     },
@@ -63,7 +63,7 @@ export default {
     {
       type: "key",
       title: "Hô hấp sáng",
-      text: r`Xảy ra ở thực vật C3 khi ánh sáng mạnh, nắng nóng, $\mathrm{O_2}$ trong lá cao và $\mathrm{CO_2}$ thấp (khí khổng đóng). Khi đó Rubisco gắn $\mathrm{O_2}$ vào RuBP thay cho $\mathrm{CO_2}$. Quá trình đi qua ba bào quan: lục lạp, peroxisome, ty thể, thải $\mathrm{CO_2}$ nhưng không tạo ATP. Hô hấp sáng làm hao hụt sản phẩm quang hợp, nên làm giảm năng suất cây C3.`,
+      text: r`Xảy ra ở thực vật C3 khi ánh sáng mạnh, nắng nóng, $\mathrm{O_2}$ trong lá cao và $\mathrm{CO_2}$ thấp (khí khổng đóng). Khi đó Rubisco gắn $\mathrm{O_2}$ vào RuBP thay cho $\mathrm{CO_2}$. Quá trình đi qua ba bào quan: lục lạp, peroxisome, ti thể, thải $\mathrm{CO_2}$ nhưng không tạo ATP. Hô hấp sáng làm hao hụt sản phẩm quang hợp, nên làm giảm năng suất cây C3.`,
     },
     { type: "heading", text: "Hệ số hô hấp (RQ)" },
     {
@@ -110,8 +110,8 @@ export default {
       type: "list",
       items: [
         r`Cây hô hấp cả ngày lẫn đêm, không chỉ ban đêm.`,
-        r`Đường phân diễn ra ở tế bào chất, không phải ở ty thể. Chu trình Krebs ở chất nền ty thể; chuỗi truyền electron ở màng trong ty thể.`,
-        r`Hô hấp sáng không tạo ATP, chỉ gặp ở C3, và cần ánh sáng mạnh; đừng nhầm với hô hấp ty thể bình thường.`,
+        r`Đường phân diễn ra ở tế bào chất, không phải ở ti thể. Chu trình Krebs ở chất nền ti thể; chuỗi truyền electron ở màng trong ti thể.`,
+        r`Hô hấp sáng không tạo ATP, chỉ gặp ở C3, và cần ánh sáng mạnh; đừng nhầm với hô hấp ti thể bình thường.`,
         r`RQ là $\mathrm{CO_2}$ chia $\mathrm{O_2}$, không phải ngược lại.`,
         r`Bảo quản không có nghĩa là dừng hẳn hô hấp: hạt giống chết sẽ không nảy mầm được.`,
       ],
@@ -121,9 +121,9 @@ export default {
     {
       kind: "choice",
       q: r`Giai đoạn đường phân diễn ra ở`,
-      options: [r`chất nền ty thể.`, r`màng trong ty thể.`, r`tế bào chất.`, r`lục lạp.`],
+      options: [r`chất nền ti thể.`, r`màng trong ti thể.`, r`tế bào chất.`, r`lục lạp.`],
       answer: 2,
-      explain: r`Đường phân diễn ra ở tế bào chất, cả khi có hay không có oxygen. Chu trình Krebs ở chất nền ty thể, chuỗi truyền electron ở màng trong ty thể.`,
+      explain: r`Đường phân diễn ra ở tế bào chất, cả khi có hay không có oxygen. Chu trình Krebs ở chất nền ti thể, chuỗi truyền electron ở màng trong ti thể.`,
     },
     {
       kind: "choice",
@@ -156,10 +156,10 @@ export default {
         r`Xảy ra chủ yếu ở thực vật C4 và tạo nhiều ATP.`,
         r`Xảy ra ở mọi tế bào trong điều kiện tối.`,
         r`Xảy ra ở thực vật CAM vào ban đêm khi khí khổng mở.`,
-        r`Xảy ra ở thực vật C3 khi ánh sáng mạnh, $\mathrm{O_2}$ cao, $\mathrm{CO_2}$ thấp; liên quan đến lục lạp, peroxisome và ty thể.`,
+        r`Xảy ra ở thực vật C3 khi ánh sáng mạnh, $\mathrm{O_2}$ cao, $\mathrm{CO_2}$ thấp; liên quan đến lục lạp, peroxisome và ti thể.`,
       ],
       answer: 3,
-      explain: r`Hô hấp sáng do Rubisco gắn $\mathrm{O_2}$ thay $\mathrm{CO_2}$, gặp ở C3 khi nắng nóng, khí khổng đóng. Nó đi qua lục lạp, peroxisome, ty thể và không tạo ATP.`,
+      explain: r`Hô hấp sáng do Rubisco gắn $\mathrm{O_2}$ thay $\mathrm{CO_2}$, gặp ở C3 khi nắng nóng, khí khổng đóng. Nó đi qua lục lạp, peroxisome, ti thể và không tạo ATP.`,
     },
     {
       kind: "tf",
