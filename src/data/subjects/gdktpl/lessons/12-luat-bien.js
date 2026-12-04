@@ -201,9 +201,9 @@ export default {
           ],
         },
         {
-          text: r`Tàu của nước K có quyền đặt dây cáp ngầm ở vùng biển này.`,
+          text: r`Tàu của nước K có quyền đặt dây cáp ngầm ở vùng biển này, miễn là tôn trọng các quyền của H theo Công ước Luật Biển 1982.`,
           answer: true,
-          explain: r`Trong vùng đặc quyền kinh tế và trên thềm lục địa của nước khác, mọi quốc gia đều được đặt dây cáp và ống dẫn ngầm. Đặt cáp không phải là khai thác tài nguyên.`,
+          explain: r`Trong vùng đặc quyền kinh tế và trên thềm lục địa của nước khác, mọi quốc gia đều được đặt dây cáp và ống dẫn ngầm. Đặt cáp không phải là khai thác tài nguyên. Quốc gia ven biển không được cản trở việc này, nhưng được thoả thuận về tuyến đặt ống dẫn và đặt điều kiện với cáp đi vào lãnh thổ, lãnh hải của mình.`,
         },
         {
           text: r`Máy bay của nước L đã xâm phạm chủ quyền vùng trời của H.`,
