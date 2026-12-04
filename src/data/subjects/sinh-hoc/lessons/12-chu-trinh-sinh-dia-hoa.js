@@ -62,8 +62,8 @@ export default {
         rows: [
           ["Cố định đạm", r`$\mathrm{N_2} \to \mathrm{NH_4^+}$`, "Vi khuẩn cố định đạm (tự do hoặc cộng sinh), vi khuẩn lam; ngoài ra sấm sét và công nghiệp phân bón"],
           ["Amon hoá", r`Chất hữu cơ $\to \mathrm{NH_4^+}$`, "Vi khuẩn, nấm phân giải"],
-          ["Nitrate hoá", r`$\mathrm{NH_4^+} \to \mathrm{NO_2^-} \to \mathrm{NO_3^-}$`, "Vi khuẩn nitrate hoá (cần $\mathrm{O_2}$)"],
-          ["Phản nitrate hoá", r`$\mathrm{NO_3^-} \to \mathrm{N_2}$`, "Vi khuẩn phản nitrate hoá, mạnh ở đất thiếu $\mathrm{O_2}$, ngập nước"],
+          ["Nitrate hoá", r`$\mathrm{NH_4^+} \to \mathrm{NO_2^-} \to \mathrm{NO_3^-}$`, r`Vi khuẩn nitrate hoá (cần $\mathrm{O_2}$)`],
+          ["Phản nitrate hoá", r`$\mathrm{NO_3^-} \to \mathrm{N_2}$`, r`Vi khuẩn phản nitrate hoá, mạnh ở đất thiếu $\mathrm{O_2}$, ngập nước`],
         ],
       },
     },
