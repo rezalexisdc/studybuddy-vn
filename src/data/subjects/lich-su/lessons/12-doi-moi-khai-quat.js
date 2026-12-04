@@ -50,17 +50,17 @@ export default {
     {
       type: "table",
       table: {
-        head: ["Giai đoạn", "Tên gọi", "Nội dung nổi bật"],
+        head: ["Giai đoạn", "Tên gọi"],
         rows: [
-          ["1986 - 1995", "Khởi đầu công cuộc Đổi mới", "Đổi mới toàn diện, trọng tâm là kinh tế; thực hiện ba chương trình kinh tế lớn; đưa đất nước thoát khỏi khủng hoảng"],
-          ["1996 - 2006", "Đẩy mạnh công nghiệp hoá, hiện đại hoá, hội nhập kinh tế quốc tế", "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa; chủ động hội nhập kinh tế quốc tế"],
-          ["2006 đến nay", "Tiếp tục đẩy mạnh công nghiệp hoá, hiện đại hoá, hội nhập quốc tế sâu rộng", "Hội nhập trên mọi lĩnh vực; đổi mới mô hình tăng trưởng; hướng tới nước phát triển vào giữa thế kỉ XXI"],
+          ["1986 - 1995", "Khởi đầu công cuộc Đổi mới"],
+          ["1996 - 2006", "Đẩy mạnh công nghiệp hoá, hiện đại hoá, hội nhập kinh tế quốc tế"],
+          ["2006 đến nay", "Tiếp tục đẩy mạnh công nghiệp hoá, hiện đại hoá, hội nhập quốc tế sâu rộng"],
         ],
       },
     },
     {
       type: "text",
-      text: "Giai đoạn 1986 - 1995: sau Đại hội VI, Đại hội VII (tháng 6-1991) thông qua Cương lĩnh xây dựng đất nước trong thời kì quá độ lên chủ nghĩa xã hội, tiếp tục con đường Đổi mới trong lúc Liên Xô tan rã. Hiến pháp năm 1992 ra đời, thể chế hoá đường lối Đổi mới. Về đối ngoại, Việt Nam phá được thế bị bao vây, cấm vận.",
+      text: "Giai đoạn 1986 - 1995: cả nước thực hiện ba chương trình kinh tế lớn, từng bước xoá bỏ cơ chế bao cấp. Đại hội VII (tháng 6-1991) thông qua Cương lĩnh xây dựng đất nước trong thời kì quá độ lên chủ nghĩa xã hội, kiên định con đường Đổi mới giữa lúc chủ nghĩa xã hội ở Liên Xô và Đông Âu khủng hoảng, sụp đổ. Hiến pháp năm 1992 ra đời, thể chế hoá đường lối Đổi mới. Về đối ngoại, Việt Nam phá được thế bị bao vây, cấm vận.",
     },
     {
       type: "text",
