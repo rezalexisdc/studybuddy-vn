@@ -66,7 +66,7 @@ export default {
     },
     {
       type: "example",
-      q: r`Trong hệ như hình trên, $m_1 = 4\ \mathrm{kg}$, $m_2 = 1\ \mathrm{kg}$. Hệ số ma sát trượt giữa $m_1$ và mặt bàn là $0{,}1$. Dây và ròng rọc nhẹ, dây không dãn, bỏ qua ma sát ở ròng rọc. Lấy $g = 10\ \mathrm{m/s^2}$. Tính gia tốc của hệ và lực căng dây.`,
+      q: r`Trong hệ như hình trên, $m_1 = 4\ \mathrm{kg}$, $m_2 = 1\ \mathrm{kg}$. Hệ số ma sát trượt giữa $m_1$ và mặt bàn là $0{,}1$. Dây và ròng rọc nhẹ, dây không dãn, bỏ qua ma sát ở ròng rọc. Thả cho hệ chuyển động, $m_1$ trượt trên bàn. Lấy $g = 10\ \mathrm{m/s^2}$. Tính gia tốc của hệ và lực căng dây.`,
       steps: [
         r`Vật $m_1$ (chiều dương sang phải): $T - \mu m_1 g = m_1 a$.`,
         r`Vật $m_2$ (chiều dương hướng xuống): $m_2 g - T = m_2 a$.`,

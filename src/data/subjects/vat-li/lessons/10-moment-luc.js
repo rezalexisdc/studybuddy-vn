@@ -68,7 +68,7 @@ export default {
     },
     {
       type: "text",
-      text: r`Ví dụ ngẫu lực: hai tay xoay vô lăng ô tô, vặn vòi nước, vặn nắp chai. Hai tay cách nhau $40\ \mathrm{cm}$ trên vô lăng, mỗi tay tác dụng lực $20\ \mathrm{N}$ tiếp tuyến với vành thì $M = 20 \cdot 0{,}4 = 8\ \mathrm{N \cdot m}$.`,
+      text: r`Ví dụ ngẫu lực: hai tay xoay vô lăng ô tô, vặn vòi nước, vặn nắp chai. Hai tay nắm ở hai đầu một đường kính dài $40\ \mathrm{cm}$ của vô lăng, mỗi tay tác dụng lực $20\ \mathrm{N}$ tiếp tuyến với vành thì $M = 20 \cdot 0{,}4 = 8\ \mathrm{N \cdot m}$.`,
     },
     {
       type: "key",

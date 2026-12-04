@@ -44,7 +44,7 @@ export default {
     },
     {
       type: "example",
-      q: r`Một thùng hàng $20\ \mathrm{kg}$ được kéo trên sàn nằm ngang bằng lực $80\ \mathrm{N}$ theo phương ngang. Hệ số ma sát trượt giữa thùng và sàn là $\mu = 0{,}3$. Lấy $g = 10\ \mathrm{m/s^2}$. Tính lực ma sát và gia tốc của thùng.`,
+      q: r`Một thùng hàng $20\ \mathrm{kg}$ được kéo trượt trên sàn nằm ngang bằng lực $80\ \mathrm{N}$ theo phương ngang. Hệ số ma sát trượt giữa thùng và sàn là $\mu = 0{,}3$. Lấy $g = 10\ \mathrm{m/s^2}$. Tính lực ma sát và gia tốc của thùng.`,
       steps: [
         r`Mặt sàn ngang, lực kéo nằm ngang nên $N = mg = 20 \cdot 10 = 200\ \mathrm{N}$.`,
         r`Lực ma sát trượt: $F_{\text{ms}} = \mu N = 0{,}3 \cdot 200 = 60\ \mathrm{N}$.`,

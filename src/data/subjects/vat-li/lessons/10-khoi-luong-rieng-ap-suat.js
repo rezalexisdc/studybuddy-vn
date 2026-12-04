@@ -94,7 +94,7 @@ export default {
     {
       type: "list",
       items: [
-        r`Lỗi hay gặp: quên đổi diện tích: $1\ \mathrm{cm^2} = 10^{-4}\ \mathrm{m^2}$, $1\ \mathrm{cm^3} = 10^{-6}\ \mathrm{m^3}$.`,
+        r`Lỗi hay gặp: quên đổi đơn vị diện tích, thể tích: $1\ \mathrm{cm^2} = 10^{-4}\ \mathrm{m^2}$, $1\ \mathrm{cm^3} = 10^{-6}\ \mathrm{m^3}$.`,
         r`Lỗi hay gặp: đo $h$ từ đáy bình lên. $h$ là độ sâu, đo từ mặt thoáng xuống.`,
         r`Lỗi hay gặp: quên cộng $p_0$ khi đề hỏi áp suất toàn phần (áp suất tuyệt đối), hoặc cộng $p_0$ khi đề chỉ hỏi áp suất do chất lỏng gây ra.`,
       ],
