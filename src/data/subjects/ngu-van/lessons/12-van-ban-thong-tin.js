@@ -91,8 +91,8 @@ export default {
     {
       kind: "choice",
       q: "Đoạn văn “Mưa lớn kéo dài khiến nước sông dâng cao. Vì thế nhiều xã ven sông bị ngập, đường liên xã bị chia cắt.” trình bày thông tin theo cách nào?",
-      options: ["Theo trật tự không gian", "Theo phân loại", "Theo mức độ quan trọng", "Theo quan hệ nhân quả"],
-      answer: 3,
+      options: ["Theo trật tự không gian", "Theo quan hệ nhân quả", "Theo mức độ quan trọng", "Theo phân loại"],
+      answer: 1,
       explain: "Mưa lớn (nguyên nhân) dẫn đến nước dâng, ngập, chia cắt (kết quả); từ “vì thế” là dấu hiệu.",
     },
   ],
