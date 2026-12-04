@@ -5,7 +5,7 @@ import { readdirSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import katex from "katex";
-import { EXAM_FORMATS } from "../src/data/examFormats.js";
+import { EXAM_FORMATS, ESSAY_FORMATS } from "../src/data/examFormats.js";
 import { parseShort } from "../src/utils/examScore.js";
 
 const ROOT = resolve(import.meta.dirname, "../src/data/subjects");
@@ -68,6 +68,46 @@ function checkQuestion(where, q, kind, format) {
   } else fail(where, `unknown kind "${kind}"`);
 }
 
+// Essay papers (Ngữ văn): README.md, "Essay tests". Points are multiples of 0.25 and every guide adds up.
+const countWords = (text) => text.trim().split(/\s+/).length;
+const near = (a, b) => Math.abs(a - b) < 1e-9;
+function checkPassage(where, p) {
+  if (!Array.isArray(p?.text) || !p.text.length) fail(where, "passage needs text: [paragraphs]");
+  if (!p?.source) fail(where, "passage needs a source line (author, work)");
+}
+function checkEssayItem(where, item, minOutline) {
+  if (typeof item.q !== "string") fail(where, "missing q");
+  if (!Array.isArray(item.guide) || !item.guide.length) return fail(where, "needs a marking guide");
+  item.guide.forEach((g) => {
+    if (typeof g.text !== "string" || !(g.points > 0) || !near((g.points * 4) % 1, 0)) fail(where, "each guide item needs text and points in steps of 0.25");
+  });
+  if (!near(item.guide.reduce((sum, g) => sum + g.points, 0), item.points)) fail(where, `guide points do not add up to ${item.points}`);
+  if ((item.outline?.length ?? 0) < minOutline) fail(where, `outline needs at least ${minOutline} steps`);
+  if (!item.sample) fail(where, "needs a sample answer");
+  if (item.passage) checkPassage(where, item.passage);
+}
+function checkEssayExam(name, exam) {
+  checkPassage(`${name} reading`, exam.reading?.passage);
+  const questions = exam.reading?.questions ?? [];
+  if (questions.length !== 5) fail(name, `reading has ${questions.length} questions, the format needs 5`);
+  if (!near(questions.reduce((sum, q) => sum + q.points, 0), 4)) fail(name, "reading questions must add up to 4 points");
+  questions.forEach((q, i) => checkEssayItem(`${name} reading #${i + 1}`, q, 2));
+  const writing = exam.writing ?? [];
+  if (writing.length !== 2) return fail(name, "writing needs 2 tasks: a paragraph and an essay");
+  [
+    { points: 2, words: 200, min: 170, max: 250 },
+    { points: 4, words: 600, min: 520, max: 720 },
+  ].forEach((want, i) => {
+    const item = writing[i];
+    const where = `${name} writing #${i + 1}`;
+    if (item.points !== want.points || item.words !== want.words) fail(where, `must be ${want.points} points, about ${want.words} chữ`);
+    checkEssayItem(where, item, 5);
+    const n = countWords(item.sample ?? "");
+    if (n < want.min || n > want.max) fail(where, `sample answer is ${n} chữ, expected ${want.min}-${want.max}`);
+    else console.log(`${where}: sample ${n} chữ`);
+  });
+}
+
 for (const subject of readdirSync(ROOT).sort()) {
   if (only && subject !== only) continue;
   const dir = join(ROOT, subject);
@@ -81,6 +121,7 @@ for (const subject of readdirSync(ROOT).sort()) {
     counts[file.startsWith("de-") ? "practice" : "mock"] += 1;
     const exam = await load(join(dir, "exams", file));
     checkStrings(name, exam);
+    if (ESSAY_FORMATS[subject]) checkEssayExam(name, exam);
     if (!format) continue; // Essay subjects (Ngữ văn) have their own shape.
     const kinds = { part1: "choice", part2: "tf", part3: "short" };
     for (const [part, kind] of Object.entries(kinds)) {
@@ -119,7 +160,7 @@ for (const subject of readdirSync(ROOT).sort()) {
       seen.add(l.id);
     });
     (curriculum.examPrep?.stages ?? []).flatMap((s) => s.lessons ?? []).forEach((l) => seen.add(l.id));
-    counts.planned = listed.length;
+    counts.planned = seen.size;
     lessonIds.forEach((id) => seen.has(id) || fail(name, `lesson file ${id}.js is not in the curriculum`));
   } else if (lessonIds.size) fail(subject, "has lessons but no curriculum.js");
 
