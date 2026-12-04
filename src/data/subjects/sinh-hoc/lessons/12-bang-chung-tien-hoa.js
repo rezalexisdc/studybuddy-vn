@@ -54,7 +54,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Cơ quan tương đồng", "Cơ quan tương tự", "Cơ quan thoái hoá"],
+        head: ["Tiêu chí", "Cơ quan tương đồng", "Cơ quan tương tự", "Cơ quan thoái hoá"],
         rows: [
           ["Nguồn gốc", "Cùng nguồn gốc (bắt nguồn từ cùng một cơ quan ở tổ tiên chung)", "Khác nguồn gốc", "Cùng nguồn gốc với một cơ quan phát triển ở loài tổ tiên"],
           ["Chức năng hiện tại", "Có thể rất khác nhau", "Giống nhau", "Đã giảm hoặc không còn chức năng ban đầu"],
@@ -103,7 +103,7 @@ export default {
       type: "example",
       q: r`Người ta so sánh trình tự amino acid của cùng một loại protein ở bốn loài động vật M, N, P, Q. Bảng dưới đây ghi số amino acid sai khác giữa từng cặp loài. Hãy xác định quan hệ họ hàng giữa bốn loài.`,
       table: {
-        head: ["", "Loài M", "Loài N", "Loài P", "Loài Q"],
+        head: ["Loài", "Loài M", "Loài N", "Loài P", "Loài Q"],
         rows: [
           ["Loài M", "0", "2", "8", "15"],
           ["Loài N", "2", "0", "8", "15"],

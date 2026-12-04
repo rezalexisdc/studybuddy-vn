@@ -81,7 +81,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Không có lactose", "Có lactose"],
+        head: ["Thành phần", "Không có lactose", "Có lactose"],
         rows: [
           ["Gene lacI", "Vẫn tạo protein ức chế", "Vẫn tạo protein ức chế"],
           ["Protein ức chế", "Bám vào vùng vận hành O", "Bị chất cảm ứng gắn vào, không bám được vào O"],
