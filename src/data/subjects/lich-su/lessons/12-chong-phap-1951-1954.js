@@ -66,7 +66,7 @@ export default {
         rows: [
           ["Đợt 1", "13-3 đến 17-3-1954", "Tiêu diệt cụm cứ điểm Him Lam và toàn bộ phân khu Bắc."],
           ["Đợt 2", "30-3 đến 26-4-1954", "Đánh chiếm các cứ điểm phía đông phân khu Trung tâm. Đây là đợt gay go, ác liệt nhất."],
-          ["Đợt 3", "1-5 đến 7-5-1954", "Tổng công kích phân khu Trung tâm và phân khu Nam. Chiều 7-5, tướng Đờ Ca-xtơ-ri cùng Bộ Tham mưu của địch bị bắt."],
+          ["Đợt 3", "1-5 đến 7-5-1954", "Tổng công kích phân khu Trung tâm và phân khu Nam. Chiều 7-5, tướng Đờ Ca-xtơ-ri cùng Ban Tham mưu của địch bị bắt."],
         ],
       },
     },
@@ -156,7 +156,7 @@ export default {
       q: "Trong chiến dịch Điện Biên Phủ, đợt tiến công thứ nhất (13-3 đến 17-3-1954) đã đạt kết quả nào?",
       options: [
         "Tiêu diệt cụm cứ điểm Him Lam và toàn bộ phân khu Bắc.",
-        "Bắt sống tướng Đờ Ca-xtơ-ri cùng Bộ Tham mưu của địch.",
+        "Bắt sống tướng Đờ Ca-xtơ-ri cùng Ban Tham mưu của địch.",
         "Đánh chiếm các cứ điểm phía đông phân khu Trung tâm.",
         "Tiêu diệt toàn bộ phân khu Nam.",
       ],

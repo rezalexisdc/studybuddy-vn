@@ -26,6 +26,10 @@ export default {
       ],
     },
     {
+      type: "text",
+      text: "Bảng dưới đây tóm tắt việc phân chia phạm vi ảnh hưởng theo Hội nghị I-an-ta và các thoả thuận sau đó của ba cường quốc.",
+    },
+    {
       type: "table",
       table: {
         head: ["Khu vực", "Phạm vi của Liên Xô", "Phạm vi của Mỹ và phương Tây"],

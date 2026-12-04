@@ -316,12 +316,12 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Ngày 2-9-1945, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập. Mở đầu, bản Tuyên ngôn nhắc lại những quyền con người nêu trong Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791), rồi suy rộng ra quyền bình đẳng, quyền sống, quyền tự do của mọi dân tộc. Văn kiện tiếp đó tố cáo tội ác của thực dân Pháp, khẳng định nhân dân Việt Nam giành chính quyền từ tay Nhật và đã đứng về phe Đồng minh chống phát xít. Cuối cùng, bản Tuyên ngôn tuyên bố Việt Nam là một nước tự do, độc lập; toàn dân quyết đem tất cả sức lực, của cải để giữ vững quyền ấy.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Ngày 2-9-1945, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập. Mở đầu, bản Tuyên ngôn nhắc lại những quyền con người nêu trong Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Cách mạng Pháp, rồi suy rộng ra quyền bình đẳng, quyền sống, quyền tự do của mọi dân tộc. Văn kiện tiếp đó tố cáo tội ác của thực dân Pháp, khẳng định nhân dân Việt Nam giành chính quyền từ tay Nhật và đã đứng về phe Đồng minh chống phát xít. Cuối cùng, bản Tuyên ngôn tuyên bố Việt Nam là một nước tự do, độc lập; toàn dân quyết đem tất cả sức lực, của cải để giữ vững quyền ấy.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, bản Tuyên ngôn Độc lập mở đầu bằng việc nhắc lại các quyền được nêu trong hai bản tuyên ngôn của Mỹ và Pháp.",
           answer: true,
-          explain: "Tư liệu nêu rõ phần mở đầu nhắc lại Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791).",
+          explain: "Tư liệu nêu rõ phần mở đầu nhắc lại Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Cách mạng Pháp.",
         },
         {
           text: "Việc suy rộng từ quyền con người ra quyền của các dân tộc là một điểm sáng tạo của Hồ Chí Minh trong bản Tuyên ngôn.",
