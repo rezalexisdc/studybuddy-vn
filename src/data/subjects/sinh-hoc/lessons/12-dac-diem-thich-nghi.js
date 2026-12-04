@@ -174,14 +174,14 @@ export default {
           explain: r`Màu cánh do gene quy định. Tỉ lệ bướm sẫm màu tăng vì trên thân cây đen, bướm sáng màu bị chim bắt nhiều hơn, bướm sẫm màu sống sót và sinh sản nhiều hơn.`,
         },
         {
-          text: r`Số liệu ở giai đoạn 3 cho thấy cánh sẫm màu không phải lúc nào cũng là đặc điểm có lợi.`,
-          answer: true,
-          explain: r`Khi không khí sạch trở lại, thân cây sáng màu, bướm sẫm màu lại dễ bị phát hiện nên tỉ lệ giảm từ $80\%$ còn $15\%$. Đặc điểm thích nghi chỉ hợp lí tương đối.`,
-        },
-        {
           text: r`Sự thay đổi tỉ lệ hai dạng bướm qua ba giai đoạn chủ yếu là do đột biến liên tục biến dạng này thành dạng kia.`,
           answer: false,
           explain: r`Tần số đột biến rất thấp, không thể làm tỉ lệ kiểu hình đổi nhiều và nhanh như vậy. Nhân tố chính là chọn lọc tự nhiên (chim ăn bướm) đổi chiều khi màu thân cây thay đổi.`,
+        },
+        {
+          text: r`Số liệu ở giai đoạn 3 cho thấy cánh sẫm màu không phải lúc nào cũng là đặc điểm có lợi.`,
+          answer: true,
+          explain: r`Khi không khí sạch trở lại, thân cây sáng màu, bướm sẫm màu lại dễ bị phát hiện nên tỉ lệ giảm từ $80\%$ còn $15\%$. Đặc điểm thích nghi chỉ hợp lí tương đối.`,
         },
       ],
     },

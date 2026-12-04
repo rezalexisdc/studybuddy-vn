@@ -95,7 +95,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Giống thuần", "Giống lai F1 (ưu thế lai)"],
+        head: ["Tiêu chí", "Giống thuần", "Giống lai F1 (ưu thế lai)"],
         rows: [
           ["Kiểu gene", "Đồng hợp về các gene được chọn", "Dị hợp về nhiều cặp gene"],
           ["Cách tạo", "Lai, chọn lọc, rồi tự thụ phấn hoặc giao phối gần nhiều thế hệ", "Lai hai dòng thuần khác nhau"],

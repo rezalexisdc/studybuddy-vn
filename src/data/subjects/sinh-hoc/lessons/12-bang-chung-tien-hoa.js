@@ -9,7 +9,7 @@ const treeFigure = `<svg viewBox="0 0 360 180" xmlns="http://www.w3.org/2000/svg
 <line x1="25" y1="115" x2="60" y2="115"/>
 </g>
 <g stroke="none"><text x="288" y="34">Loài M</text><text x="288" y="74">Loài N</text><text x="288" y="114">Loài P</text><text x="288" y="154">Loài Q</text>
-<text x="20" y="135" font-size="11">Tổ tiên</text><text x="20" y="149" font-size="11">chung</text></g>
+<text x="4" y="135" font-size="11">Tổ tiên</text><text x="4" y="149" font-size="11">chung</text></g>
 </svg>`;
 
 export default {
@@ -231,6 +231,11 @@ export default {
           explain: r`Khác ở 3 vị trí: vị trí 6 (A thành T), vị trí 9 (T thành C) và vị trí 15 (A thành T).`,
         },
         {
+          text: r`Đây là bằng chứng giải phẫu so sánh.`,
+          answer: false,
+          explain: r`So sánh trình tự nucleotide của gene là bằng chứng sinh học phân tử.`,
+        },
+        {
           text: r`Theo đoạn trình tự này, loài 4 có họ hàng xa loài 1 nhất.`,
           answer: true,
           steps: [
@@ -238,11 +243,6 @@ export default {
             r`Loài 4 khác loài 1 ở các vị trí 3, 5, 6, 9, 10, 14, 15: tất cả 7 vị trí.`,
             r`7 là số sai khác lớn nhất nên loài 4 có họ hàng xa loài 1 nhất.`,
           ],
-        },
-        {
-          text: r`Đây là bằng chứng giải phẫu so sánh.`,
-          answer: false,
-          explain: r`So sánh trình tự nucleotide của gene là bằng chứng sinh học phân tử.`,
         },
       ],
     },

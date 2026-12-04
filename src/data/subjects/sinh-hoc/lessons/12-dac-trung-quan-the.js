@@ -44,7 +44,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Hỗ trợ cùng loài", "Cạnh tranh cùng loài"],
+        head: ["Tiêu chí", "Hỗ trợ cùng loài", "Cạnh tranh cùng loài"],
         rows: [
           ["Biểu hiện", "Sống theo nhóm, bầy đàn; cùng kiếm ăn, chống kẻ thù, chăm con", "Tranh thức ăn, nơi ở, ánh sáng, bạn tình"],
           ["Khi nào rõ nhất?", "Luôn có, nhất là khi điều kiện sống khó khăn", "Khi mật độ quá cao, nguồn sống không đủ"],
@@ -107,7 +107,7 @@ export default {
     {
       type: "key",
       title: "Hai công thức cần nhớ",
-      text: r`Mật độ $= \dfrac{\text{N}}{\text{S}}$, với $N$ là số cá thể và $S$ là diện tích (hoặc thể tích), nên $N = $ mật độ $\times\ S$. Bắt, đánh dấu, thả, bắt lại: $N = \dfrac{M \times C}{R}$, trong đó $M$ là số cá thể được đánh dấu ở lần bắt đầu, $C$ là tổng số cá thể bắt được ở lần hai, $R$ là số cá thể có dấu trong lần hai.`,
+      text: r`Mật độ bằng $\dfrac{N}{S}$, với $N$ là số cá thể và $S$ là diện tích (hoặc thể tích). Suy ra $N$ bằng mật độ nhân với $S$. Bắt, đánh dấu, thả, bắt lại: $N = \dfrac{M \times C}{R}$, trong đó $M$ là số cá thể được đánh dấu ở lần bắt đầu, $C$ là tổng số cá thể bắt được ở lần hai, $R$ là số cá thể có dấu trong lần hai.`,
     },
     {
       type: "text",

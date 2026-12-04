@@ -171,14 +171,14 @@ export default {
       q: r`Xét các phát biểu sau về các nhân tố tiến hoá.`,
       statements: [
         {
-          text: r`Chọn lọc tự nhiên tác động trực tiếp lên kiểu hình của cá thể.`,
-          answer: true,
-          explain: r`Môi trường "nhìn thấy" kiểu hình. Cá thể sống sót hay chết là do kiểu hình, từ đó kiểu gene và allele tương ứng mới được giữ lại hay bị loại.`,
-        },
-        {
           text: r`Phiêu bạt di truyền luôn loại bỏ allele có hại và giữ lại allele có lợi.`,
           answer: false,
           explain: r`Phiêu bạt di truyền là thay đổi ngẫu nhiên. Nó có thể loại cả allele có lợi và làm allele có hại trở nên phổ biến.`,
+        },
+        {
+          text: r`Chọn lọc tự nhiên tác động trực tiếp lên kiểu hình của cá thể.`,
+          answer: true,
+          explain: r`Môi trường "nhìn thấy" kiểu hình. Cá thể sống sót hay chết là do kiểu hình, từ đó kiểu gene và allele tương ứng mới được giữ lại hay bị loại.`,
         },
         {
           text: r`Đột biến và dòng gene đều có thể làm xuất hiện allele mới trong quần thể.`,

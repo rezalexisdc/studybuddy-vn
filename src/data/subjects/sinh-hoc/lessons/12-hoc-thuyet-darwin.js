@@ -18,7 +18,6 @@ const lifeTree = `<svg viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg" 
 <text x="215" y="62" font-size="11">Đã tuyệt chủng</text>
 <text x="180" y="218">Tổ tiên chung</text>
 </g>
-<g stroke="none" font-size="11"><text x="8" y="44">Hiện nay</text><text x="8" y="204">Quá khứ</text></g>
 </svg>`;
 
 export default {
@@ -199,9 +198,9 @@ export default {
       q: r`Ở một con suối trong rừng, cá đực của một loài cá nhỏ có nhiều kiểu màu: có con sặc sỡ, có con màu xám nhạt, và màu sắc là đặc điểm di truyền. Ở đoạn suối phía trên thác không có cá săn mồi, hầu hết cá đực có màu sặc sỡ. Ở đoạn suối phía dưới thác có nhiều cá săn mồi, hầu hết cá đực có màu xám nhạt. Giải thích theo quan niệm của Darwin, mỗi phát biểu sau đúng hay sai?`,
       statements: [
         {
-          text: r`Sự khác nhau về màu sắc giữa các cá đực là biến dị cá thể, nguyên liệu của chọn lọc tự nhiên.`,
-          answer: true,
-          explain: r`Đây là sai khác giữa các cá thể cùng loài và di truyền được, đúng với khái niệm biến dị cá thể của Darwin.`,
+          text: r`Cá đực ở đoạn dưới thác tự chuyển sang màu xám nhạt để tránh kẻ thù rồi truyền màu đó cho con.`,
+          answer: false,
+          explain: r`Theo Darwin, biến dị màu sắc có sẵn từ trước. Kẻ thù không làm cá đổi màu, chỉ đào thải những con dễ bị phát hiện.`,
         },
         {
           text: r`Ở đoạn dưới thác, cá săn mồi là tác nhân chọn lọc: cá đực sặc sỡ dễ bị phát hiện nên bị ăn thịt nhiều hơn.`,
@@ -209,9 +208,9 @@ export default {
           explain: r`Cá xám nhạt khó bị nhìn thấy nên sống sót và sinh sản nhiều hơn, vì thế chiếm đa số ở nơi có cá săn mồi.`,
         },
         {
-          text: r`Cá đực ở đoạn dưới thác tự chuyển sang màu xám nhạt để tránh kẻ thù rồi truyền màu đó cho con.`,
-          answer: false,
-          explain: r`Theo Darwin, biến dị màu sắc có sẵn từ trước. Kẻ thù không làm cá đổi màu, chỉ đào thải những con dễ bị phát hiện.`,
+          text: r`Sự khác nhau về màu sắc giữa các cá đực là biến dị cá thể, nguyên liệu của chọn lọc tự nhiên.`,
+          answer: true,
+          explain: r`Đây là sai khác giữa các cá thể cùng loài và di truyền được, đúng với khái niệm biến dị cá thể của Darwin.`,
         },
         {
           text: r`Màu sặc sỡ là đặc điểm bất lợi cho cá đực trong mọi môi trường.`,

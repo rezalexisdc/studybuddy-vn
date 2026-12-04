@@ -61,7 +61,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Bảo tồn nguyên vị (tại chỗ)", "Bảo tồn chuyển vị (ngoài nơi sống tự nhiên)"],
+        head: ["Tiêu chí", "Bảo tồn nguyên vị (tại chỗ)", "Bảo tồn chuyển vị (ngoài nơi sống tự nhiên)"],
         rows: [
           ["Cách làm", "Bảo vệ loài ngay trong môi trường sống tự nhiên của nó", "Đưa loài ra khỏi nơi sống tự nhiên để nuôi, trồng, lưu giữ"],
           ["Ví dụ", "Vườn quốc gia, khu bảo tồn thiên nhiên, khu bảo tồn biển", "Vườn thú, vườn thực vật, trung tâm cứu hộ, ngân hàng gene, ngân hàng hạt giống"],
@@ -194,7 +194,7 @@ export default {
       kind: "tf",
       q: r`Một vùng đầm nuôi tôm ven biển bị bỏ hoang được trồng lại cây đước. Người ta theo dõi số loài trong khu vực này qua các năm và so với một khu rừng ngập mặn tự nhiên ở gần đó.`,
       table: {
-        head: ["", "Sau 1 năm", "Sau 5 năm", "Sau 10 năm", "Sau 15 năm", "Rừng tự nhiên"],
+        head: ["Chỉ tiêu", "Sau 1 năm", "Sau 5 năm", "Sau 10 năm", "Sau 15 năm", "Rừng tự nhiên"],
         rows: [
           ["Số loài cây ngập mặn", "1", "3", "6", "8", "12"],
           ["Số loài chim", "4", "11", "19", "27", "35"],

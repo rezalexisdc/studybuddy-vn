@@ -71,7 +71,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Thường biến", "Đột biến"],
+        head: ["Tiêu chí", "Thường biến", "Đột biến"],
         rows: [
           ["Vật chất di truyền", "Không đổi", "Bị biến đổi (gene hoặc nhiễm sắc thể)"],
           ["Di truyền", "Không di truyền", "Di truyền được"],
