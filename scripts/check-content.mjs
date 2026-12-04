@@ -24,7 +24,8 @@ function checkMath(where, text) {
   parts.forEach((p, i) => {
     if (i % 2 === 0) return;
     try {
-      katex.renderToString(p, { throwOnError: true, strict: "error" });
+      // Vietnamese letters inside \text{} only raise a strictness warning; the page renders them fine.
+      katex.renderToString(p, { throwOnError: true, strict: (code) => (code === "unicodeTextInMathMode" ? "ignore" : "error") });
     } catch (e) {
       fail(where, `KaTeX: ${e.message}`);
     }
@@ -40,6 +41,9 @@ function checkStrings(where, value, key) {
   if (typeof value === "string") {
     if (!value.trim()) fail(where, `empty text (${key})`);
     else checkMath(where, value);
+    // A backslash lost in a plain "..." string turns \mathrm{...} into the word "mathrm" on the page.
+    const maths = value.split("$").filter((_, i) => i % 2).join(" ");
+    if (/(^|[^\\a-zA-Z])(mathrm|text|frac|dfrac|sqrt|cdot|times)\{/.test(maths)) fail(where, "a LaTeX command lost its backslash");
   } else if (Array.isArray(value)) value.forEach((v) => checkStrings(where, v, key));
   else if (value && typeof value === "object") Object.entries(value).forEach(([k, v]) => checkStrings(where, v, k));
 }

@@ -59,7 +59,7 @@ function LessonBody({ slug, lessonId, lesson }) {
 
   return (
     <>
-      <h1>{lesson.title}</h1>
+      <MathText as="h1" text={lesson.title} />
       {lesson.goals?.length > 0 && (
         <div className="lesson-goals">
           <h2>Học xong bài này, bạn sẽ</h2>
@@ -129,7 +129,7 @@ function LessonBody({ slug, lessonId, lesson }) {
 function Block({ block }) {
   switch (block.type) {
     case "heading":
-      return <h2 className="lesson-heading">{block.text}</h2>;
+      return <MathText as="h2" className="lesson-heading" text={block.text} />;
     case "text":
       return <MathText as="p" className="lesson-text" text={block.text} />;
     case "list":
@@ -146,7 +146,7 @@ function Block({ block }) {
       // A rule, definition or formula to remember.
       return (
         <div className="lesson-key">
-          {block.title && <p className="lesson-key-title">{block.title}</p>}
+          {block.title && <MathText as="p" className="lesson-key-title" text={block.title} />}
           <MathText as="p" text={block.text} />
         </div>
       );
@@ -154,7 +154,9 @@ function Block({ block }) {
       return (
         <div className="lesson-example">
           <p className="exam-q-text">
-            <strong>{block.title ?? "Ví dụ."}</strong> <MathText text={block.q} />
+            <strong>
+              <MathText text={block.title ?? "Ví dụ."} />
+            </strong> <MathText text={block.q} />
           </p>
           {block.figure && <Figure svg={block.figure} />}
           {block.table && <DataTable table={block.table} />}
