@@ -311,7 +311,7 @@ export default {
       ],
     },
     {
-      q: r`Đọc thông tin sau. Chị H, 24 tuổi, lập kế hoạch mở Công ty X sản xuất túi xách từ vải tái chế. Trong bản kế hoạch, chị nêu mục tiêu năm đầu bán 12 000 chiếc túi, phân tích khách hàng và các đối thủ, dự tính cần 600 triệu đồng vốn (400 triệu đồng tự có, 200 triệu đồng vay ngân hàng) và nêu cách xử lí nếu giá vải tăng. Khi đi vào hoạt động, Công ty X kí hợp đồng lao động, đóng bảo hiểm xã hội cho 20 công nhân và nộp thuế đầy đủ. Mỗi năm công ty tự nguyện trích một phần lợi nhuận tặng học bổng cho học sinh nghèo trong xã. Có lần, quản đốc đề xuất xả thẳng nước nhuộm vải chưa xử lí ra mương để giảm chi phí. Chị H không đồng ý và đầu tư hệ thống xử lí nước thải. Mỗi nhận định sau đây đúng hay sai?`,
+      q: r`Đọc thông tin sau. Chị H, 24 tuổi, lập kế hoạch mở Công ty X sản xuất túi vải tái chế. Bản kế hoạch nêu mục tiêu năm đầu bán 12 000 chiếc túi, phân tích khách hàng và các đối thủ, dự tính cần 600 triệu đồng vốn (400 triệu đồng tự có, 200 triệu đồng vay ngân hàng) và nêu cách xử lí nếu giá vải tăng. Khi đi vào hoạt động, Công ty X kí hợp đồng lao động, đóng bảo hiểm xã hội cho 20 công nhân và nộp thuế đầy đủ. Mỗi năm công ty tự nguyện trích một phần lợi nhuận tặng học bổng cho học sinh nghèo. Có lần, quản đốc đề xuất xả thẳng nước nhuộm vải chưa xử lí ra mương để giảm chi phí. Chị H không đồng ý và đầu tư hệ thống xử lí nước thải. Mỗi nhận định sau đây đúng hay sai?`,
       statements: [
         {
           text: r`Mục tiêu kinh doanh, phân tích thị trường và đối thủ, kế hoạch tài chính, dự kiến rủi ro và cách xử lí là những nội dung cơ bản của một bản kế hoạch kinh doanh.`,
@@ -341,7 +341,7 @@ export default {
       ],
     },
     {
-      q: r`Đọc tình huống sau. Bạn N, 17 tuổi, người dân tộc thiểu số, là học sinh lớp 12 ở một xã vùng cao. Gia đình N thuộc hộ nghèo nên nhà trường làm hồ sơ để N được nhận khoản hỗ trợ chi phí học tập của Nhà nước dành cho học sinh hộ nghèo. N có thẻ bảo hiểm y tế học sinh. Một đêm, N đau bụng dữ dội và được đưa vào Bệnh viện đa khoa tỉnh trong tình trạng cần cấp cứu. Anh Y, nhân viên tiếp đón, yêu cầu gia đình nộp đủ tiền tạm ứng viện phí rồi mới cho N vào phòng cấp cứu. Bác sĩ K biết chuyện, lập tức đưa N vào cấp cứu và mổ ruột thừa kịp thời. Mấy ngày sau, chị T, điều dưỡng của khoa, chụp ảnh hồ sơ bệnh án của N rồi đăng lên trang mạng xã hội cá nhân mà không hỏi ý kiến N và gia đình. Mỗi nhận định sau đây đúng hay sai?`,
+      q: r`Đọc tình huống sau. Bạn N, 17 tuổi, người dân tộc thiểu số, là học sinh lớp 12 ở một xã vùng cao. Gia đình N thuộc hộ nghèo nên N được nhận khoản hỗ trợ chi phí học tập của Nhà nước dành cho học sinh hộ nghèo. N có thẻ bảo hiểm y tế học sinh. Một đêm, N đau bụng dữ dội và được đưa vào bệnh viện tỉnh trong tình trạng cần cấp cứu. Anh Y, nhân viên tiếp đón, yêu cầu gia đình nộp đủ tiền tạm ứng viện phí rồi mới cho N vào phòng cấp cứu. Bác sĩ K biết chuyện, lập tức đưa N vào cấp cứu và mổ kịp thời. Mấy ngày sau, chị T, điều dưỡng của khoa, chụp hồ sơ bệnh án của N rồi đăng lên mạng xã hội mà không hỏi ý kiến N và gia đình. Mỗi nhận định sau đây đúng hay sai?`,
       statements: [
         {
           text: r`Với bạn N, học tập vừa là quyền, vừa là nghĩa vụ của công dân.`,
@@ -381,7 +381,7 @@ export default {
       ],
     },
     {
-      q: r`Đọc tình huống sau. Công ty A (Việt Nam) kí hợp đồng bằng văn bản bán 200 tấn cà phê nhân cho Công ty B có trụ sở tại nước K. Việt Nam, nước K và nước M đều là thành viên của Tổ chức Thương mại Thế giới (WTO); giữa nước K và nước M không có hiệp định thương mại tự do hay chế độ ưu đãi đặc biệt nào. Hai công ty thoả thuận áp dụng Công ước Viên năm 1980, giải quyết tranh chấp bằng trọng tài, và bên vi phạm được miễn trách nhiệm nếu gặp sự kiện bất khả kháng như thiên tai và đã báo ngay cho bên kia. Nước K đánh thuế nhập khẩu 12% với cà phê nhân của Việt Nam nhưng chỉ 5% với cà phê nhân cùng loại của nước M. Riêng thuế giá trị gia tăng thì nước K áp cùng một mức cho cà phê nhập khẩu và cà phê sản xuất trong nước. Đến hạn giao lô hàng thứ hai, bão lớn làm cảng phải đóng cửa 10 ngày. Công ty A báo ngay cho Công ty B và giao hàng chậm 10 ngày. Công ty B đòi bồi thường. Mỗi nhận định sau đây đúng hay sai?`,
+      q: r`Đọc tình huống sau. Công ty A (Việt Nam) kí hợp đồng bằng văn bản bán cà phê nhân cho Công ty B có trụ sở tại nước K. Việt Nam, nước K và nước M đều là thành viên WTO; giữa nước K và nước M không có hiệp định thương mại tự do hay chế độ ưu đãi đặc biệt nào. Hợp đồng ghi: áp dụng Công ước Viên năm 1980; bên vi phạm được miễn trách nhiệm nếu gặp sự kiện bất khả kháng như thiên tai và đã báo ngay cho bên kia. Nước K đánh thuế nhập khẩu 12% với cà phê nhân của Việt Nam nhưng chỉ 5% với cà phê nhân cùng loại của nước M. Thuế giá trị gia tăng thì nước K áp cùng một mức cho cà phê nhập khẩu và cà phê sản xuất trong nước. Đến hạn giao lô hàng thứ hai, bão lớn làm cảng đóng cửa 10 ngày. Công ty A báo ngay cho Công ty B và giao hàng chậm 10 ngày. Công ty B đòi bồi thường. Mỗi nhận định sau đây đúng hay sai?`,
       statements: [
         {
           text: r`Hợp đồng giữa Công ty A và Công ty B là hợp đồng thương mại quốc tế vì hai bên có trụ sở thương mại ở hai quốc gia khác nhau.`,
