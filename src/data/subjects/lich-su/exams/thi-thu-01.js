@@ -195,11 +195,11 @@ export default {
         "Là những cuộc chiến đấu chính nghĩa nhằm bảo vệ chủ quyền, toàn vẹn lãnh thổ của Tổ quốc.",
         "Chống lại sự xâm lược của các nước đế quốc phương Tây.",
         "Diễn ra khi đất nước còn bị chia cắt làm hai miền.",
-        "Kết thúc bằng một hội nghị quốc tế có các nước lớn tham dự.",
+        "Có quân viễn chinh Mỹ trực tiếp tham chiến.",
       ],
       answer: 0,
       explain:
-        "Cả hai cuộc chiến đấu đều là hành động tự vệ chính đáng để bảo vệ độc lập, chủ quyền, toàn vẹn lãnh thổ. Lúc này đất nước đã thống nhất, đối phương không phải đế quốc phương Tây và không có hội nghị quốc tế nào như Giơ-ne-vơ hay Pa-ri để kết thúc.",
+        "Cả hai cuộc chiến đấu đều là hành động tự vệ chính đáng để bảo vệ độc lập, chủ quyền, toàn vẹn lãnh thổ. Lúc này đất nước đã thống nhất, đối phương không phải đế quốc phương Tây và quân Mỹ đã rút khỏi Việt Nam từ năm 1973.",
     },
     {
       q: "Nhiều nước trên thế giới đặt tên đường, dựng tượng đài, lập khu tưởng niệm Hồ Chí Minh. Điều này chứng tỏ",
@@ -316,7 +316,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Ngày 2-9-1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập. Mở đầu, bản Tuyên ngôn nhắc lại những quyền con người đã được nêu trong Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791), rồi từ đó suy rộng ra quyền bình đẳng, quyền sống và quyền tự do của mọi dân tộc. Tiếp theo, văn kiện tố cáo tội ác của thực dân Pháp, khẳng định nhân dân Việt Nam đã giành chính quyền từ tay Nhật và đã đứng về phe Đồng minh chống phát xít. Cuối cùng, bản Tuyên ngôn tuyên bố Việt Nam là một nước tự do, độc lập và toàn dân quyết đem tất cả sức lực, của cải để giữ vững quyền ấy.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Ngày 2-9-1945, Chủ tịch Hồ Chí Minh thay mặt Chính phủ lâm thời đọc Tuyên ngôn Độc lập. Mở đầu, bản Tuyên ngôn nhắc lại những quyền con người nêu trong Tuyên ngôn Độc lập của Mỹ (1776) và Tuyên ngôn Nhân quyền và Dân quyền của Pháp (1791), rồi suy rộng ra quyền bình đẳng, quyền sống, quyền tự do của mọi dân tộc. Văn kiện tiếp đó tố cáo tội ác của thực dân Pháp, khẳng định nhân dân Việt Nam giành chính quyền từ tay Nhật và đã đứng về phe Đồng minh chống phát xít. Cuối cùng, bản Tuyên ngôn tuyên bố Việt Nam là một nước tự do, độc lập; toàn dân quyết đem tất cả sức lực, của cải để giữ vững quyền ấy.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, bản Tuyên ngôn Độc lập mở đầu bằng việc nhắc lại các quyền được nêu trong hai bản tuyên ngôn của Mỹ và Pháp.",
@@ -344,7 +344,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Từ giữa năm 1965, sau thất bại của chiến lược “Chiến tranh đặc biệt”, Mỹ chuyển sang chiến lược “Chiến tranh cục bộ” ở miền Nam Việt Nam, đưa quân viễn chinh Mỹ và quân một số nước đồng minh vào trực tiếp tham chiến bên cạnh quân đội Sài Gòn, đồng thời mở rộng chiến tranh phá hoại miền Bắc. Dựa vào ưu thế về quân số và hoả lực, Mỹ mở các cuộc hành quân “tìm diệt” và “bình định”. Quân dân miền Nam đã thắng lớn ở Vạn Tường (tháng 8-1965) và đánh bại hai cuộc phản công mùa khô. Xuân Mậu Thân 1968, cuộc Tổng tiến công và nổi dậy đánh vào hầu khắp các đô thị miền Nam, làm lung lay ý chí xâm lược của Mỹ.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Từ giữa năm 1965, sau thất bại của chiến lược “Chiến tranh đặc biệt”, Mỹ chuyển sang chiến lược “Chiến tranh cục bộ” ở miền Nam Việt Nam, đưa quân viễn chinh Mỹ và quân một số nước đồng minh vào trực tiếp tham chiến bên cạnh quân đội Sài Gòn, đồng thời mở rộng chiến tranh phá hoại miền Bắc. Mỹ mở các cuộc hành quân “tìm diệt” và “bình định”. Quân dân miền Nam đã thắng lớn ở Vạn Tường (tháng 8-1965) và đánh bại hai cuộc phản công mùa khô. Xuân Mậu Thân 1968, cuộc Tổng tiến công và nổi dậy đánh vào hầu khắp các đô thị miền Nam, làm lung lay ý chí xâm lược của Mỹ.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, trong chiến lược “Chiến tranh cục bộ”, quân viễn chinh Mỹ trực tiếp tham chiến ở miền Nam Việt Nam.",
@@ -372,7 +372,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Sau gần bốn thập kỉ Đổi mới, kinh tế Việt Nam thay đổi sâu sắc. Từ chỗ thiếu lương thực, Việt Nam trở thành một trong những nước xuất khẩu gạo hàng đầu thế giới. Nền kinh tế chuyển từ cơ chế kế hoạch hoá tập trung, bao cấp sang kinh tế thị trường định hướng xã hội chủ nghĩa, có sự quản lí của Nhà nước. Năm 2008, Việt Nam ra khỏi nhóm nước thu nhập thấp. Cùng với đó, Việt Nam chủ động hội nhập: gia nhập ASEAN (1995), Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương (1998), Tổ chức Thương mại Thế giới (2007) và kí nhiều hiệp định thương mại tự do thế hệ mới. Hội nhập mở ra thị trường và nguồn vốn, nhưng cũng đòi hỏi nền kinh tế phải nâng cao sức cạnh tranh.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Từ chỗ thiếu lương thực, Việt Nam sau Đổi mới đã trở thành một trong những nước xuất khẩu gạo hàng đầu thế giới. Nền kinh tế chuyển từ cơ chế kế hoạch hoá tập trung, bao cấp sang kinh tế thị trường định hướng xã hội chủ nghĩa, có sự quản lí của Nhà nước. Năm 2008, Việt Nam ra khỏi nhóm nước thu nhập thấp. Cùng với đó, Việt Nam chủ động hội nhập: gia nhập ASEAN (1995), Tổ chức Thương mại Thế giới (2007) và kí nhiều hiệp định thương mại tự do thế hệ mới. Hội nhập mở ra thị trường và nguồn vốn, nhưng cũng đòi hỏi nền kinh tế phải nâng cao sức cạnh tranh.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo tư liệu, trước khi tiến hành Đổi mới, Việt Nam đã là một nước xuất khẩu gạo hàng đầu thế giới.",

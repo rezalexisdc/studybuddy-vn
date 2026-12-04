@@ -19,7 +19,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Miền Bắc", "Miền Nam"],
+        head: ["Nội dung", "Miền Bắc", "Miền Nam"],
         rows: [
           ["Nhiệm vụ", "Cách mạng xã hội chủ nghĩa", "Cách mạng dân tộc dân chủ nhân dân"],
           ["Vai trò", "Hậu phương lớn, quyết định nhất đối với cách mạng cả nước", "Tiền tuyến lớn, quyết định trực tiếp đối với việc giải phóng miền Nam"],
@@ -70,7 +70,7 @@ export default {
     { type: "heading", text: "Đánh bại chiến lược “Chiến tranh đặc biệt” (1961 - 1965)" },
     {
       type: "text",
-      text: "Thất bại trong việc dùng chính quyền Ngô Đình Diệm để cai trị, Mỹ chuyển sang chiến lược “Chiến tranh đặc biệt”. Đây là chiến tranh xâm lược thực dân mới, tiến hành bằng quân đội Sài Gòn, do cố vấn Mỹ chỉ huy, dựa vào vũ khí, trang bị và phương tiện chiến tranh của Mỹ. Âm mưu cơ bản là “dùng người Việt đánh người Việt”.",
+      text: "Sau phong trào Đồng khởi, cách cai trị thông qua chính quyền Ngô Đình Diệm thất bại. Mỹ chuyển sang chiến lược “Chiến tranh đặc biệt”. Đây là chiến tranh xâm lược thực dân mới, tiến hành bằng quân đội Sài Gòn, do cố vấn Mỹ chỉ huy, dựa vào vũ khí, trang bị và phương tiện chiến tranh của Mỹ. Âm mưu cơ bản là “dùng người Việt đánh người Việt”.",
     },
     {
       type: "list",
@@ -92,8 +92,8 @@ export default {
         rows: [
           ["Ngày 2-1-1963", "Chiến thắng Ấp Bắc (Mỹ Tho): đánh bại cuộc càn có trực thăng, xe bọc thép; dấy lên phong trào “Thi đua Ấp Bắc, giết giặc lập công”"],
           ["Năm 1963", "Phong trào đấu tranh ở đô thị dâng cao; ngày 1-11-1963, Ngô Đình Diệm bị đảo chính lật đổ"],
-          ["Tháng 12-1964", "Chiến thắng Bình Giã (Bà Rịa), mở đầu các thắng lợi Đông - Xuân 1964 - 1965"],
-          ["Năm 1965", "Chiến thắng An Lão (Bình Định), Ba Gia (Quảng Ngãi), Đồng Xoài (Bình Phước)"],
+          ["Tháng 12-1964", "Chiến thắng Bình Giã (Bà Rịa), cùng An Lão (Bình Định) mở đầu các thắng lợi Đông - Xuân 1964 - 1965"],
+          ["Năm 1965", "Chiến thắng Ba Gia (Quảng Ngãi), Đồng Xoài (Bình Phước)"],
         ],
       },
     },

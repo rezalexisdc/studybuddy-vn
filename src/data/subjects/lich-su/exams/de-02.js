@@ -4,7 +4,7 @@ export default {
   part1: [
     {
       q: "Cơ quan nào của Liên hợp quốc giữ vai trò chính trong việc duy trì hoà bình và an ninh quốc tế?",
-      options: ["Đại hội đồng", "Hội đồng Bảo an", "Toà án Quốc tế", "Ban Thư kí"],
+      options: ["Đại hội đồng", "Hội đồng Bảo an", "Toà án Quốc tế", "Hội đồng Kinh tế và Xã hội"],
       answer: 1,
       explain:
         "Hội đồng Bảo an chịu trách nhiệm chính về duy trì hoà bình và an ninh quốc tế. Cơ quan này có 15 nước thành viên, trong đó 5 nước là uỷ viên thường trực. Đại hội đồng thì gồm tất cả các nước thành viên, mỗi nước có một phiếu.",
@@ -55,7 +55,7 @@ export default {
         "Hội nghị I-an-ta (tháng 2-1945)",
         "Tổ chức Hiệp ước Vác-sa-va thành lập (năm 1955)",
         "Thông điệp của Tổng thống Tơ-ru-man tại Quốc hội Mỹ (tháng 3-1947)",
-        "Cuộc gặp Xô - Mỹ ở Man-ta (tháng 12-1989)",
+        "Cuộc gặp giữa lãnh đạo Liên Xô và Mỹ ở đảo Man-ta (tháng 12-1989)",
       ],
       answer: 2,
       explain:
@@ -127,7 +127,7 @@ export default {
       q: "Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (Hiệp ước Ba-li, tháng 2-1976) có nội dung chính là gì?",
       options: [
         "Tuyên bố thành lập tổ chức ASEAN",
-        "Thành lập Cộng đồng ASEAN với ba trụ cột",
+        "Quyết định thành lập Cộng đồng ASEAN với ba trụ cột hợp tác",
         "Xác định những nguyên tắc cơ bản trong quan hệ giữa các nước",
         "Lập Khu vực Mậu dịch tự do ASEAN (AFTA)",
       ],
@@ -147,7 +147,7 @@ export default {
       options: [
         "Khôi phục kinh tế sau chiến tranh",
         "Đẩy mạnh công nghiệp hoá, hiện đại hoá",
-        "Thực hiện kế hoạch 5 năm lần thứ nhất",
+        "Thực hiện kế hoạch Nhà nước 5 năm lần thứ nhất",
         "Cải tạo xã hội chủ nghĩa ở miền Bắc",
       ],
       answer: 1,
@@ -158,7 +158,7 @@ export default {
       q: "Mục tiêu chung của các cuộc cách mạng tư sản thời cận đại là gì?",
       options: [
         "Lật đổ chế độ phong kiến, mở đường cho chủ nghĩa tư bản phát triển",
-        "Xoá bỏ chế độ tư hữu, xây dựng xã hội không còn giai cấp",
+        "Xoá bỏ chế độ tư hữu, xây dựng một xã hội không còn giai cấp bóc lột",
         "Khôi phục quyền lực tuyệt đối của nhà vua và quý tộc",
         "Chia lại thuộc địa giữa các nước đế quốc",
       ],
@@ -170,7 +170,7 @@ export default {
       q: "Thắng lợi của Cách mạng tháng Tám năm 1945 đã đem lại kết quả nào sau đây?",
       options: [
         "Hoàn thành thống nhất đất nước về mặt nhà nước",
-        "Buộc Pháp kí Hiệp định Giơ-ne-vơ về Đông Dương",
+        "Buộc thực dân Pháp phải kí Hiệp định Giơ-ne-vơ năm 1954 về Đông Dương",
         "Lật đổ chế độ quân chủ, lập nên nước Việt Nam Dân chủ Cộng hoà",
         "Đưa cả nước bước vào thời kì Đổi mới",
       ],
@@ -195,8 +195,8 @@ export default {
       options: [
         "Liên hợp quốc tuyên bố giải thể",
         "Mỹ rút toàn bộ quân đội khỏi Tây Âu",
-        "Tây Âu và Nhật Bản suy yếu, phụ thuộc hoàn toàn vào Mỹ",
-        "Cuộc chạy đua vũ trang kéo dài làm suy giảm thế mạnh của Mỹ và Liên Xô",
+        "Tây Âu và Nhật Bản suy yếu, phải phụ thuộc hoàn toàn vào Mỹ",
+        "Chạy đua vũ trang làm suy giảm thế mạnh của Mỹ và Liên Xô",
       ],
       answer: 3,
       explain:
@@ -219,7 +219,7 @@ export default {
       options: [
         "Đều là chiến thắng chống quân xâm lược do Nguyễn Huệ chỉ huy",
         "Đều đánh tan quân Thanh xâm lược",
-        "Đều diễn ra ở vùng ven kinh thành Thăng Long",
+        "Đều diễn ra ở vùng ven kinh thành Thăng Long vào dịp Tết Kỉ Dậu",
         "Đều là trận thuỷ chiến trên sông",
       ],
       answer: 0,
@@ -229,10 +229,10 @@ export default {
     {
       q: "Trong kháng chiến chống Mỹ, cứu nước, việc làm nào thể hiện rõ bài học kết hợp sức mạnh dân tộc với sức mạnh thời đại?",
       options: [
-        "Trông chờ hoàn toàn vào viện trợ quân sự từ bên ngoài",
+        "Trông chờ hoàn toàn vào viện trợ và quân đội của các nước bên ngoài",
         "Từ chối mọi sự giúp đỡ quốc tế để giữ độc lập",
         "Chỉ đấu tranh ngoại giao, không đấu tranh quân sự",
-        "Dựa vào sức mình là chính, đồng thời tranh thủ sự ủng hộ của bạn bè quốc tế",
+        "Dựa vào sức mình là chính, đồng thời tranh thủ sự ủng hộ quốc tế",
       ],
       answer: 3,
       explain:
@@ -242,7 +242,7 @@ export default {
       q: "Chủ trương “hoà để tiến” của Đảng và Chính phủ trong năm 1946 để lại bài học nào cho hoạt động đối ngoại của Việt Nam hiện nay?",
       options: [
         "Chấp nhận mọi yêu cầu của nước lớn để giữ hoà bình",
-        "Kiên định mục tiêu độc lập, chủ quyền nhưng mềm dẻo, linh hoạt về sách lược",
+        "Kiên định độc lập, chủ quyền nhưng mềm dẻo về sách lược",
         "Chỉ dùng biện pháp quân sự để giải quyết tranh chấp",
         "Liên minh quân sự với một nước lớn để chống nước khác",
       ],
@@ -254,7 +254,7 @@ export default {
 
   part2: [
     {
-      q: "Đọc đoạn tư liệu sau: “Sau Chiến tranh thế giới thứ hai, một trật tự thế giới mới hình thành trên cơ sở những thoả thuận của Hội nghị I-an-ta (tháng 2-1945), với hai cực do Liên Xô và Mỹ đứng đầu. Từ chỗ là đồng minh chống phát xít, hai nước nhanh chóng chuyển sang đối đầu vì đối lập nhau về mục tiêu và chiến lược. Năm 1947, Mỹ phát động Chiến tranh lạnh. Cuộc đối đầu lan ra hầu hết các lĩnh vực: chính trị, quân sự, kinh tế, văn hoá - tư tưởng, nhưng hai siêu cường không trực tiếp đánh nhau. Chạy đua vũ trang kéo dài khiến cả hai suy giảm thế mạnh. Tháng 12-1989, tại Man-ta, hai bên tuyên bố chấm dứt Chiến tranh lạnh. Năm 1991, Liên Xô tan rã, trật tự hai cực sụp đổ.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Sau Chiến tranh thế giới thứ hai, một trật tự thế giới mới hình thành trên cơ sở những thoả thuận của Hội nghị I-an-ta (tháng 2-1945), với hai cực do Liên Xô và Mỹ đứng đầu. Hai nước sớm chuyển sang đối đầu vì đối lập nhau về mục tiêu và chiến lược. Năm 1947, Mỹ phát động Chiến tranh lạnh. Cuộc đối đầu lan ra hầu hết các lĩnh vực: chính trị, quân sự, kinh tế, văn hoá - tư tưởng, nhưng hai siêu cường không trực tiếp đánh nhau. Chạy đua vũ trang kéo dài khiến cả hai suy giảm thế mạnh. Tháng 12-1989, tại Man-ta, hai bên tuyên bố chấm dứt Chiến tranh lạnh. Năm 1991, Liên Xô tan rã, trật tự hai cực sụp đổ.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Trật tự thế giới hai cực hình thành trên cơ sở những thoả thuận của Hội nghị I-an-ta.",
@@ -282,7 +282,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Cuối tháng 2-1946, Pháp và Chính phủ Trung Hoa Dân quốc kí Hiệp ước Hoa - Pháp, theo đó quân Pháp được ra miền Bắc Việt Nam thay quân Trung Hoa Dân quốc. Trước tình thế đó, ngày 6-3-1946, Chủ tịch Hồ Chí Minh kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ. Theo Hiệp định, Pháp công nhận nước Việt Nam Dân chủ Cộng hoà là một quốc gia tự do, có chính phủ, nghị viện, quân đội và tài chính riêng, nằm trong Liên bang Đông Dương, thuộc khối Liên hiệp Pháp. Chính phủ Việt Nam đồng ý cho 15 000 quân Pháp ra Bắc, số quân này sẽ rút dần trong 5 năm. Hai bên ngừng mọi cuộc xung đột ở phía Nam để đi đến đàm phán chính thức.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Cuối tháng 2-1946, Pháp và Chính phủ Trung Hoa Dân quốc kí Hiệp ước Hoa - Pháp, cho quân Pháp ra miền Bắc Việt Nam thay quân Trung Hoa Dân quốc. Ngày 6-3-1946, Chủ tịch Hồ Chí Minh kí với đại diện Chính phủ Pháp bản Hiệp định Sơ bộ. Theo Hiệp định, Pháp công nhận nước Việt Nam Dân chủ Cộng hoà là một quốc gia tự do, có chính phủ, nghị viện, quân đội và tài chính riêng, nằm trong Liên bang Đông Dương, thuộc khối Liên hiệp Pháp. Việt Nam đồng ý cho 15 000 quân Pháp ra Bắc, số quân này sẽ rút dần trong 5 năm. Hai bên ngừng mọi cuộc xung đột ở phía Nam để đi đến đàm phán chính thức.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo Hiệp định Sơ bộ, Pháp công nhận Việt Nam Dân chủ Cộng hoà là một quốc gia tự do, có chính phủ, nghị viện, quân đội và tài chính riêng.",
@@ -310,7 +310,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Sau thất bại trong cuộc tập kích bằng máy bay B-52 vào Hà Nội, Hải Phòng cuối năm 1972, Mỹ phải kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (ngày 27-1-1973). Theo Hiệp định, Mỹ và các nước cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam. Mỹ rút hết quân Mỹ và quân các nước đồng minh khỏi miền Nam, cam kết không tiếp tục dính líu quân sự hoặc can thiệp vào công việc nội bộ của miền Nam Việt Nam. Nhân dân miền Nam tự quyết định tương lai chính trị của mình thông qua tổng tuyển cử tự do. Hiệp định là kết quả của cuộc đấu tranh trên cả ba mặt trận quân sự, chính trị và ngoại giao.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Sau thất bại trong cuộc tập kích bằng máy bay B-52 vào Hà Nội, Hải Phòng cuối năm 1972, Mỹ phải kí Hiệp định Pa-ri về chấm dứt chiến tranh, lập lại hoà bình ở Việt Nam (ngày 27-1-1973). Theo Hiệp định, Mỹ và các nước cam kết tôn trọng độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ của Việt Nam. Mỹ rút hết quân Mỹ và quân các nước đồng minh khỏi miền Nam, không tiếp tục dính líu quân sự hoặc can thiệp vào công việc nội bộ của miền Nam. Nhân dân miền Nam tự quyết định tương lai chính trị qua tổng tuyển cử tự do. Hiệp định là kết quả đấu tranh trên ba mặt trận quân sự, chính trị, ngoại giao.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo Hiệp định Pa-ri, Mỹ phải rút hết quân Mỹ và quân các nước đồng minh khỏi miền Nam Việt Nam.",
@@ -338,7 +338,7 @@ export default {
       ],
     },
     {
-      q: "Đọc đoạn tư liệu sau: “Tháng 7-1992, Việt Nam tham gia Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (Hiệp ước Ba-li) và trở thành quan sát viên của ASEAN. Ngày 28-7-1995, Việt Nam chính thức trở thành thành viên thứ bảy của tổ chức này. Từ đó, Việt Nam tham gia tích cực vào các hoạt động chung: tổ chức Hội nghị cấp cao ASEAN lần thứ sáu tại Hà Nội (1998), ủng hộ việc kết nạp Lào, Mi-an-ma và Cam-pu-chia, cùng các nước xây dựng Hiến chương ASEAN và Cộng đồng ASEAN. Việt Nam cũng đã đảm nhiệm thành công vai trò Chủ tịch ASEAN năm 2010 và năm 2020. Gia nhập ASEAN là bước mở đầu quan trọng trong quá trình hội nhập khu vực và quốc tế của Việt Nam thời kì Đổi mới.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Tháng 7-1992, Việt Nam tham gia Hiệp ước Thân thiện và Hợp tác ở Đông Nam Á (Hiệp ước Ba-li) và trở thành quan sát viên của ASEAN. Ngày 28-7-1995, Việt Nam trở thành thành viên thứ bảy của tổ chức này. Từ đó, Việt Nam tích cực tham gia các hoạt động chung: tổ chức Hội nghị cấp cao ASEAN lần thứ sáu tại Hà Nội (1998), ủng hộ kết nạp Lào, Mi-an-ma và Cam-pu-chia, cùng các nước xây dựng Hiến chương ASEAN và Cộng đồng ASEAN. Việt Nam đã đảm nhiệm vai trò Chủ tịch ASEAN năm 2010 và năm 2020. Gia nhập ASEAN là bước mở đầu quan trọng trong quá trình hội nhập khu vực và quốc tế của Việt Nam thời kì Đổi mới.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Năm 1995, Việt Nam trở thành thành viên thứ sáu của ASEAN.",
