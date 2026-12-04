@@ -7,14 +7,13 @@ const cubic = (x) => -(x ** 3) + 3 * x + 1;
 const gate = (x) => 6 - (3 * x ** 2) / 8;
 
 // Lăng trụ tam giác ABC.A'B'C' nhìn từ phía trước, cạnh AC ở phía sau.
-const prism = (extraEdges = "", marks = []) =>
+const prism = (extraEdges = "", extraHidden = "") =>
   solid({
     size: [270, 250],
     pts: { A: [40, 200], B: [120, 232], C: [235, 190], "A'": [40, 50], "B'": [120, 82], "C'": [235, 40] },
     edges: `A-B B-C A'-B' B'-C' C'-A' A-A' B-B' C-C' ${extraEdges}`,
-    hidden: "A-C",
-    labels: { A: "l", B: "b", C: "r", "A'": "l", "B'": "b", "C'": "r" },
-    marks,
+    hidden: `A-C ${extraHidden}`,
+    labels: { A: "l", B: "b", C: "r", "A'": "l", "B'": "tr", "C'": "r" },
   });
 
 export default {
@@ -298,7 +297,7 @@ export default {
   part3: [
     {
       q: r`Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác $ABC$ vuông tại $A$ với $AB = 3$, $AC = 4$ và cạnh bên $AA' = 2$ (hình bên). Tính khoảng cách từ điểm $A$ đến mặt phẳng $(A'BC)$ (làm tròn kết quả đến hàng phần trăm).`,
-      figure: prism("A'-B A'-C"),
+      figure: prism("A'-B", "A'-C"),
       answer: "1,54",
       steps: [
         r`Ba cạnh $AB$, $AC$, $AA'$ đôi một vuông góc tại $A$ (đáy vuông tại $A$, lăng trụ đứng).`,
@@ -326,7 +325,11 @@ export default {
         y: [-0.6, 7],
         unit: 30,
         curves: [{ f: gate, from: -4, to: 4 }],
-        fills: [{ f: gate, g: () => 0, from: -4, to: 4 }],
+        fills: [
+          { f: gate, g: () => 0, from: -4, to: -2 },
+          { f: gate, g: () => 4.5, from: -2, to: 2 },
+          { f: gate, g: () => 0, from: 2, to: 4 },
+        ],
         segments: [[-2, 0, -2, 4.5], [-2, 4.5, 2, 4.5], [2, 4.5, 2, 0]],
         xticks: [-4, -2, 2, 4],
         yticks: [[6, "right"]],
