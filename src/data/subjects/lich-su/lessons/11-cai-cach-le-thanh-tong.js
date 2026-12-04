@@ -38,7 +38,7 @@ export default {
         head: ["Cấp", "Thay đổi chính"],
         rows: [
           ["Trung ương", "Bãi bỏ các chức quan đại thần có quyền lực lớn như Tướng quốc, Đại hành khiển. Vua trực tiếp điều hành 6 bộ: Lại, Hộ, Lễ, Binh, Hình, Công."],
-          ["Giám sát", "Đặt 6 tự giúp việc cho 6 bộ và 6 khoa để theo dõi, giám sát 6 bộ. Ngự sử đài giám sát quan lại nói chung."],
+          ["Giám sát", "Đặt 6 tự lo một số việc chuyên môn và 6 khoa để theo dõi, giám sát 6 bộ. Ngự sử đài giám sát quan lại nói chung."],
           ["Địa phương", "Năm 1466, bỏ 5 đạo, chia cả nước thành 12 đạo thừa tuyên và phủ Trung Đô (vùng kinh đô). Năm 1471, lập thêm thừa tuyên Quảng Nam, thành 13 đạo thừa tuyên."],
           ["Dưới đạo", "Phủ, huyện (miền núi là châu), xã."],
         ],
