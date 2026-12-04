@@ -73,15 +73,15 @@ export default {
       explain: r`Các phân tử khí chuyển động hỗn loạn không ngừng. Mỗi lần va chạm vào thành bình, phân tử tác dụng một lực lên thành bình; rất nhiều va chạm tạo ra áp suất. Áp suất này có ở mọi phía của bình (cả mặt trên), nên không phải do trọng lượng. Với khí lí tưởng, các phân tử chỉ tương tác khi va chạm, nên không phải do lực hút hay lực đẩy từ xa.`,
     },
     {
-      q: r`Một lượng khí lí tưởng xác định biến đổi từ trạng thái (1) sang trạng thái (2) như đồ thị bên. Đường thẳng (1)(2) kéo dài đi qua gốc toạ độ. Thể tích $V_2$ của khí ở trạng thái (2) là`,
-      figure: r`<svg viewBox="0 0 320 205" font-size="12"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M50 170H300M50 170V20"/><path d="M294 166l6 4-6 4M46 26l4-6 4 6"/><path d="M110 170v4M170 170v4M230 170v4M46 137h4M46 104h4M46 71h4"/><path d="M50 170L170 104" stroke-dasharray="5 4"/><path d="M170 104L230 71" stroke-width="2"/><path d="M170 104V170M50 104H170M230 71V170M50 71H230" stroke-dasharray="4 3" stroke-width="1"/></g><g fill="currentColor"><circle cx="170" cy="104" r="3"/><circle cx="230" cy="71" r="3"/><g text-anchor="middle"><text x="50" y="188">0</text><text x="110" y="188">150</text><text x="170" y="188">300</text><text x="230" y="188">450</text></g><g text-anchor="end"><text x="42" y="141">3</text><text x="42" y="108">6</text><text x="42" y="75">V₂</text></g><text x="160" y="96">(1)</text><text x="222" y="62">(2)</text><text x="58" y="18">V (lít)</text><text x="268" y="200">T (K)</text></g></svg>`,
-      options: [r`$4{,}0$ lít.`, r`$9{,}0$ lít.`, r`$7{,}5$ lít.`, r`$12$ lít.`],
+      q: r`Một lượng khí lí tưởng xác định biến đổi từ trạng thái (1) sang trạng thái (2). Đồ thị bên biểu diễn áp suất $p$ của khí theo thể tích $V$. Ở trạng thái (1), nhiệt độ của khí là $300\ \mathrm{K}$. Nhiệt độ của khí ở trạng thái (2) là`,
+      figure: r`<svg viewBox="0 0 320 205" font-size="12"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M50 170H300M50 170V20"/><path d="M294 166l6 4-6 4M46 26l4-6 4 6"/><path d="M105 170v4M160 170v4M215 170v4M270 170v4M46 125h4M46 80h4M46 35h4"/><path d="M215 80L270 35" stroke-width="2"/><path d="M238 55l8-1-2 8" stroke-width="1.5"/><path d="M215 80V170M50 80H215M270 35V170M50 35H270" stroke-dasharray="4 3" stroke-width="1"/></g><g fill="currentColor"><circle cx="215" cy="80" r="3"/><circle cx="270" cy="35" r="3"/><g text-anchor="middle"><text x="50" y="188">0</text><text x="105" y="188">1</text><text x="160" y="188">2</text><text x="215" y="188">3</text><text x="270" y="188">4</text></g><g text-anchor="end"><text x="42" y="129">1</text><text x="42" y="84">2</text><text x="42" y="39">3</text></g><text x="222" y="96">(1)</text><text x="278" y="32">(2)</text><text x="58" y="18">p (10⁵ Pa)</text><text x="300" y="202" text-anchor="end">V (lít)</text></g></svg>`,
+      options: [r`$400\ \mathrm{K}$.`, r`$600\ \mathrm{K}$.`, r`$450\ \mathrm{K}$.`, r`$150\ \mathrm{K}$.`],
       answer: 1,
       steps: [
-        r`Trong hệ toạ độ $V$–$T$, đường thẳng kéo dài đi qua gốc toạ độ là đường đẳng áp: $\dfrac{V}{T}$ không đổi (định luật Charles).`,
-        r`Đọc đồ thị: $T_1 = 300\ \mathrm{K}$, $V_1 = 6$ lít, $T_2 = 450\ \mathrm{K}$.`,
-        r`$\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2} \Rightarrow V_2 = V_1 \cdot \dfrac{T_2}{T_1} = 6 \cdot \dfrac{450}{300}$.`,
-        r`$V_2 = 9{,}0$ lít. (Lấy ngược tỉ số $\dfrac{300}{450}$ sẽ ra $4{,}0$ lít là sai, vì nhiệt độ tăng thì thể tích phải tăng.)`,
+        r`Đọc đồ thị: trạng thái (1) có $p_1 = 2 \cdot 10^5\ \mathrm{Pa}$, $V_1 = 3$ lít; trạng thái (2) có $p_2 = 3 \cdot 10^5\ \mathrm{Pa}$, $V_2 = 4$ lít.`,
+        r`Cả áp suất, thể tích và nhiệt độ đều thay đổi nên dùng phương trình trạng thái của một lượng khí xác định: $\dfrac{p_1V_1}{T_1} = \dfrac{p_2V_2}{T_2}$.`,
+        r`$T_2 = T_1 \cdot \dfrac{p_2V_2}{p_1V_1} = 300 \cdot \dfrac{3 \cdot 4}{2 \cdot 3}$. Áp suất cùng đơn vị, thể tích cùng đơn vị nên không cần đổi.`,
+        r`$T_2 = 600\ \mathrm{K}$. (Chỉ xét áp suất tăng sẽ ra $450\ \mathrm{K}$; chỉ xét thể tích tăng sẽ ra $400\ \mathrm{K}$; lấy ngược tỉ số sẽ ra $150\ \mathrm{K}$.)`,
       ],
     },
     {
@@ -268,7 +268,7 @@ export default {
       ],
     },
     {
-      q: r`Một lốp xe ô tô chứa không khí (coi là khí lí tưởng), thể tích lốp luôn bằng $30$ lít. Buổi sáng, khí trong lốp ở trạng thái (1). Xe đỗ ngoài nắng nên đến trưa khí nóng lên, chuyển sang trạng thái (2). Lúc này người lái xe xả bớt khí ra ngoài cho đến khi áp suất trong lốp trở về giá trị ban đầu (trạng thái (3)); coi nhiệt độ của khí trong lốp không đổi khi xả. Đồ thị bên biểu diễn áp suất $p$ của khí trong lốp theo nhiệt độ tuyệt đối $T$ (hai trục không bắt đầu từ $0$). Lấy $R = 8{,}31\ \mathrm{J/(mol \cdot K)}$.`,
+      q: r`Một lốp xe ô tô chứa không khí (coi là khí lí tưởng; các áp suất trong câu này đều là áp suất tuyệt đối), thể tích lốp luôn bằng $30$ lít. Buổi sáng, khí trong lốp ở trạng thái (1). Xe đỗ ngoài nắng nên đến trưa khí nóng lên, chuyển sang trạng thái (2). Lúc này người lái xe xả bớt khí ra ngoài cho đến khi áp suất trong lốp trở về giá trị ban đầu (trạng thái (3)); coi nhiệt độ của khí trong lốp không đổi khi xả. Đồ thị bên biểu diễn áp suất $p$ của khí trong lốp theo nhiệt độ tuyệt đối $T$ (hai trục không bắt đầu từ $0$). Lấy $R = 8{,}31\ \mathrm{J/(mol \cdot K)}$.`,
       figure: r`<svg viewBox="0 0 320 205" font-size="12"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M50 170H62l3-5 5 10 3-5H300M50 170V160l-5-3 10-5-5-3V20"/><path d="M294 166l6 4-6 4M46 26l4-6 4 6"/><path d="M130 170v4M250 170v4M46 110h4M46 62h4"/><path d="M130 110L250 62V110" stroke-width="2"/><path d="M186 82l10 1-6 8M246 90l4 8 4-8" stroke-width="1.5"/><path d="M130 110V170M50 110H250M250 110V170M50 62H250" stroke-dasharray="4 3" stroke-width="1"/></g><g fill="currentColor"><circle cx="130" cy="110" r="3"/><circle cx="250" cy="62" r="3"/><circle cx="250" cy="110" r="3"/><g text-anchor="middle"><text x="130" y="188">300</text><text x="250" y="188">330</text></g><g text-anchor="end"><text x="42" y="114">2,4</text><text x="42" y="66">p₂</text></g><text x="112" y="102">(1)</text><text x="256" y="56">(2)</text><text x="258" y="126">(3)</text><text x="58" y="18">p (10⁵ Pa)</text><text x="268" y="200">T (K)</text></g></svg>`,
       statements: [
         {
@@ -304,32 +304,32 @@ export default {
       ],
     },
     {
-      q: r`Một nhóm học sinh thả một thanh nam châm rơi thẳng đứng dọc theo trục của một cuộn dây có $500$ vòng. Hai đầu cuộn dây nối với cảm biến điện áp. Đồ thị bên cho biết điện áp $u$ giữa hai đầu cuộn dây theo thời gian $t$ khi nam châm rơi xuyên qua cuộn dây. Coi độ lớn của điện áp đo được bằng độ lớn suất điện động cảm ứng trong cuộn dây.`,
-      figure: r`<svg viewBox="0 0 320 210" font-size="12"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M40 100H305M40 190V12"/><path d="M299 96l6 4-6 4M36 18l4-6 4 6"/><path d="M36 52h4M36 172h4"/><path d="M40 100H95C120 100 128 52 140 52C152 52 160 80 170 100C178 116 188 172 200 172C210 172 215 100 235 100H290" stroke-width="2"/><path d="M40 52H140V100M170 100V186M40 172H200V100M140 100V186M200 172V186" stroke-dasharray="4 3" stroke-width="1"/></g><g fill="currentColor"><g text-anchor="middle"><text x="140" y="202">0,10</text><text x="170" y="202">0,13</text><text x="200" y="202">0,16</text></g><g text-anchor="end"><text x="34" y="56">0,60</text><text x="34" y="104">0</text><text x="34" y="176">−0,90</text></g><text x="48" y="16">u (V)</text><text x="280" y="92">t (s)</text></g></svg>`,
+      q: r`Một nhóm học sinh thả một thanh nam châm rơi thẳng đứng dọc theo trục của một cuộn dây có $500$ vòng. Hai đầu cuộn dây nối với một điện trở thành mạch kín, một cảm biến điện áp đo điện áp $u$ giữa hai đầu điện trở. Đồ thị bên cho biết $u$ theo thời gian $t$ khi nam châm rơi xuyên qua cuộn dây. Điện trở của cuộn dây rất nhỏ so với điện trở mắc vào, nên coi độ lớn của $u$ bằng độ lớn suất điện động cảm ứng trong cuộn dây.`,
+      figure: r`<svg viewBox="0 0 320 210" font-size="12"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M40 100H305M40 190V12"/><path d="M299 96l6 4-6 4M36 18l4-6 4 6"/><path d="M36 52h4M36 172h4"/><path d="M40 100H95C120 100 128 52 140 52C152 52 160 80 170 100C178 116 188 172 200 172C206 172 206 100 216 100H290" stroke-width="2"/><path d="M40 52H140V100M170 100V186M40 172H200V100M140 100V186M200 172V186" stroke-dasharray="4 3" stroke-width="1"/></g><g fill="currentColor"><g text-anchor="middle"><text x="140" y="202">0,10</text><text x="170" y="202">0,13</text><text x="200" y="202">0,16</text></g><g text-anchor="end"><text x="34" y="56">0,60</text><text x="34" y="104">0</text><text x="34" y="176">−0,90</text></g><text x="48" y="16">u (V)</text><text x="280" y="92">t (s)</text></g></svg>`,
       statements: [
         {
-          text: r`Điện áp xuất hiện giữa hai đầu cuộn dây là do từ thông qua cuộn dây biến thiên khi nam châm chuyển động (hiện tượng cảm ứng điện từ).`,
+          text: r`Điện áp $u$ xuất hiện là do từ thông qua cuộn dây biến thiên khi nam châm chuyển động (hiện tượng cảm ứng điện từ).`,
           answer: true,
-          explain: r`Khi nam châm rơi lại gần rồi ra xa cuộn dây, từ thông qua cuộn dây thay đổi theo thời gian. Theo định luật Faraday, trong cuộn dây xuất hiện suất điện động cảm ứng, cảm biến đo được điện áp.`,
+          explain: r`Khi nam châm rơi lại gần rồi ra xa cuộn dây, từ thông qua cuộn dây thay đổi theo thời gian. Theo định luật Faraday, trong cuộn dây xuất hiện suất điện động cảm ứng. Mạch kín nên có dòng điện cảm ứng chạy qua điện trở, cảm biến đo được điện áp.`,
         },
         {
-          text: r`Theo định luật Lenz, khi nam châm đang lại gần cuộn dây, dòng điện cảm ứng trong cuộn dây tạo ra từ trường hút nam châm về phía cuộn dây.`,
+          text: r`Khi nam châm đang rơi lại gần cuộn dây, dòng điện cảm ứng trong cuộn dây tạo ra từ trường cùng chiều với từ trường của nam châm ở trong lòng cuộn dây, nên cuộn dây hút nam châm.`,
           answer: false,
-          explain: r`Định luật Lenz: dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại sự biến thiên từ thông đã sinh ra nó. Khi nam châm lại gần, từ thông qua cuộn dây tăng, nên từ trường cảm ứng ngược chiều từ trường của nam châm và đẩy nam châm ra, không hút.`,
+          explain: r`Định luật Lenz: dòng điện cảm ứng có chiều sao cho từ trường của nó chống lại sự biến thiên từ thông đã sinh ra nó. Khi nam châm lại gần, từ thông qua cuộn dây tăng, nên từ trường của dòng điện cảm ứng ngược chiều với từ trường của nam châm ở trong lòng cuộn dây. Khi đó cuộn dây đẩy nam châm (cản nam châm lại gần), không hút.`,
         },
         {
-          text: r`Tại $t = 0{,}13\ \mathrm{s}$, điện áp bằng $0$ vì ở thời điểm đó từ thông qua cuộn dây đạt giá trị lớn nhất, tốc độ biến thiên của từ thông bằng $0$.`,
+          text: r`Tại $t = 0{,}13\ \mathrm{s}$, điện áp bằng $0$ vì ở thời điểm đó tốc độ biến thiên của từ thông qua cuộn dây bằng $0$: từ thông đang có độ lớn lớn nhất, vừa hết tăng và sắp giảm.`,
           answer: true,
-          explain: r`Suất điện động cảm ứng tỉ lệ với tốc độ biến thiên của từ thông, không tỉ lệ với từ thông. Khi nam châm ở giữa cuộn dây, từ thông qua cuộn dây lớn nhất: trước đó từ thông tăng, sau đó từ thông giảm. Đúng lúc đó tốc độ biến thiên bằng $0$ nên $u = 0$ và điện áp đổi dấu.`,
+          explain: r`Suất điện động cảm ứng tỉ lệ với tốc độ biến thiên của từ thông, không tỉ lệ với từ thông. Trên đồ thị, $u$ đổi dấu tại $t = 0{,}13\ \mathrm{s}$: trước đó độ lớn từ thông tăng (nam châm đi vào cuộn dây), sau đó giảm (nam châm đi ra). Đúng lúc đổi chiều biến thiên, từ thông có độ lớn lớn nhất và tốc độ biến thiên bằng $0$ nên $u = 0$.`,
         },
         {
-          text: r`Ở thời điểm điện áp có độ lớn lớn nhất, tốc độ biến thiên của từ thông qua mỗi vòng dây có độ lớn là $1{,}2 \cdot 10^{-3}\ \mathrm{Wb/s}$.`,
+          text: r`Trong cả quá trình nam châm rơi qua cuộn dây, tốc độ biến thiên của từ thông qua mỗi vòng dây có độ lớn lớn nhất là $1{,}2 \cdot 10^{-3}\ \mathrm{Wb/s}$.`,
           answer: false,
           steps: [
-            r`Đọc đồ thị: hai đỉnh có độ lớn $0{,}60\ \mathrm{V}$ và $0{,}90\ \mathrm{V}$. Độ lớn lớn nhất của điện áp là $0{,}90\ \mathrm{V}$ (tại $t = 0{,}16\ \mathrm{s}$).`,
+            r`Đọc đồ thị: hai đỉnh có độ lớn $0{,}60\ \mathrm{V}$ và $0{,}90\ \mathrm{V}$. Độ lớn lớn nhất của điện áp là $0{,}90\ \mathrm{V}$ (tại $t = 0{,}16\ \mathrm{s}$), khi đó từ thông biến thiên nhanh nhất.`,
             r`Định luật Faraday cho cuộn dây $N$ vòng: $|e| = N\left|\dfrac{\Delta\Phi}{\Delta t}\right|$, với $\Phi$ là từ thông qua mỗi vòng.`,
             r`$\left|\dfrac{\Delta\Phi}{\Delta t}\right| = \dfrac{|e|}{N} = \dfrac{0{,}90}{500} = 1{,}8 \cdot 10^{-3}\ \mathrm{Wb/s}$.`,
-            r`Giá trị $1{,}2 \cdot 10^{-3}\ \mathrm{Wb/s}$ ứng với đỉnh nhỏ hơn ($0{,}60\ \mathrm{V}$). Ý này sai.`,
+            r`Giá trị $1{,}2 \cdot 10^{-3}\ \mathrm{Wb/s}$ chỉ ứng với đỉnh nhỏ hơn ($0{,}60\ \mathrm{V}$, lúc nam châm đi vào và còn rơi chậm hơn). Ý này sai.`,
           ],
         },
       ],
