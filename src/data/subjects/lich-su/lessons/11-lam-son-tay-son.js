@@ -19,7 +19,7 @@ export default {
         rows: [
           ["1418 - 1423", "Nghĩa quân còn yếu, bị vây đánh nhiều lần, ba lần phải rút lên núi Chí Linh. Lê Lai đóng giả Lê Lợi để cứu chủ tướng. Năm 1423, Lê Lợi tạm hoà với quân Minh để củng cố lực lượng."],
           ["1424 - 1425", "Theo kế của Nguyễn Chích, nghĩa quân chuyển hướng vào Nghệ An. Chỉ trong thời gian ngắn, cả vùng từ Thanh Hoá vào đến Thuận Hoá được giải phóng."],
-          ["Cuối năm 1426", "Nghĩa quân tiến ra Bắc. Tháng 11-1426, thắng lớn ở Tốt Động - Chúc Động, đánh tan đạo quân của Vương Thông. Quân Minh phải co về cố thủ trong thành Đông Quan."],
+          ["Năm 1426", "Tháng 9-1426, nghĩa quân chia làm ba đạo tiến ra Bắc. Tháng 11-1426, thắng lớn ở Tốt Động - Chúc Động, đánh tan đạo quân của Vương Thông. Quân Minh phải co về cố thủ trong thành Đông Quan."],
           ["Tháng 10-1427", "Chiến thắng Chi Lăng - Xương Giang: tiêu diệt đạo viện binh của Liễu Thăng, Liễu Thăng bị giết ở ải Chi Lăng. Đạo quân của Mộc Thạnh hoảng sợ rút chạy."],
           ["Tháng 12-1427", "Vương Thông xin hoà, dự Hội thề Đông Quan và rút quân về nước. Khởi nghĩa toàn thắng."],
         ],
@@ -72,7 +72,7 @@ export default {
         head: ["Tiêu chí", "Khởi nghĩa Lam Sơn", "Phong trào Tây Sơn"],
         rows: [
           ["Hoàn cảnh", "Đất nước bị nhà Minh đô hộ.", "Đất nước bị chia cắt, chính quyền phong kiến suy thoái."],
-          ["Đối tượng đấu tranh", "Quân Minh xâm lược.", "Các chính quyền Nguyễn, Trịnh, Lê, sau đó là quân Xiêm, quân Thanh."],
+          ["Đối tượng đấu tranh", "Quân Minh xâm lược.", "Các chính quyền Nguyễn, Trịnh, Lê và quân xâm lược Xiêm, Thanh."],
           ["Người lãnh đạo", "Lê Lợi, Nguyễn Trãi.", "Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ."],
           ["Kết quả lớn nhất", "Giành lại độc lập, lập triều Lê sơ.", "Đặt cơ sở thống nhất đất nước, bảo vệ độc lập."],
         ],

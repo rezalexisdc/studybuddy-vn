@@ -78,7 +78,7 @@ export default {
         "Thể hiện lòng yêu nước, ý chí bất khuất, tinh thần tự chủ của người Việt.",
         "Làm thất bại âm mưu đồng hoá: sau hơn một nghìn năm, người Việt vẫn giữ được tiếng nói, phong tục và ý thức về cội nguồn.",
         "Để lại nhiều kinh nghiệm quý về tập hợp lực lượng, xây dựng căn cứ, cách đánh lâu dài (như Triệu Quang Phục ở Dạ Trạch).",
-        "Tạo cơ sở cho thắng lợi cuối cùng ở thế kỉ X: năm 905, Khúc Thừa Dụ giành quyền tự chủ. Năm 938, chiến thắng Bạch Đằng của Ngô Quyền chấm dứt hẳn thời Bắc thuộc.",
+        "Tạo cơ sở cho thắng lợi cuối cùng ở thế kỉ X: năm 905, Khúc Thừa Dụ giành quyền tự chủ. Năm 931, Dương Đình Nghệ đánh bại quân Nam Hán. Năm 938, chiến thắng Bạch Đằng của Ngô Quyền chấm dứt hẳn thời Bắc thuộc.",
       ],
     },
     {

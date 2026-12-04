@@ -148,7 +148,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Thế kỉ XIII, quân Mông - Nguyên ba lần kéo sang xâm lược Đại Việt. Trước một kẻ thù rất mạnh, nhà Trần không cố giữ kinh thành bằng mọi giá. Triều đình cho quân dân rút khỏi Thăng Long, cất giấu lương thực, để lại cho giặc một toà thành trống. Quân giặc đông nhưng thiếu ăn, mệt mỏi, lại không tìm được quân chủ lực của ta để quyết chiến. Khi chúng đã suy yếu, quân Trần mới phản công ở những nơi đã chọn sẵn. Trước lúc giặc tràn sang lần thứ hai, vua Trần còn mời các bô lão trong nước về kinh để hỏi nên đánh hay nên hoà. Các bô lão đều đồng thanh xin đánh.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Thế kỉ XIII, quân Mông - Nguyên ba lần kéo sang xâm lược Đại Việt. Trước một kẻ thù rất mạnh, nhà Trần không cố giữ kinh thành bằng mọi giá. Triều đình cho quân dân rút khỏi Thăng Long, cất giấu lương thực, để lại cho giặc một toà thành trống. Quân giặc đông nhưng thiếu ăn, mệt mỏi, lại không tìm được quân chủ lực của ta để quyết chiến. Khi chúng đã suy yếu, quân Trần mới phản công ở những nơi đã chọn sẵn. Trước lúc giặc tràn sang lần thứ hai, Thượng hoàng Trần Thánh Tông còn mời các bô lão trong nước về kinh để hỏi nên đánh hay nên hoà. Các bô lão đều đồng thanh xin đánh.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo đoạn tư liệu, nhà Trần chủ trương giữ kinh thành Thăng Long bằng mọi giá.",
