@@ -33,7 +33,7 @@ from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home),
   **`src/data/README.md` is the authoring guide: read it before writing content.** `subjects/toan/` is the
   reference (3 practice tests, a sample curriculum and one lesson).
 - Exam formats per subject (Quyết định 764/QĐ-BGDĐT, from 2025) are in `data/examFormats.js`. Ngữ văn is an essay
-  paper and has no page yet. Tiếng Anh is skipped: it will be copied from EnglishTalk.vn.
+  paper with its own test page (`EssayExam.jsx`, formats in `ESSAY_FORMATS`). Tiếng Anh is skipped: it will be copied from EnglishTalk.vn.
 - Pages: `Subject.jsx` (road map), `Lesson.jsx`, `Exam.jsx` (practice and mock modes, official scoring in
   `utils/examScore.js`). Shared pieces: `components/Questions.jsx`, `StepPlayer.jsx` (step-by-step solutions),
   `Figure.jsx` (SVG drawings), `MathText.jsx` (KaTeX, lazy-loaded pages only).
@@ -107,4 +107,9 @@ defined in the same file.
       `public/icon.svg` (favicon) and PNG icons 192/512/maskable/apple-touch. Site colours still the violet
       notebook palette: matching them to the logo is the owner's call.
 - [x] Content framework: road map, lessons, practice and mock tests, step-by-step solutions (see "Content").
-- [ ] Content for each subject, in progress on the `claude/content-<slug>` branches. Tiếng Anh: copy from EnglishTalk.vn.
+- [x] Content for 10 subjects (4 Dec 2026), merged from the `claude/content-<slug>` branches: full road maps,
+      855 lessons, 32 practice and 30 mock tests. Ngữ văn has its own essay test page (`pages/EssayExam.jsx`).
+      Every subject's `NOTES.md` lists what a teacher should check and what the shared pages could do better.
+- [ ] Teacher review of each subject before promoting the site. Tiếng Anh: copy from EnglishTalk.vn.
+- [ ] Two-orientation subjects: Tin học (tests are one orientation) and Công nghệ (tests are the Nông nghiệp paper)
+      need an orientation switch; see their NOTES.md.

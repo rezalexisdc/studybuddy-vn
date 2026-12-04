@@ -19,6 +19,11 @@ Check your work with `npm run check:content -- <slug>`, plus `npm run lint` and 
   `$\mathrm{H_2SO_4}$`). Write strings as ``r`...` `` with `const r = String.raw;` so backslashes need no escaping.
   Never put `${` in such a string. Vietnamese decimals use a comma: `$0{,}25$`.
 - A table: `table: { head: ["Nhóm", "$[0;2)$"], rows: [["Tần số", "3"]] }` (first column is the row label).
+- Line breaks written in a string are kept on the page (poems, law articles, dialogue, passages), in questions,
+  statements, `key` blocks, explanations and steps. Titles, headings, `key` titles and captions may hold `$maths$`.
+- Code (Python, SQL, HTML, CSS): `import { code, output } from "../code.js"` (in `subjects/tin-hoc/`) and put
+  `code(source)` or `output(text)` in a `figure` slot. It renders as a real code block: selectable, monospace,
+  long lines scroll sideways. Copy `code.js` if another subject needs it.
 - A drawing: `figure: "<svg viewBox=...>...</svg>"`. SVG only, drawn by you, with a `viewBox` and no fixed
   width/height; use `currentColor` for lines and text so it works in the dark theme. No photos, no images copied
   from books or the web.

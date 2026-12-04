@@ -1,0 +1,9 @@
+/* Long formulas (see MathText.jsx): scroll inside the line rather than push the page wider than the phone. */
+.math-long {
+  display: inline-block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  vertical-align: middle;
+  padding: 2px 0;
+}

@@ -35,7 +35,7 @@ function checkMath(where, text) {
 // Every string in the data is display text, except drawings (raw SVG) and ids.
 function checkStrings(where, value, key) {
   if (key === "figure" || key === "svg" || key === "id" || key === "kind" || key === "type") {
-    if ((key === "figure" || key === "svg") && typeof value === "string" && !/^\s*<svg[\s>][\s\S]*viewBox/.test(value)) fail(where, "figure must be an <svg> with a viewBox");
+    if ((key === "figure" || key === "svg") && typeof value === "string" && !/^\s*(<svg[\s>][\s\S]*viewBox|<pre class="code-block)/.test(value)) fail(where, "figure must be an <svg> with a viewBox, or a code block");
     return;
   }
   if (typeof value === "string") {
