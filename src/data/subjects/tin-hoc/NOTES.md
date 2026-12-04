@@ -66,3 +66,23 @@ What would be better in the shared code:
 ## 4. Checking
 Every Python snippet in a question, example or step was run with Python 3, and every SQL statement with
 SQLite, and the stated results compared with the real output.
+
+## 5. More notes for the shared code (found while writing lessons and tests)
+- Inline `$\texttt{...}$` fails `check:content` (KaTeX strict mode) on most Vietnamese letters (ọ, ể, ế...),
+  though a few Latin-1 ones (ú, ý) pass. All inline code here is ASCII; SQL or HTML with Vietnamese text goes in a
+  `code()` figure. A real inline-code syntax (see section 2) would remove this trap.
+- A table header cell may not be empty (`empty text (head)`), so a corner cell gets a word such as "diem".
+- Statements of a true/false question can carry `steps` but the shared code was not checked for a `figure` on a
+  statement; code needed by a statement is put in the question's `figure` and numbered `-- (1)`, `-- (2)`.
+- Mock tests (`thi-thu-*`) use the same Part II split as the practice tests: questions 1-2 common, 3-4 Tin học ứng dụng.
+
+## 6. Content status (4 Dec 2026)
+- Curriculum: all chapters and lessons of grades 10-12 (both orientations), `examPrep` in 7 stages.
+- Tests: 3 practice tests (`de-01..03`) and 3 mock tests (`thi-thu-01..03`), all with step-by-step solutions for
+  code, SQL, HTML/CSS and calculations. Every Python and SQL snippet was run (Python 3, SQLite).
+- Lessons: all lessons listed in the curriculum are written.
+- Counting conventions used in the sorting lessons: a "phép so sánh" is one comparison of two array values
+  (`a[j] > key`, `a[j] < a[m]`, `a[j] > a[j + 1]`); loop-bound checks such as `j >= 0` are not counted.
+- Facts written from memory and worth a check by a teacher: GIMP 2.10 menu and export wording (GIF animation,
+  Fuzzy Select, Heal), Google Sites behaviour (publish again after edits, new pages added to the navigation),
+  HeidiSQL menu names, Windows sharing menu names. The lessons say names can differ between versions.
