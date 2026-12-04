@@ -138,7 +138,7 @@ export default {
         "Vì nó dùng dầu mỏ thay cho than đá",
       ],
       answer: 1,
-      explain: "Máy hơi nước cho sức kéo mạnh, ổn định, đặt được ở bất cứ đâu và chạy quanh năm. Chiếc máy đầu tiên trong ngành dệt là máy kéo sợi Gien-ni. Dây chuyền và dầu mỏ thuộc về lần thứ hai.",
+      explain: "Máy hơi nước cho sức kéo mạnh, ổn định, đặt được ở bất cứ đâu và chạy quanh năm. Phát minh mở đầu trong ngành dệt là máy kéo sợi Gien-ni, không phải máy hơi nước. Dây chuyền và dầu mỏ thuộc về lần thứ hai.",
     },
     {
       kind: "choice",

@@ -116,7 +116,7 @@ export default {
     },
     {
       type: "text",
-      text: "Năm 2011, phong trào “Chiếm lấy phố Uôn” nổ ra ở Mỹ với khẩu hiệu “99% chống lại 1%”. Phong trào cho thấy sự bất bình trước việc của cải tập trung vào một nhóm rất nhỏ. Dù có nhiều tiềm năng, chủ nghĩa tư bản hiện đại vẫn chưa giải quyết được những mâu thuẫn xã hội vốn có của nó.",
+      text: "Năm 2011, phong trào “Chiếm lấy phố Uôn” (còn gọi là phong trào “99 chống lại 1”) nổ ra ở Mỹ. Phong trào cho thấy sự bất bình trước việc của cải tập trung vào một nhóm rất nhỏ. Dù có nhiều tiềm năng, chủ nghĩa tư bản hiện đại vẫn chưa giải quyết được những mâu thuẫn xã hội vốn có của nó.",
     },
     {
       type: "example",

@@ -85,13 +85,17 @@ export default {
     {
       type: "table",
       table: {
-        head: ["Cuộc cách mạng", "Hình thức và mốc chính", "Kết quả"],
+        head: ["Nơi diễn ra", "Hình thức, mốc chính", "Kết quả"],
         rows: [
-          ["Anh (thế kỉ XVII)", "Nội chiến giữa Quốc hội và nhà vua. Năm 1649 vua Sác-lơ I bị xử tử, nền cộng hoà được lập. Chính biến năm 1688.", "Chế độ quân chủ lập hiến. Còn giữ ngôi vua nên chưa triệt để."],
-          ["13 thuộc địa Anh ở Bắc Mỹ (cuối thế kỉ XVIII)", "Chiến tranh giành độc lập. Ngày 4-7-1776 thông qua Tuyên ngôn Độc lập. Năm 1783 Anh công nhận độc lập.", "Hợp chúng quốc Mỹ ra đời. Hiến pháp năm 1787 lập chế độ cộng hoà tổng thống."],
-          ["Pháp (cuối thế kỉ XVIII)", "Ngày 14-7-1789 quần chúng phá ngục Ba-xti. Tháng 8-1789 thông qua Tuyên ngôn Nhân quyền và Dân quyền. Tháng 9-1792 lập nền cộng hoà.", "Lật đổ chế độ quân chủ chuyên chế, lập chế độ cộng hoà. Là cuộc cách mạng tư sản triệt để nhất."],
+          ["Anh (thế kỉ XVII)", "Nội chiến. Năm 1649 xử tử vua Sác-lơ I. Chính biến năm 1688.", "Quân chủ lập hiến. Còn ngôi vua nên chưa triệt để."],
+          ["Bắc Mỹ (cuối thế kỉ XVIII)", "Chiến tranh giành độc lập. Ngày 4-7-1776: Tuyên ngôn Độc lập.", "Nước Mỹ ra đời. Hiến pháp năm 1787: cộng hoà tổng thống."],
+          ["Pháp (cuối thế kỉ XVIII)", "Ngày 14-7-1789 phá ngục Ba-xti. Tháng 9-1792 lập nền cộng hoà.", "Xoá quân chủ chuyên chế, lập cộng hoà. Triệt để nhất."],
         ],
       },
+    },
+    {
+      type: "text",
+      text: "Thêm hai mốc nên nhớ: năm 1783, Anh công nhận nền độc lập của 13 thuộc địa ở Bắc Mỹ. Tháng 8-1789, Quốc hội Pháp thông qua Tuyên ngôn Nhân quyền và Dân quyền.",
     },
     {
       type: "text",
