@@ -81,7 +81,7 @@ export default {
     },
     {
       type: "example",
-      q: r`A, B, C đều là thành viên WTO và không cùng thuộc khu vực thương mại tự do nào. Nước A đánh thuế nhập khẩu 5% với xe máy của nước B nhưng 20% với xe máy cùng loại của nước C. Ngoài ra, xe máy nhập khẩu khi bán ở nước A phải chịu thêm một khoản phí lưu hành mà xe máy sản xuất tại nước A không phải chịu. Nước A vi phạm những nguyên tắc nào?`,
+      q: r`A, B, C đều là thành viên WTO, không cùng thuộc khu vực thương mại tự do nào và không có trường hợp ngoại lệ nào được WTO cho phép. Nước A đánh thuế nhập khẩu 5% với xe máy của nước B nhưng 20% với xe máy cùng loại của nước C. Ngoài ra, xe máy nhập khẩu khi bán ở nước A phải chịu thêm một khoản phí lưu hành mà xe máy sản xuất tại nước A không phải chịu. Nước A vi phạm những nguyên tắc nào?`,
       steps: [
         r`Tách tình huống thành hai việc: (1) thuế nhập khẩu khác nhau giữa xe của B và xe của C; (2) khoản phí chỉ thu với xe nhập khẩu, không thu với xe trong nước.`,
         r`Việc (1): so sánh hàng của hai nước ngoài với nhau, ngay ở khâu nhập khẩu. A dành ưu đãi cho B mà không dành cho C, lại không thuộc ngoại lệ nào. Đây là vi phạm nguyên tắc tối huệ quốc.`,
@@ -111,7 +111,7 @@ export default {
     },
     {
       kind: "choice",
-      q: r`A, B, C đều là thành viên WTO và không cùng thuộc khu vực thương mại tự do nào. Nước A giảm thuế nhập khẩu cà phê của nước B từ 15% xuống 5% nhưng vẫn giữ mức 15% với cà phê cùng loại của nước C. Nước A đã vi phạm nguyên tắc nào?`,
+      q: r`A, B, C đều là thành viên WTO, không cùng thuộc khu vực thương mại tự do nào và không có trường hợp ngoại lệ nào được WTO cho phép. Nước A giảm thuế nhập khẩu cà phê của nước B từ 15% xuống 5% nhưng vẫn giữ mức 15% với cà phê cùng loại của nước C. Nước A đã vi phạm nguyên tắc nào?`,
       options: [r`Minh bạch.`, r`Đối xử quốc gia.`, r`Tối huệ quốc.`, r`Ưu đãi hơn cho các nước đang phát triển.`],
       answer: 2,
       steps: [

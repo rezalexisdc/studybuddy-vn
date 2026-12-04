@@ -37,7 +37,7 @@ export default {
       q: r`Trong bầu cử, mỗi cử tri có một lá phiếu và giá trị lá phiếu của mọi cử tri là ngang nhau. Điều này thể hiện nguyên tắc bầu cử nào?`,
       options: [r`Phổ thông.`, r`Trực tiếp.`, r`Bỏ phiếu kín.`, r`Bình đẳng.`],
       answer: 3,
-      explain: r`Nguyên tắc bình đẳng: mỗi cử tri một phiếu, các phiếu có giá trị như nhau. Phổ thông là mọi công dân đủ 18 tuổi đều được bầu, trực tiếp là cử tri tự mình bỏ phiếu, bỏ phiếu kín là không ai được biết cử tri bầu cho ai.`,
+      explain: r`Nguyên tắc bình đẳng: mỗi cử tri một phiếu, các phiếu có giá trị như nhau. Phổ thông là mọi công dân đủ 18 tuổi trở lên đều có quyền bầu cử, trực tiếp là cử tri tự mình bỏ phiếu, bỏ phiếu kín là không ai được biết cử tri bầu cho ai.`,
     },
     {
       q: r`Loại thất nghiệp xuất hiện khi nền kinh tế rơi vào suy thoái, nhiều doanh nghiệp phải thu hẹp sản xuất và cắt giảm lao động được gọi là`,
@@ -236,7 +236,7 @@ export default {
 
   part2: [
     {
-      q: r`Đọc tình huống sau. Chị H là công nhân của công ty may X, có hợp đồng lao động không xác định thời hạn. Hằng tháng, công ty trích một phần tiền lương của chị và đóng thêm phần của công ty để nộp bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp cho chị. Chị còn tự mua một hợp đồng bảo hiểm nhân thọ của doanh nghiệp bảo hiểm Y. Năm ngoái chị nghỉ sinh con và nhận trợ cấp thai sản. Năm nay công ty X thu hẹp sản xuất và chấm dứt hợp đồng với chị; chị được nhận trợ cấp thất nghiệp và được giới thiệu việc làm mới. Em trai chị là anh T tự trồng rau đem bán, không làm việc theo hợp đồng lao động, muốn có lương hưu khi về già. Mỗi nhận định dưới đây đúng hay sai?`,
+      q: r`Đọc tình huống sau. Chị H là công nhân của công ty may X, có hợp đồng lao động không xác định thời hạn. Hằng tháng, công ty trích một phần tiền lương của chị và đóng thêm phần của công ty để nộp bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp cho chị. Chị còn tự mua một hợp đồng bảo hiểm nhân thọ của doanh nghiệp bảo hiểm Y. Năm ngoái chị nghỉ sinh con và nhận trợ cấp thai sản. Năm nay công ty X thu hẹp sản xuất và chấm dứt hợp đồng với chị; chị được nhận trợ cấp thất nghiệp và được giới thiệu việc làm mới. Em trai chị là anh T, 30 tuổi, làm nông dân, tự trồng rau đem bán, không làm việc theo hợp đồng lao động và không đăng kí hộ kinh doanh. Anh T muốn có lương hưu khi về già. Mỗi nhận định dưới đây đúng hay sai?`,
       statements: [
         {
           text: r`Bảo hiểm xã hội, bảo hiểm y tế và bảo hiểm thất nghiệp mà chị H tham gia ở công ty là bảo hiểm bắt buộc; bảo hiểm nhân thọ là bảo hiểm thương mại do chị tự nguyện mua.`,
@@ -249,7 +249,7 @@ export default {
           steps: [
             r`Chị H nhận trợ cấp trong thời gian nghỉ sinh con.`,
             r`Theo Luật Bảo hiểm xã hội 2024, thai sản là một chế độ của bảo hiểm xã hội bắt buộc, cùng với ốm đau, hưu trí, tử tuất, tai nạn lao động và bệnh nghề nghiệp.`,
-            r`Quỹ bảo hiểm thất nghiệp chỉ dùng cho người mất việc: trợ cấp thất nghiệp, tư vấn và giới thiệu việc làm, hỗ trợ học nghề (Luật Việc làm 2025).`,
+            r`Quỹ bảo hiểm thất nghiệp dùng cho việc khác: trợ cấp thất nghiệp, tư vấn và giới thiệu việc làm, hỗ trợ đào tạo nghề để người lao động có việc và giữ được việc (Luật Việc làm 2025). Quỹ này không chi chế độ thai sản.`,
             r`Trợ cấp thai sản do quỹ bảo hiểm xã hội chi trả. Nhận định sai.`,
           ],
         },
@@ -257,7 +257,7 @@ export default {
           text: r`Anh T có thể tham gia bảo hiểm xã hội tự nguyện để được hưởng lương hưu khi đủ điều kiện.`,
           answer: true,
           steps: [
-            r`Anh T tự trồng rau đem bán, không có hợp đồng lao động nên không thuộc diện đóng bảo hiểm xã hội bắt buộc.`,
+            r`Anh T 30 tuổi, tự trồng rau đem bán, không có hợp đồng lao động và không phải chủ hộ kinh doanh có đăng kí, nên không thuộc diện đóng bảo hiểm xã hội bắt buộc.`,
             r`Luật Bảo hiểm xã hội 2024 cho công dân Việt Nam từ đủ 15 tuổi không thuộc diện bắt buộc được tham gia bảo hiểm xã hội tự nguyện. Loại hình này có chế độ hưu trí.`,
             r`Anh T tự chọn mức đóng hợp với thu nhập. Khi đủ tuổi và đủ thời gian đóng, anh được nhận lương hưu. Nhận định đúng.`,
           ],

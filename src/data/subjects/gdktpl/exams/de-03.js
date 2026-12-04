@@ -352,8 +352,8 @@ export default {
           text: r`Việc N được nhận hỗ trợ chi phí học tập trong khi nhiều bạn cùng lớp không được nhận là trái với quyền bình đẳng về cơ hội học tập.`,
           answer: false,
           steps: [
-            r`N là người dân tộc thiểu số, gia đình thuộc hộ nghèo, nên khó khăn hơn các bạn trong việc theo học.`,
-            r`Luật Giáo dục 2019 quy định Nhà nước ưu tiên, tạo điều kiện cho người học là người dân tộc thiểu số, người thuộc hộ nghèo, hộ cận nghèo thực hiện quyền và nghĩa vụ học tập.`,
+            r`Gia đình N thuộc hộ nghèo, lại ở xã vùng cao, nên N khó khăn hơn nhiều bạn trong việc theo học.`,
+            r`Hiến pháp 2013 quy định Nhà nước ưu tiên phát triển giáo dục ở miền núi, vùng đồng bào dân tộc thiểu số và tạo điều kiện để người nghèo được học. Luật Giáo dục 2019 quy định Nhà nước ưu tiên, tạo điều kiện cho người học thuộc hộ nghèo, hộ cận nghèo thực hiện quyền và nghĩa vụ học tập.`,
             r`Khoản hỗ trợ giúp N có điều kiện đi học như các bạn. Nó làm cho cơ hội học tập bình đẳng hơn chứ không làm mất bình đẳng.`,
             r`Vậy nhận định sai.`,
           ],
@@ -363,7 +363,7 @@ export default {
           answer: false,
           steps: [
             r`N đang trong tình trạng cần cấp cứu. Anh Y bắt gia đình nộp đủ tiền rồi mới cho N vào phòng cấp cứu, tức là làm chậm việc cấp cứu.`,
-            r`Luật Khám bệnh, chữa bệnh 2023 nghiêm cấm từ chối hoặc cố ý chậm cấp cứu người bệnh. Người bệnh cấp cứu phải được cứu chữa trước.`,
+            r`Luật Khám bệnh, chữa bệnh 2023 nghiêm cấm từ chối hoặc cố ý chậm cấp cứu người bệnh (trừ vài trường hợp luật cho phép từ chối, và chưa nộp tiền không nằm trong số đó). Người bệnh cấp cứu được ưu tiên cứu chữa trước.`,
             r`Nghĩa vụ chi trả chi phí của người bệnh vẫn có, nhưng không phải là điều kiện để được cấp cứu. Phần chi phí trong phạm vi bảo hiểm y tế của N còn được quỹ bảo hiểm y tế chi trả.`,
             r`Vậy anh Y làm sai, nhận định sai.`,
           ],
@@ -372,7 +372,7 @@ export default {
           text: r`Chị T đã xâm phạm quyền được giữ bí mật thông tin về sức khoẻ và đời tư của người bệnh.`,
           answer: true,
           steps: [
-            r`Chị T chụp và đăng hồ sơ bệnh án của N lên mạng xã hội khi N và gia đình không đồng ý.`,
+            r`Chị T chụp và đăng hồ sơ bệnh án của N lên mạng xã hội mà không hỏi ý kiến N và gia đình.`,
             r`Luật Khám bệnh, chữa bệnh 2023 quy định người bệnh được giữ bí mật thông tin trong hồ sơ bệnh án và thông tin về đời tư đã cung cấp khi khám, chữa bệnh, trừ khi người bệnh đồng ý chia sẻ hoặc luật có quy định khác.`,
             r`Ở đây không có sự đồng ý nào và việc đăng lên mạng cũng không nhằm mục đích chữa bệnh.`,
             r`Vậy chị T đã xâm phạm quyền của N, nhận định đúng.`,
