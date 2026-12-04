@@ -26,13 +26,13 @@ export default {
     { type: "heading", text: "Cấu trúc của chất rắn, chất lỏng, chất khí" },
     {
       type: "figure",
-      svg: r`@@FIG:ba-the@@`,
+      svg: r`<svg viewBox="0 0 340 140" xmlns="http://www.w3.org/2000/svg" font-size="13" fill="currentColor" stroke="none"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="15" y="15" width="90" height="90"/><rect x="125" y="15" width="90" height="90"/><rect x="235" y="15" width="90" height="90"/></g><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="27" cy="27" r="9"/><circle cx="27" cy="49" r="9"/><circle cx="27" cy="71" r="9"/><circle cx="27" cy="93" r="9"/><circle cx="49" cy="27" r="9"/><circle cx="49" cy="49" r="9"/><circle cx="49" cy="71" r="9"/><circle cx="49" cy="93" r="9"/><circle cx="71" cy="27" r="9"/><circle cx="71" cy="49" r="9"/><circle cx="71" cy="71" r="9"/><circle cx="71" cy="93" r="9"/><circle cx="93" cy="27" r="9"/><circle cx="93" cy="49" r="9"/><circle cx="93" cy="71" r="9"/><circle cx="93" cy="93" r="9"/><circle cx="135" cy="96" r="8"/><circle cx="152" cy="95" r="8"/><circle cx="169" cy="97" r="8"/><circle cx="186" cy="95" r="8"/><circle cx="203" cy="96" r="8"/><circle cx="143" cy="80" r="8"/><circle cx="160" cy="79" r="8"/><circle cx="178" cy="81" r="8"/><circle cx="196" cy="79" r="8"/><circle cx="134" cy="64" r="8"/><circle cx="152" cy="63" r="8"/><circle cx="170" cy="65" r="8"/><circle cx="189" cy="63" r="8"/><circle cx="205" cy="66" r="8"/><circle cx="250" cy="30" r="8"/><circle cx="300" cy="45" r="8"/><circle cx="270" cy="70" r="8"/><circle cx="312" cy="90" r="8"/><circle cx="245" cy="95" r="8"/></g><g text-anchor="middle"><text x="60" y="128">Thể rắn</text><text x="170" y="128">Thể lỏng</text><text x="280" y="128">Thể khí</text></g></svg>`,
       caption: r`Cách sắp xếp các phân tử ở ba thể. Từ rắn sang khí, các phân tử ở xa nhau dần và chuyển động tự do hơn.`,
     },
     {
       type: "table",
       table: {
-        head: ["", "Thể rắn", "Thể lỏng", "Thể khí"],
+        head: ["Đặc điểm", "Thể rắn", "Thể lỏng", "Thể khí"],
         rows: [
           ["Khoảng cách giữa các phân tử", "Rất nhỏ", "Nhỏ (lớn hơn thể rắn một chút)", "Rất lớn so với kích thước phân tử"],
           ["Lực liên kết phân tử", "Rất mạnh", "Yếu hơn thể rắn", "Rất yếu"],
@@ -57,7 +57,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`@@FIG:ket-tinh-vo-dinh-hinh@@`,
+      svg: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,172 H322"/><path d="M46,172 V14"/></g><path d="M328,172 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><path d="M46,95 H120" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"/><polyline points="46,150 120,95 215,95 290,40" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M46,160 C120,150 200,125 300,78" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="7 4"/><text x="330" y="192" text-anchor="end">Thời gian</text><text x="56" y="18">Nhiệt độ</text><text x="40" y="99" text-anchor="end">t₀</text><text x="168" y="88" text-anchor="middle">đang nóng chảy</text><text x="285" y="30" text-anchor="end">Chất rắn kết tinh</text><text x="325" y="112" text-anchor="end">Chất rắn vô định hình</text></svg>`,
       caption: r`Đồ thị nhiệt độ theo thời gian khi nung nóng: chất rắn kết tinh có đoạn nằm ngang ở nhiệt độ nóng chảy t₀, chất rắn vô định hình thì không.`,
     },
     {
@@ -77,7 +77,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Bay hơi", "Sôi"],
+        head: ["So sánh", "Bay hơi", "Sôi"],
         rows: [
           ["Xảy ra ở đâu", "Chỉ trên mặt thoáng", "Cả trong lòng chất lỏng và trên mặt thoáng"],
           ["Xảy ra ở nhiệt độ nào", "Ở mọi nhiệt độ của chất lỏng", "Ở nhiệt độ sôi (xác định với mỗi chất, phụ thuộc áp suất trên mặt thoáng)"],
@@ -88,7 +88,7 @@ export default {
     {
       type: "example",
       q: r`Người ta nung nóng đều một chất rắn X và vẽ được đồ thị nhiệt độ theo thời gian như hình. X là chất rắn kết tinh hay vô định hình? Nhiệt độ nóng chảy của X là bao nhiêu? Quá trình nóng chảy kéo dài bao lâu? Ở phút thứ 7, X ở thể nào?`,
-      figure: r`@@FIG:do-thi-chat-x@@`,
+      figure: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,172 H322"/><path d="M46,172 V14"/></g><path d="M328,172 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><g stroke="currentColor" stroke-width="1.5"><path d="M88.3,169 v6"/><path d="M130.7,169 v6"/><path d="M173,169 v6"/><path d="M215.3,169 v6"/><path d="M257.7,169 v6"/><path d="M300,169 v6"/><path d="M43,143.6 h6"/><path d="M43,115.2 h6"/><path d="M43,86.8 h6"/><path d="M43,58.4 h6"/><path d="M43,30 h6"/></g><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M46,58.4 H130.7 V172"/><path d="M46,58.4 H257.7 V172"/></g><g text-anchor="middle"><text x="46" y="188">0</text><text x="88.3" y="188">2</text><text x="130.7" y="188">4</text><text x="173" y="188">6</text><text x="215.3" y="188">8</text><text x="257.7" y="188">10</text><text x="300" y="188">12</text></g><g text-anchor="end"><text x="39" y="147.6">20</text><text x="39" y="119.2">40</text><text x="39" y="90.8">60</text><text x="39" y="62.4">80</text><text x="39" y="34">100</text></g><text x="330" y="204" text-anchor="end">t (phút)</text><text x="56" y="18">T (°C)</text><polyline points="46,129.4 130.7,58.4 257.7,58.4 300,30" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="46" cy="129.4" r="3"/><circle cx="130.7" cy="58.4" r="3"/><circle cx="257.7" cy="58.4" r="3"/><circle cx="300" cy="30" r="3"/></svg>`,
       steps: [
         r`Tìm đoạn nằm ngang trên đồ thị: từ phút thứ 4 đến phút thứ 10, nhiệt độ giữ ở $80\ ^\circ\mathrm{C}$.`,
         r`Có đoạn nằm ngang nghĩa là X có nhiệt độ nóng chảy xác định, nên X là chất rắn kết tinh.`,
@@ -102,12 +102,13 @@ export default {
       title: "Ghi nhớ",
       text: r`Chất được cấu tạo từ các phân tử chuyển động không ngừng, giữa chúng có lực liên kết. Thể rắn: phân tử gần nhau, liên kết mạnh, dao động quanh vị trí cân bằng cố định; thể khí: phân tử ở xa nhau, liên kết rất yếu, chuyển động hỗn loạn; thể lỏng nằm giữa hai thể đó. Chất rắn kết tinh nóng chảy ở một nhiệt độ xác định, trong lúc nóng chảy nhiệt độ không đổi. Bay hơi xảy ra trên mặt thoáng ở mọi nhiệt độ; sôi xảy ra cả trong lòng chất lỏng ở nhiệt độ sôi.`,
     },
+    { type: "heading", text: "Lỗi hay gặp" },
     {
       type: "list",
       items: [
-        r`Lỗi hay gặp: cho rằng nhiệt độ không đổi thì vật không nhận nhiệt. Trong lúc nóng chảy và sôi, vật vẫn nhận nhiệt liên tục.`,
-        r`Lỗi hay gặp: nghĩ rằng nước chỉ bay hơi khi đạt $100\ ^\circ\mathrm{C}$. Quần áo ướt vẫn khô ở nhiệt độ phòng nhờ sự bay hơi.`,
-        r`Lỗi hay gặp: nói phân tử chất rắn đứng yên. Chúng vẫn dao động quanh vị trí cân bằng.`,
+        r`Cho rằng nhiệt độ không đổi thì vật không nhận nhiệt. Trong lúc nóng chảy và sôi, vật vẫn nhận nhiệt liên tục.`,
+        r`Nghĩ rằng nước chỉ bay hơi khi đạt $100\ ^\circ\mathrm{C}$. Quần áo ướt vẫn khô ở nhiệt độ phòng nhờ sự bay hơi.`,
+        r`Nói phân tử chất rắn đứng yên. Chúng vẫn dao động quanh vị trí cân bằng.`,
       ],
     },
   ],
@@ -139,7 +140,7 @@ export default {
     {
       kind: "tf",
       q: r`Một chất lỏng nguyên chất được để nguội dần trong phòng. Đồ thị nhiệt độ của nó theo thời gian như hình.`,
-      figure: r`@@FIG:do-thi-dong-dac@@`,
+      figure: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,172 H322"/><path d="M46,172 V14"/></g><path d="M328,172 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><g stroke="currentColor" stroke-width="1.5"><path d="M71.4,169 v6"/><path d="M96.8,169 v6"/><path d="M122.2,169 v6"/><path d="M147.6,169 v6"/><path d="M173,169 v6"/><path d="M198.4,169 v6"/><path d="M223.8,169 v6"/><path d="M249.2,169 v6"/><path d="M274.6,169 v6"/><path d="M300,169 v6"/><path d="M43,143.6 h6"/><path d="M43,115.2 h6"/><path d="M43,86.8 h6"/><path d="M43,58.4 h6"/><path d="M43,30 h6"/></g><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M46,86.8 H122.2 V172"/><path d="M46,86.8 H249.2 V172"/><path d="M46,115.2 H300 V172"/></g><g text-anchor="middle"><text x="46" y="188">0</text><text x="71.4" y="188">1</text><text x="96.8" y="188">2</text><text x="122.2" y="188">3</text><text x="147.6" y="188">4</text><text x="173" y="188">5</text><text x="198.4" y="188">6</text><text x="223.8" y="188">7</text><text x="249.2" y="188">8</text><text x="274.6" y="188">9</text><text x="300" y="188">10</text></g><g text-anchor="end"><text x="39" y="147.6">20</text><text x="39" y="119.2">40</text><text x="39" y="90.8">60</text><text x="39" y="62.4">80</text><text x="39" y="34">100</text></g><text x="330" y="204" text-anchor="end">t (phút)</text><text x="56" y="18">T (°C)</text><polyline points="46,44.2 122.2,86.8 249.2,86.8 300,115.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="46" cy="44.2" r="3"/><circle cx="122.2" cy="86.8" r="3"/><circle cx="249.2" cy="86.8" r="3"/><circle cx="300" cy="115.2" r="3"/></svg>`,
       statements: [
         {
           text: r`Nhiệt độ đông đặc của chất này là $60\ ^\circ\mathrm{C}$.`,

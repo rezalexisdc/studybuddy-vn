@@ -31,7 +31,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Thực hiện công", "Truyền nhiệt"],
+        head: ["So sánh", "Thực hiện công", "Truyền nhiệt"],
         rows: [
           ["Cách làm", "Tác dụng lực làm vật dịch chuyển hoặc biến dạng: cọ xát, nén khí, đập búa", "Cho vật tiếp xúc với vật có nhiệt độ khác: hơ lửa, nhúng vào nước nóng"],
           ["Năng lượng", "Có sự chuyển hoá từ dạng năng lượng khác (cơ năng) thành nội năng", "Nội năng truyền từ vật này sang vật khác, không đổi dạng"],
@@ -56,7 +56,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`@@FIG:he-noi-nang@@`,
+      svg: r`<svg viewBox="0 0 340 150" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><rect x="120" y="45" width="100" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="170" y="70" text-anchor="middle">Vật (hệ)</text><text x="170" y="90" text-anchor="middle">ΔU = A + Q</text><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M30,60 H108"/><path d="M118,90 H40"/><path d="M310,60 H232"/><path d="M222,90 H300"/></g><path d="M116,60 l-8,-4 v8 z"/><path d="M32,90 l8,-4 v8 z"/><path d="M224,60 l8,-4 v8 z"/><path d="M308,90 l-8,-4 v8 z"/><text x="20" y="48">Q &gt; 0: nhận nhiệt</text><text x="20" y="112">Q &lt; 0: toả nhiệt</text><text x="320" y="48" text-anchor="end">A &gt; 0: nhận công</text><text x="320" y="112" text-anchor="end">A &lt; 0: thực hiện công</text></svg>`,
       caption: r`Năng lượng đi vào vật mang dấu dương, đi ra khỏi vật mang dấu âm.`,
     },
     {
@@ -94,12 +94,13 @@ export default {
       title: "Ghi nhớ",
       text: r`Nội năng là tổng động năng và thế năng của các phân tử cấu tạo nên vật, phụ thuộc nhiệt độ và thể tích. Có hai cách làm thay đổi nội năng: thực hiện công và truyền nhiệt. Định luật 1: $\Delta U = A + Q$. Vật nhận nhiệt thì $Q > 0$, nhận công thì $A > 0$; vật toả nhiệt thì $Q < 0$, thực hiện công thì $A < 0$.`,
     },
+    { type: "heading", text: "Lỗi hay gặp" },
     {
       type: "list",
       items: [
-        r`Lỗi hay gặp: đề cho "khí thực hiện công 90 J" mà vẫn thay $A = +90\ \mathrm{J}$. Khí thực hiện công thì $A$ âm.`,
-        r`Lỗi hay gặp: nhầm nhiệt lượng với nhiệt độ. Nhiệt lượng là năng lượng trao đổi (đơn vị $\mathrm{J}$), nhiệt độ cho biết vật nóng hay lạnh.`,
-        r`Lỗi hay gặp: nói "vật chứa nhiệt lượng". Vật có nội năng; nhiệt lượng chỉ xuất hiện khi có truyền nhiệt.`,
+        r`Đề cho "khí thực hiện công 90 J" mà vẫn thay $A = +90\ \mathrm{J}$. Khí thực hiện công thì $A$ âm.`,
+        r`Nhầm nhiệt lượng với nhiệt độ. Nhiệt lượng là năng lượng trao đổi (đơn vị $\mathrm{J}$), nhiệt độ cho biết vật nóng hay lạnh.`,
+        r`Nói "vật chứa nhiệt lượng". Vật có nội năng; nhiệt lượng chỉ xuất hiện khi có truyền nhiệt.`,
       ],
     },
   ],

@@ -101,7 +101,7 @@ export default {
     {
       type: "table",
       table: {
-        head: ["", "Phân hạch", "Nhiệt hạch"],
+        head: ["Đặc điểm", "Phân hạch", "Nhiệt hạch"],
         rows: [
           ["Quá trình", "Một hạt nhân nặng vỡ thành hai hạt nhân nhẹ hơn", "Hai hạt nhân nhẹ kết hợp thành hạt nhân nặng hơn"],
           ["Điều kiện", "Hạt nhân nặng hấp thụ neutron", "Nhiệt độ rất cao (hàng chục triệu kelvin trở lên)"],
@@ -158,11 +158,6 @@ export default {
           steps: [r`Bảo toàn số nucleon: $1 + 235 = 95 + 138 + k$.`, r`$k = 236 - 233 = 3$.`, r`Phát biểu đúng.`],
         },
         {
-          text: r`Tổng khối lượng nghỉ của các hạt sau phản ứng lớn hơn tổng khối lượng nghỉ của các hạt trước phản ứng.`,
-          answer: false,
-          explain: r`Phản ứng toả năng lượng nên tổng khối lượng nghỉ sau phản ứng phải nhỏ hơn trước phản ứng. Phần khối lượng giảm đi ứng với năng lượng toả ra.`,
-        },
-        {
           text: r`Nếu $1\ \mathrm{g}$ $^{235}_{92}\mathrm{U}$ phân hạch hết thì năng lượng toả ra khoảng $8{,}2 \cdot 10^{10}\ \mathrm{J}$.`,
           answer: true,
           steps: [
@@ -171,6 +166,11 @@ export default {
             r`Đổi ra jun: $5{,}12 \cdot 10^{23} \cdot 1{,}6 \cdot 10^{-13} \approx 8{,}2 \cdot 10^{10}\ \mathrm{J}$.`,
             r`Phát biểu đúng.`,
           ],
+        },
+        {
+          text: r`Tổng khối lượng nghỉ của các hạt sau phản ứng lớn hơn tổng khối lượng nghỉ của các hạt trước phản ứng.`,
+          answer: false,
+          explain: r`Phản ứng toả năng lượng nên tổng khối lượng nghỉ sau phản ứng phải nhỏ hơn trước phản ứng. Phần khối lượng giảm đi ứng với năng lượng toả ra.`,
         },
         {
           text: r`Để lò hoạt động ổn định với công suất không đổi, trung bình sau mỗi phân hạch phải có 3 neutron gây ra phân hạch tiếp theo.`,

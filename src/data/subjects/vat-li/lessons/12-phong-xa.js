@@ -11,7 +11,7 @@ export default {
   blocks: [
     {
       type: "text",
-      text: r`Năm 1896, Becquerel cất một mẫu muối uranium trong ngăn kéo tối, cạnh tấm phim ảnh bọc kín bằng giấy đen. Vài ngày sau, tấm phim vẫn bị đen như đã phơi sáng. Mẫu muối đã tự phát ra một loại tia không nhìn thấy, xuyên qua được lớp giấy. Đó là lần đầu tiên con người phát hiện ra hiện tượng phóng xạ.`,
+      text: r`Năm 1896, Becquerel đặt một mẫu muối uranium lên tấm kính ảnh bọc kín bằng giấy đen rồi cất vào ngăn kéo tối. Vài ngày sau, tấm kính ảnh vẫn bị đen như đã phơi sáng. Mẫu muối đã tự phát ra một loại tia không nhìn thấy, xuyên qua được lớp giấy. Đó là lần đầu tiên con người phát hiện ra hiện tượng phóng xạ.`,
     },
     { type: "heading", text: "Hiện tượng phóng xạ" },
     {
@@ -70,7 +70,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="px-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g stroke="currentColor" stroke-width="3" fill="none"><path d="M100 30H300"/><path d="M100 170H300"/></g><rect x="14" y="86" width="44" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#px-m)"><path d="M58 100H326"/><path d="M58 100Q200 100 322 128"/><path d="M58 100Q170 100 268 40"/></g><g font-size="13" fill="currentColor"><text x="36" y="80" text-anchor="middle">nguồn</text><text x="200" y="22" text-anchor="middle">bản dương (+)</text><text x="200" y="190" text-anchor="middle">bản âm (−)</text><text x="276" y="56">β⁻</text><text x="312" y="92">γ</text><text x="300" y="146">α</text></g></svg>`,
+      svg: r`<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="px-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g stroke="currentColor" stroke-width="3" fill="none"><path d="M100 30H300"/><path d="M100 170H300"/></g><rect x="14" y="86" width="44" height="28" fill="none" stroke="currentColor" stroke-width="1.5"/><g fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#px-m)"><path d="M58 100H326"/><path d="M58 100Q200 100 322 128"/><path d="M58 100Q170 100 268 40"/></g><g font-size="13" fill="currentColor"><text x="36" y="80" text-anchor="middle">nguồn</text><text x="200" y="22" text-anchor="middle">bản dương (+)</text><text x="200" y="190" text-anchor="middle">bản âm (−)</text><text x="276" y="56">β⁻</text><text x="312" y="86">γ</text><text x="300" y="146">α</text></g></svg>`,
       caption: r`Chùm tia phóng xạ đi qua điện trường giữa hai bản kim loại tích điện trái dấu: tia α lệch về phía bản âm, tia β⁻ lệch nhiều hơn về phía bản dương, tia γ đi thẳng.`,
     },
     {
@@ -163,7 +163,7 @@ export default {
     {
       kind: "choice",
       q: r`Một học sinh đặt ống đếm tia phóng xạ gần một nguồn phóng xạ chỉ phát ra một loại tia. Khi chắn giữa nguồn và ống đếm một tờ giấy, số đếm gần như không đổi. Khi thay tờ giấy bằng tấm nhôm dày $5\ \mathrm{mm}$, số đếm giảm xuống gần bằng số đếm khi không có nguồn. Nguồn này phát ra tia gì?`,
-      options: [r`Tia $\alpha$.`, r`Tia $\gamma$.`, r`Tia $\beta$.`, r`Tia X.`],
+      options: [r`Tia $\alpha$.`, r`Tia $\gamma$.`, r`Tia $\beta$.`, r`Chùm neutron.`],
       answer: 2,
       steps: [
         r`Tờ giấy không chặn được tia này, nên đó không phải là tia $\alpha$.`,

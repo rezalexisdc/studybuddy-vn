@@ -53,7 +53,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`@@FIG:can-hoa-hoi@@`,
+      svg: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><rect x="90" y="162" width="160" height="30" rx="4"/><rect x="100" y="154" width="140" height="6"/><path d="M125,75 V154 M215,75 V154"/><path d="M125,100 H215" stroke-dasharray="6 4"/><path d="M145,135 l5,-8 l5,16 l5,-16 l5,16 l5,-16 l5,16 l5,-16 l5,16 l5,-16 l5,8"/><path d="M145,135 V35 H265"/><path d="M195,135 V45 H265"/><rect x="265" y="25" width="60" height="30" rx="3"/><path d="M158,68 q-6,-7 0,-14 q6,-7 0,-14 M172,70 q-6,-7 0,-14 q6,-7 0,-14 M184,68 q-6,-7 0,-14"/><path d="M88,116 H125 M88,60 H152"/></g><text x="295" y="44" text-anchor="middle">Oát kế</text><text x="295" y="72" text-anchor="middle">tới nguồn</text><text x="170" y="182" text-anchor="middle">Cân điện tử</text><text x="84" y="120" text-anchor="end">Nước sôi</text><text x="84" y="64" text-anchor="end">Hơi nước</text><text x="84" y="140" text-anchor="end">Dây nung</text></svg>`,
       caption: r`Bình nước có dây nung đặt trên cân điện tử, để hở miệng cho hơi thoát ra. Oát kế đo công suất của dây nung. Cần thêm đồng hồ bấm giây.`,
     },
     {
@@ -149,13 +149,13 @@ export default {
           explain: r`$Q = \mathcal{P}\tau = 500 \cdot 180 = 90\,000\ \mathrm{J} = 90\ \mathrm{kJ}$.`,
         },
         {
-          text: r`Nhiệt hoá hơi riêng của nước mà nhóm tính được xấp xỉ $2{,}26 \cdot 10^6\ \mathrm{J/kg}$.`,
-          answer: false,
+          text: r`Nhiệt hoá hơi riêng của nước mà nhóm tính được lớn hơn $2{,}3 \cdot 10^6\ \mathrm{J/kg}$.`,
+          answer: true,
           steps: [
             r`$\Delta m = 38\ \mathrm{g} = 0{,}038\ \mathrm{kg}$.`,
             r`$Q = \mathcal{P}\tau = 500 \cdot 180 = 90\,000\ \mathrm{J}$.`,
             r`$L = \dfrac{Q}{\Delta m} = \dfrac{90\,000}{0{,}038} \approx 2{,}37 \cdot 10^6\ \mathrm{J/kg}$.`,
-            r`Giá trị tính được là khoảng $2{,}37 \cdot 10^6\ \mathrm{J/kg}$, lớn hơn $2{,}26 \cdot 10^6\ \mathrm{J/kg}$.`,
+            r`$2{,}37 \cdot 10^6 > 2{,}3 \cdot 10^6$ nên phát biểu đúng.`,
           ],
         },
         {

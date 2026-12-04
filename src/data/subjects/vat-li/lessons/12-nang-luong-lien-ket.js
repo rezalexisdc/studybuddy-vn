@@ -46,7 +46,7 @@ export default {
     },
     {
       type: "example",
-      q: r`Hạt nhân heli $^4_2\mathrm{He}$ có khối lượng $4{,}0015\ \mathrm{amu}$. Cho $m_p = 1{,}00728\ \mathrm{amu}$, $m_n = 1{,}00866\ \mathrm{amu}$ và $1\ \mathrm{amu} = 931{,}5\ \mathrm{MeV}/c^2$. Tính độ hụt khối và năng lượng liên kết của hạt nhân này.`,
+      q: r`Hạt nhân helium $^4_2\mathrm{He}$ có khối lượng $4{,}0015\ \mathrm{amu}$. Cho $m_p = 1{,}00728\ \mathrm{amu}$, $m_n = 1{,}00866\ \mathrm{amu}$ và $1\ \mathrm{amu} = 931{,}5\ \mathrm{MeV}/c^2$. Tính độ hụt khối và năng lượng liên kết của hạt nhân này.`,
       steps: [
         r`Hạt nhân có $Z = 2$ proton và $A - Z = 2$ neutron.`,
         r`Tổng khối lượng các nucleon: $2 \cdot 1{,}00728 + 2 \cdot 1{,}00866 = 4{,}03188\ \mathrm{amu}$.`,
@@ -67,7 +67,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`<svg viewBox="0 0 340 225" xmlns="http://www.w3.org/2000/svg"><defs><marker id="nllk-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M40 190H328" marker-end="url(#nllk-m)"/><path d="M40 190V14" marker-end="url(#nllk-m)"/><path d="M96.3 190v5M152.5 190v5M208.8 190v5M265 190v5M40 154h-5M40 118h-5M40 82h-5M40 46h-5"/></g><path d="M103 31.8V190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"/><polyline points="42.2,170.0 43.4,143.7 44.5,62.7 47.9,89.2 53.5,51.8 58.0,46.4 85.0,35.2 103.0,31.8 134.5,33.0 175.0,37.0 202.0,40.1 261.6,47.4 274.0,48.3 307.8,53.7" fill="none" stroke="#38b6ff" stroke-width="2"/><g fill="currentColor"><circle cx="42.2" cy="170" r="2.5"/><circle cx="44.5" cy="62.7" r="2.5"/><circle cx="53.5" cy="51.8" r="2.5"/><circle cx="103" cy="31.8" r="2.5"/><circle cx="307.8" cy="53.7" r="2.5"/></g><g font-size="12" fill="currentColor"><text x="96.3" y="208" text-anchor="middle">50</text><text x="152.5" y="208" text-anchor="middle">100</text><text x="208.8" y="208" text-anchor="middle">150</text><text x="265" y="208" text-anchor="middle">200</text><text x="30" y="158" text-anchor="end">2</text><text x="30" y="122" text-anchor="end">4</text><text x="30" y="86" text-anchor="end">6</text><text x="30" y="50" text-anchor="end">8</text><text x="36" y="205" text-anchor="end">0</text><text x="322" y="222" text-anchor="end">số nucleon A</text><text x="48" y="14">E riêng (MeV/nucleon)</text><text x="50" y="174">²H</text><text x="20" y="66" text-anchor="start">⁴He</text><text x="60" y="64">¹²C</text><text x="108" y="24">⁵⁶Fe</text><text x="290" y="72">²³⁸U</text></g></svg>`,
+      svg: r`<svg viewBox="0 -10 340 235" xmlns="http://www.w3.org/2000/svg"><defs><marker id="nllk-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M40 190H328" marker-end="url(#nllk-m)"/><path d="M40 190V14" marker-end="url(#nllk-m)"/><path d="M96.3 190v5M152.5 190v5M208.8 190v5M265 190v5M40 154h-5M40 118h-5M40 82h-5M40 46h-5"/></g><path d="M103 31.8V190" stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"/><polyline points="42.2,170.0 43.4,143.7 44.5,62.7 47.9,89.2 53.5,51.8 58.0,46.4 85.0,35.2 103.0,31.8 134.5,33.0 175.0,37.0 202.0,40.1 261.6,47.4 274.0,48.3 307.8,53.7" fill="none" stroke="#38b6ff" stroke-width="2"/><g fill="currentColor"><circle cx="42.2" cy="170" r="2.5"/><circle cx="44.5" cy="62.7" r="2.5"/><circle cx="53.5" cy="51.8" r="2.5"/><circle cx="103" cy="31.8" r="2.5"/><circle cx="307.8" cy="53.7" r="2.5"/></g><g font-size="12" fill="currentColor"><text x="96.3" y="208" text-anchor="middle">50</text><text x="152.5" y="208" text-anchor="middle">100</text><text x="208.8" y="208" text-anchor="middle">150</text><text x="265" y="208" text-anchor="middle">200</text><text x="30" y="158" text-anchor="end">2</text><text x="30" y="122" text-anchor="end">4</text><text x="30" y="86" text-anchor="end">6</text><text x="30" y="50" text-anchor="end">8</text><text x="36" y="205" text-anchor="end">0</text><text x="322" y="222" text-anchor="end">số nucleon A</text><text x="48" y="4">Năng lượng liên kết riêng (MeV/nucleon)</text><text x="50" y="174">²H</text><text x="37" y="67" text-anchor="end" font-size="11">⁴He</text><text x="60" y="64">¹²C</text><text x="110" y="27">⁵⁶Fe</text><text x="290" y="72">²³⁸U</text></g></svg>`,
       caption: r`Năng lượng liên kết riêng theo số nucleon A. Đường cong cao nhất ở vùng quanh sắt (A khoảng 50 đến 80), thấp ở hai đầu.`,
     },
     {
@@ -130,6 +130,11 @@ export default {
       q: r`Hạt nhân $^{7}_{3}\mathrm{Li}$ có năng lượng liên kết $39{,}2\ \mathrm{MeV}$. Hạt nhân $^{16}_{8}\mathrm{O}$ có năng lượng liên kết $127{,}6\ \mathrm{MeV}$. Lấy $1\ \mathrm{amu} = 931{,}5\ \mathrm{MeV}/c^2$.`,
       statements: [
         {
+          text: r`Năng lượng tối thiểu để tách một hạt nhân $^{16}_{8}\mathrm{O}$ thành 8 proton và 8 neutron riêng rẽ là khoảng $7{,}98\ \mathrm{MeV}$.`,
+          answer: false,
+          explain: r`Năng lượng tối thiểu để tách cả hạt nhân thành các nucleon riêng rẽ là năng lượng liên kết, tức $127{,}6\ \mathrm{MeV}$. Số $7{,}98\ \mathrm{MeV}$ là năng lượng liên kết tính cho một nucleon.`,
+        },
+        {
           text: r`Độ hụt khối của hạt nhân $^{16}_{8}\mathrm{O}$ xấp xỉ $0{,}137\ \mathrm{amu}$.`,
           answer: true,
           steps: [r`$E_{lk} = \Delta m \cdot 931{,}5\ \mathrm{MeV}$ nên $\Delta m = \dfrac{127{,}6}{931{,}5}$.`, r`$\Delta m \approx 0{,}137\ \mathrm{amu}$.`, r`Phát biểu đúng.`],
@@ -147,11 +152,6 @@ export default {
           text: r`Năng lượng liên kết riêng của hạt nhân $^{7}_{3}\mathrm{Li}$ là $5{,}6\ \mathrm{MeV/nucleon}$.`,
           answer: true,
           explain: r`$E_{lkr} = \dfrac{39{,}2}{7} = 5{,}6\ \mathrm{MeV/nucleon}$.`,
-        },
-        {
-          text: r`Năng lượng tối thiểu để tách một hạt nhân $^{16}_{8}\mathrm{O}$ thành 8 proton và 8 neutron riêng rẽ là khoảng $7{,}98\ \mathrm{MeV}$.`,
-          answer: false,
-          explain: r`Năng lượng tối thiểu để tách cả hạt nhân thành các nucleon riêng rẽ là năng lượng liên kết, tức $127{,}6\ \mathrm{MeV}$. Số $7{,}98\ \mathrm{MeV}$ là năng lượng liên kết tính cho một nucleon.`,
         },
       ],
     },

@@ -52,7 +52,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`@@FIG:nhiet-luong-ke@@`,
+      svg: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M110,60 V180 H230 V60"/><path d="M120,60 V172 H220 V60"/><path d="M120,95 H220" stroke-dasharray="6 4"/><path d="M140,150 l6,-9 l6,18 l6,-18 l6,18 l6,-18 l6,18 l6,-18 l6,18 l6,-18 l6,9"/><path d="M140,150 V45 H80"/><path d="M200,150 V35 H80"/><rect x="20" y="25" width="60" height="30" rx="3"/><rect x="20" y="90" width="60" height="30" rx="3"/><path d="M40,55 V90 M60,55 V90"/><rect x="174" y="18" width="7" height="112" rx="3"/><path d="M160,22 V135 M153,135 H167"/><path d="M181,28 H248 M220,105 H240 M196,150 H240"/></g><circle cx="177.5" cy="132" r="5"/><text x="50" y="44" text-anchor="middle">Oát kế</text><text x="50" y="109" text-anchor="middle">Nguồn</text><text x="252" y="32">Nhiệt kế</text><text x="244" y="109">Nước</text><text x="244" y="154">Dây nung</text><text x="158" y="14" text-anchor="end">Que khuấy</text><text x="170" y="200" text-anchor="middle">Bình nhiệt lượng kế (cách nhiệt)</text></svg>`,
       caption: r`Bộ thí nghiệm: bình nhiệt lượng kế có dây nung và que khuấy, nhiệt kế, oát kế, nguồn điện. Cần thêm cân và đồng hồ bấm giây.`,
     },
     {
@@ -131,7 +131,7 @@ export default {
     {
       kind: "tf",
       q: r`Trong thí nghiệm đo nhiệt dung riêng của nước, một học sinh dùng dây nung đun $0{,}2\ \mathrm{kg}$ nước trong bình nhiệt lượng kế. Oát kế chỉ công suất không đổi $21\ \mathrm{W}$. Đồ thị nhiệt độ của nước theo thời gian như hình. Khi tính toán, học sinh coi toàn bộ nhiệt lượng dây nung toả ra đều truyền cho nước.`,
-      figure: r`@@FIG:do-thi-do-c@@`,
+      figure: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,172 H322"/><path d="M46,172 V14"/></g><path d="M328,172 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><g stroke="currentColor" stroke-width="1.5"><path d="M109.5,169 v6"/><path d="M173,169 v6"/><path d="M236.5,169 v6"/><path d="M300,169 v6"/><path d="M43,143.6 h6"/><path d="M43,115.2 h6"/><path d="M43,86.8 h6"/><path d="M43,58.4 h6"/><path d="M43,30 h6"/></g><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M46,30 H300 V172"/></g><g text-anchor="middle"><text x="46" y="188">0</text><text x="109.5" y="188">100</text><text x="173" y="188">200</text><text x="236.5" y="188">300</text><text x="300" y="188">400</text></g><g text-anchor="end"><text x="39" y="176">20</text><text x="39" y="147.6">22</text><text x="39" y="119.2">24</text><text x="39" y="90.8">26</text><text x="39" y="62.4">28</text><text x="39" y="34">30</text></g><text x="330" y="204" text-anchor="end">t (s)</text><text x="56" y="18">T (°C)</text><polyline points="46,172 300,30" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="46" cy="172" r="3"/><circle cx="300" cy="30" r="3"/></svg>`,
       statements: [
         {
           text: r`Trong $400\ \mathrm{s}$, dây nung toả ra nhiệt lượng $8\,400\ \mathrm{J}$.`,

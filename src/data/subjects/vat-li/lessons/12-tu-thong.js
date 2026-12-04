@@ -78,9 +78,10 @@ export default {
     {
       type: "list",
       items: [
-        r`Vì $\Phi = BS\cos\alpha$, có ba cách làm từ thông biến thiên: thay đổi $B$ (đưa nam châm lại gần hay ra xa, thay đổi dòng điện của nam châm điện),`,
-        r`thay đổi diện tích $S$ của mạch nằm trong từ trường (kéo dãn, bóp méo vòng dây, kéo khung ra khỏi vùng có từ trường),`,
-        r`thay đổi góc $\alpha$ (quay khung dây trong từ trường).`,
+        r`Vì $\Phi = BS\cos\alpha$, có ba cách làm từ thông qua mạch biến thiên.`,
+        r`Thay đổi $B$: đưa nam châm lại gần hay ra xa, thay đổi dòng điện của nam châm điện.`,
+        r`Thay đổi diện tích $S$ của phần mạch nằm trong từ trường: kéo dãn hay bóp méo vòng dây, kéo khung ra khỏi vùng có từ trường.`,
+        r`Thay đổi góc $\alpha$: quay khung dây trong từ trường.`,
       ],
     },
     {

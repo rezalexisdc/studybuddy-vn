@@ -28,7 +28,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="cthn-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#cthn-m)"><path d="M20 28H320"/><path d="M20 66H140Q200 64 320 36"/><path d="M20 91H150Q188 89 232 22"/><path d="M20 100H172"/><path d="M172 106H70"/><path d="M20 128H140Q200 130 320 160"/><path d="M20 172H320"/></g><path d="M172 100Q180 103 172 106" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="200" cy="100" r="6" fill="#38b6ff" stroke="currentColor" stroke-width="1.5"/><text x="200" y="124" font-size="13" text-anchor="middle" fill="currentColor">hạt nhân (+)</text><text x="20" y="16" font-size="13" fill="currentColor">chùm hạt α</text><text x="250" y="190" font-size="12" text-anchor="middle" fill="currentColor">đi xa hạt nhân: gần như đi thẳng</text><text x="236" y="16" font-size="12" fill="currentColor">lệch mạnh</text><text x="72" y="120" font-size="12" fill="currentColor">bật ngược lại</text></svg>`,
+      svg: r`<svg viewBox="0 0 340 200" xmlns="http://www.w3.org/2000/svg"><defs><marker id="cthn-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor"/></marker></defs><g fill="none" stroke="currentColor" stroke-width="1.6" marker-end="url(#cthn-m)"><path d="M20 24H320"/><path d="M20 66H140Q200 64 320 48"/><path d="M20 91H150Q188 89 226 34"/><path d="M20 100H172"/><path d="M172 106H70"/><path d="M20 128H140Q200 130 320 160"/><path d="M20 172H320"/></g><path d="M172 100Q180 103 172 106" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="200" cy="100" r="6" fill="#38b6ff" stroke="currentColor" stroke-width="1.5"/><text x="200" y="124" font-size="13" text-anchor="middle" fill="currentColor">hạt nhân (+)</text><text x="20" y="14" font-size="13" fill="currentColor">chùm hạt α</text><text x="250" y="190" font-size="12" text-anchor="middle" fill="currentColor">đi xa hạt nhân: gần như đi thẳng</text><text x="236" y="44" font-size="12" fill="currentColor">lệch mạnh</text><text x="72" y="120" font-size="12" fill="currentColor">bật ngược lại</text></svg>`,
       caption: r`Hạt α đi càng gần hạt nhân thì bị đẩy lệch càng mạnh. Hạt bay gần như trúng hạt nhân sẽ bật ngược lại.`,
     },
     {
@@ -135,14 +135,14 @@ export default {
     },
     {
       kind: "choice",
-      q: r`Hạt nhân urani $^{238}_{92}\mathrm{U}$ có bao nhiêu neutron?`,
+      q: r`Hạt nhân uranium $^{238}_{92}\mathrm{U}$ có bao nhiêu neutron?`,
       options: [r`$92$`, r`$146$`, r`$238$`, r`$330$`],
       answer: 1,
       steps: [r`$Z = 92$ là số proton, $A = 238$ là số nucleon.`, r`Số neutron: $N = A - Z = 238 - 92 = 146$.`, r`Vậy hạt nhân có 146 neutron.`],
     },
     {
       kind: "tf",
-      q: r`Clo trong tự nhiên gồm hai loại hạt nhân bền là $^{35}_{17}\mathrm{Cl}$ và $^{37}_{17}\mathrm{Cl}$.`,
+      q: r`Chlorine trong tự nhiên gồm hai loại hạt nhân bền là $^{35}_{17}\mathrm{Cl}$ và $^{37}_{17}\mathrm{Cl}$.`,
       statements: [
         { text: r`Hai hạt nhân này là đồng vị của nhau.`, answer: true, explain: r`Chúng có cùng số proton $Z = 17$ và khác số nucleon.` },
         { text: r`Hai hạt nhân này có cùng số neutron.`, answer: false, explain: r`Số neutron lần lượt là $35 - 17 = 18$ và $37 - 17 = 20$.` },
@@ -153,7 +153,7 @@ export default {
     {
       kind: "choice",
       q: r`Coi bán kính hạt nhân tính theo công thức $R = 1{,}2 \cdot 10^{-15} \cdot A^{1/3}\ \mathrm{m}$. Bán kính của hạt nhân $^{216}_{84}\mathrm{Po}$ lớn gấp bao nhiêu lần bán kính của hạt nhân $^{27}_{13}\mathrm{Al}$?`,
-      options: [r`$8$ lần`, r`$2{,}83$ lần`, r`$6{,}46$ lần`, r`$2$ lần`],
+      options: [r`$8$ lần`, r`$2{,}83$ lần`, r`$4$ lần`, r`$2$ lần`],
       answer: 3,
       steps: [
         r`Bán kính tỉ lệ với $A^{1/3}$ nên $\dfrac{R_\mathrm{Po}}{R_\mathrm{Al}} = \left(\dfrac{216}{27}\right)^{1/3}$.`,
@@ -169,7 +169,7 @@ export default {
     },
     {
       kind: "short",
-      q: r`Một mẫu chứa $11{,}9\ \mathrm{g}$ urani $^{238}_{92}\mathrm{U}$ nguyên chất. Lấy khối lượng mol của $^{238}_{92}\mathrm{U}$ là $238\ \mathrm{g/mol}$ và $N_A = 6{,}02 \cdot 10^{23}\ \mathrm{mol^{-1}}$. Tổng số neutron trong các hạt nhân của mẫu là $x \cdot 10^{24}$. Tìm $x$ (làm tròn đến hàng phần mười).`,
+      q: r`Một mẫu chứa $11{,}9\ \mathrm{g}$ uranium $^{238}_{92}\mathrm{U}$ nguyên chất. Lấy khối lượng mol của $^{238}_{92}\mathrm{U}$ là $238\ \mathrm{g/mol}$ và $N_A = 6{,}02 \cdot 10^{23}\ \mathrm{mol^{-1}}$. Tổng số neutron trong các hạt nhân của mẫu là $x \cdot 10^{24}$. Tìm $x$ (làm tròn đến hàng phần mười).`,
       answer: "4,4",
       steps: [
         r`Số mol: $n = \dfrac{11{,}9}{238} = 0{,}05\ \mathrm{mol}$.`,

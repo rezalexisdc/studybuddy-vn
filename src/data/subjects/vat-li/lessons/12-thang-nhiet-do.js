@@ -41,7 +41,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`@@FIG:hai-thang@@`,
+      svg: r`<svg viewBox="0 0 340 150" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><text x="20" y="20">Thang Celsius (°C)</text><text x="20" y="142">Thang Kelvin (K)</text><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M40,55 H312"/><path d="M40,100 H312"/><path d="M40,49 v12 M190,49 v12 M245,49 v12 M40,94 v12 M190,94 v12 M245,94 v12"/></g><path d="M318,55 l-8,-4 v8 z"/><path d="M318,100 l-8,-4 v8 z"/><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M40,61 V94 M190,61 V94 M245,61 V94"/></g><g text-anchor="middle"><text x="40" y="43">−273</text><text x="190" y="43">0</text><text x="245" y="43">100</text><text x="40" y="121">0</text><text x="190" y="121">273</text><text x="245" y="121">373</text></g></svg>`,
       caption: r`Ba mốc trên hai thang: độ không tuyệt đối, nước đá tan và nước sôi (ở áp suất tiêu chuẩn). Hai thang chỉ lệch nhau 273 độ.`,
     },
     { type: "heading", text: "Độ không tuyệt đối" },
