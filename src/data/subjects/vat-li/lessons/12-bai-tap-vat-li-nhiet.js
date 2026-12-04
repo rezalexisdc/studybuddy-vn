@@ -47,7 +47,7 @@ export default {
     },
     {
       type: "figure",
-      svg: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,180 H322"/><path d="M46,180 V14"/><path d="M43,150 h6 M43,50 h6"/></g><path d="M328,180 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M46,50 H170"/></g><polyline points="46,172 70,150 125,150 170,50 300,50" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><g text-anchor="end"><text x="39" y="176">−20</text><text x="39" y="154">0</text><text x="39" y="54">100</text></g><text x="330" y="200" text-anchor="end">Thời gian</text><text x="56" y="18">T (°C)</text><text x="66" y="170">Q₁ = mc₁Δt</text><text x="98" y="143" text-anchor="middle">Q₂ = λm</text><text x="156" y="104">Q₃ = mc₂Δt</text><text x="235" y="43" text-anchor="middle">Q₄ = Lm</text></svg>`,
+      svg: r`<svg viewBox="0 0 340 210" xmlns="http://www.w3.org/2000/svg" font-size="12" fill="currentColor" stroke="none"><g stroke="currentColor" stroke-width="1.5" fill="none"><path d="M46,180 H322"/><path d="M46,180 V14"/><path d="M43,150 h6 M43,50 h6"/></g><path d="M328,180 l-8,-4 v8 z"/><path d="M46,8 l-4,8 h8 z"/><g stroke="currentColor" stroke-width="1" stroke-dasharray="4 3" fill="none"><path d="M46,50 H170"/></g><polyline points="46,170 70,150 125,150 170,50 300,50" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><g text-anchor="end"><text x="39" y="174">−20</text><text x="39" y="154">0</text><text x="39" y="54">100</text></g><text x="330" y="200" text-anchor="end">Thời gian</text><text x="56" y="18">T (°C)</text><text x="66" y="170">Q₁ = mc₁Δt</text><text x="98" y="143" text-anchor="middle">Q₂ = λm</text><text x="156" y="104">Q₃ = mc₂Δt</text><text x="235" y="43" text-anchor="middle">Q₄ = Lm</text></svg>`,
       caption: r`Nước đá ở −20 °C được cấp nhiệt đều cho đến khi hoá hơi hết. Hai đoạn nằm ngang là hai lần chuyển thể. Ở đây c₁ là nhiệt dung riêng của nước đá, c₂ là của nước.`,
     },
     {
@@ -177,7 +177,7 @@ export default {
           answer: false,
           steps: [
             r`Thể lỏng: từ $400\ \mathrm{s}$ đến $500\ \mathrm{s}$, nhiệt độ tăng từ $80\ ^\circ\mathrm{C}$ lên $100\ ^\circ\mathrm{C}$, $\Delta T = 20\ \mathrm{K}$.`,
-            r`$c = \dfrac{120 \cdot 100}{0{,}2 \cdot 20} = 3\,000\ \mathrm{J/(kg \cdot K)}$.`,
+            r`Nhiệt dung riêng của Y ở thể lỏng: $c = \dfrac{120 \cdot 100}{0{,}2 \cdot 20} = 3\,000\ \mathrm{J/(kg \cdot K)}$.`,
             r`$3\,000 > 1\,200$ nên nhiệt dung riêng ở thể lỏng lớn hơn ở thể rắn. Nhìn đồ thị cũng thấy: đoạn thể lỏng kém dốc hơn.`,
           ],
         },
