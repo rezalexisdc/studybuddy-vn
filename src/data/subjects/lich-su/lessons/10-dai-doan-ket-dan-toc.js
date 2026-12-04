@@ -183,7 +183,7 @@ export default {
         {
           text: "Việc mở trường phổ thông dân tộc nội trú nhằm nâng cao dân trí và tạo nguồn cán bộ cho vùng dân tộc thiểu số.",
           answer: true,
-          explain: "Giáo dục thuộc lĩnh vực xã hội trong chính sách dân tộc. Trường nội trú giúp học sinh vùng khó khăn có điều kiện học tập, tạo nguồn cán bộ người dân tộc thiểu số.",
+          explain: "Phát triển giáo dục, đào tạo cán bộ người dân tộc thiểu số là một nội dung của chính sách dân tộc. Trường nội trú giúp học sinh vùng khó khăn có điều kiện học tập, tạo nguồn cán bộ người dân tộc thiểu số.",
         },
         {
           text: "Việc giữ gìn tiếng nói, chữ viết riêng của từng dân tộc đi ngược lại mục tiêu xây dựng khối đại đoàn kết dân tộc.",

@@ -11,7 +11,7 @@ export default {
     { type: "heading", text: "Nước Nga sau Cách mạng tháng Mười" },
     {
       type: "text",
-      text: "Tháng 11-1917 (tháng 10 theo lịch Nga cũ), Cách mạng tháng Mười thắng lợi. Chính quyền Xô viết do Lê-nin đứng đầu ra đời. Đây là nhà nước đầu tiên trên thế giới của công nhân, nông dân và binh lính.",
+      text: "Tháng 11-1917 (tháng 10 theo lịch Nga cũ), Cách mạng tháng Mười thắng lợi. Chính quyền Xô viết do Lê-nin đứng đầu ra đời. Đây là nhà nước xã hội chủ nghĩa đầu tiên trên thế giới.",
     },
     {
       type: "text",
