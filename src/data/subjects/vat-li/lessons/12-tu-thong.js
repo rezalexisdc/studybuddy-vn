@@ -26,7 +26,7 @@ export default {
     {
       type: "figure",
       svg: r`<svg viewBox="0 0 320 190" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M60 160 H220 L270 110 H110 Z"/><line x1="165" y1="135" x2="165" y2="48"/><line x1="165" y1="135" x2="219.600" y2="69.900" stroke="#38b6ff" stroke-width="2.2"/><g stroke="#38b6ff" stroke-width="1.2"><line x1="120" y1="140" x2="174.600" y2="74.900"/><line x1="212" y1="130" x2="266.600" y2="64.900"/></g><path d="M165 105 A30 30 0 0 1 184.300 112"/><g fill="#38b6ff" stroke="none"><path d="M0 0 l-5 10 h10 z" transform="translate(224.800 63.800) rotate(40)"/><path d="M0 0 l-4 8 h8 z" transform="translate(178.500 70.300) rotate(40)"/><path d="M0 0 l-4 8 h8 z" transform="translate(270.500 60.300) rotate(40)"/></g><g fill="currentColor" stroke="none"><path d="M165 40 l-5 10 h10 z"/><text x="150" y="50" font-size="14" text-anchor="middle">n</text><text x="238" y="58" font-size="14">B</text><text x="179" y="98" font-size="14" text-anchor="middle">α</text><text x="90" y="152" font-size="14" text-anchor="middle">S</text></g></svg>`,
-      caption: r`Góc $\alpha$ trong công thức từ thông là góc giữa pháp tuyến $\vec{n}$ của mặt và cảm ứng từ $\vec{B}$, không phải góc giữa mặt phẳng và $\vec{B}$.`,
+      caption: r`Góc α trong công thức từ thông là góc giữa vectơ pháp tuyến n của mặt và vectơ cảm ứng từ B, không phải góc giữa mặt phẳng và B.`,
     },
     {
       type: "list",

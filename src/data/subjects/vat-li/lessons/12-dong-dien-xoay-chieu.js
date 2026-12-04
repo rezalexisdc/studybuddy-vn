@@ -27,7 +27,7 @@ export default {
     {
       type: "figure",
       svg: r`<svg viewBox="0 0 330 190" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="40" y1="95" x2="315" y2="95"/><line x1="40" y1="175" x2="40" y2="12"/><g stroke-width="1" stroke-dasharray="4 3"><line x1="40" y1="35" x2="280" y2="35"/><line x1="40" y1="155" x2="280" y2="155"/><line x1="280" y1="35" x2="280" y2="95"/></g><polyline stroke="#38b6ff" stroke-width="2.4" points="40,35 50,43 60,65 70,95 80,125 90,147 100,155 110,147 120,125 130,95 140,65 150,43 160,35 170,43 180,65 190,95 200,125 210,147 220,155 230,147 240,125 250,95 260,65 270,43 280,35"/><g fill="currentColor" stroke="none"><path d="M322 95 l-10 -4.500 v9 z"/><path d="M40 5 l-4.500 10 h9 z"/><text x="32" y="39" font-size="12" text-anchor="end">I₀</text><text x="32" y="159" font-size="12" text-anchor="end">−I₀</text><text x="32" y="99" font-size="12" text-anchor="end">0</text><text x="160" y="112" font-size="12" text-anchor="middle">T</text><text x="280" y="112" font-size="12" text-anchor="middle">2T</text><text x="312" y="115" font-size="12" text-anchor="end">t</text><text x="50" y="14" font-size="12">i</text></g></svg>`,
-      caption: r`Đồ thị $i = I_0\cos\omega t$: sau mỗi chu kì $T$, dòng điện lặp lại như cũ. Phần đồ thị nằm dưới trục $t$ ứng với dòng điện chạy theo chiều ngược lại.`,
+      caption: r`Đồ thị i = I₀cos ωt: sau mỗi chu kì T, dòng điện lặp lại như cũ. Phần đồ thị nằm dưới trục t ứng với dòng điện chạy theo chiều ngược lại.`,
     },
     { type: "heading", text: "Tạo ra suất điện động xoay chiều" },
     {

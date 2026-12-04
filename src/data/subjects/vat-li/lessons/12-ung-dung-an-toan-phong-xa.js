@@ -27,7 +27,7 @@ export default {
         r`Khử trùng dụng cụ y tế (bơm kim tiêm, băng gạc) bằng tia $\gamma$ mà không cần đun nóng.`,
       ],
     },
-    { type: "heading", text: r`Xác định tuổi bằng carbon $^{14}_{6}\mathrm{C}$` },
+    { type: "heading", text: "Xác định tuổi bằng carbon-14" },
     {
       type: "text",
       text: r`Trong khí quyển luôn có một tỉ lệ rất nhỏ carbon phóng xạ $^{14}_{6}\mathrm{C}$ (chu kì bán rã 5 730 năm), tỉ lệ này gần như không đổi. Cây cối hấp thụ khí carbon dioxide, động vật ăn thực vật, nên khi còn sống, tỉ lệ $^{14}_{6}\mathrm{C}$ trong cơ thể sinh vật bằng tỉ lệ trong khí quyển. Khi sinh vật chết, nó không hấp thụ thêm carbon nữa, lượng $^{14}_{6}\mathrm{C}$ cứ giảm dần theo định luật phóng xạ.`,

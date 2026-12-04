@@ -13,7 +13,7 @@ export default {
       type: "text",
       text: r`Nếu phóng to một nguyên tử lên bằng cả sân bóng đá thì hạt nhân của nó chỉ nhỏ như một hạt đậu đặt giữa sân. Vậy mà hạt đậu ấy chứa gần như toàn bộ khối lượng của nguyên tử. Làm sao người ta biết được điều đó khi không ai nhìn thấy nguyên tử?`,
     },
-    { type: "heading", text: r`Thí nghiệm tán xạ hạt $\alpha$ của Rutherford` },
+    { type: "heading", text: "Thí nghiệm tán xạ hạt α của Rutherford" },
     {
       type: "text",
       text: r`Năm 1909, nhóm của Rutherford bắn một chùm hạt $\alpha$ (hạt mang điện dương, chuyển động rất nhanh) vào một lá vàng rất mỏng. Xung quanh lá vàng đặt màn huỳnh quang: mỗi hạt $\alpha$ đập vào màn tạo ra một chấm sáng, nhờ đó biết hạt bay theo hướng nào.`,
@@ -47,7 +47,7 @@ export default {
     },
     {
       type: "key",
-      title: r`Kí hiệu hạt nhân $^A_Z\mathrm{X}$`,
+      title: "Kí hiệu hạt nhân",
       text: r`$\mathrm{X}$ là kí hiệu hoá học của nguyên tố. $Z$ là số proton (cũng là số thứ tự của nguyên tố trong bảng tuần hoàn). $A$ là số nucleon (còn gọi là số khối). Số neutron là $N = A - Z$. Điện tích của hạt nhân là $+Ze$.`,
     },
     {

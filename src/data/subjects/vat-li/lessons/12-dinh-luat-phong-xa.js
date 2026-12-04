@@ -11,7 +11,7 @@ export default {
   blocks: [
     {
       type: "text",
-      text: r`Sau một lần chụp xạ hình, bác sĩ dặn bệnh nhân rằng chất phóng xạ trong người sẽ gần hết sau một hai ngày. Còn chất thải của nhà máy điện hạt nhân thì phải cất giữ hàng trăm năm. Vì sao có chất hết phóng xạ rất nhanh, có chất lại rất lâu? Câu trả lời nằm ở một con số riêng của mỗi đồng vị: chu kì bán rã.`,
+      text: r`Sau một lần chụp xạ hình, bác sĩ dặn bệnh nhân rằng chất phóng xạ trong người sẽ gần hết sau một hai ngày. Còn chất thải của nhà máy điện hạt nhân thì phải cất giữ hàng nghìn năm. Vì sao có chất hết phóng xạ rất nhanh, có chất lại rất lâu? Câu trả lời nằm ở một con số riêng của mỗi đồng vị: chu kì bán rã.`,
     },
     { type: "heading", text: "Chu kì bán rã" },
     {

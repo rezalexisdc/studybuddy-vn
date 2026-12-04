@@ -17,7 +17,7 @@ export default {
     {
       type: "figure",
       svg: r`<svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="250" y1="20" x2="250" y2="180" stroke-width="3"/><g stroke-width="1"><line x1="250" y1="40" x2="264" y2="26"/><line x1="250" y1="65" x2="264" y2="51"/><line x1="250" y1="90" x2="264" y2="76"/><line x1="250" y1="115" x2="264" y2="101"/><line x1="250" y1="140" x2="264" y2="126"/><line x1="250" y1="165" x2="264" y2="151"/></g><circle cx="110" cy="70" r="8" fill="currentColor"/><line x1="124" y1="70" x2="196" y2="70" stroke-width="2"/><path d="M204 70l-10 -5v10z" fill="currentColor"/><circle cx="170" cy="140" r="8" fill="currentColor"/><line x1="156" y1="140" x2="84" y2="140" stroke-width="2"/><path d="M76 140l10 -5v10z" fill="currentColor"/><g font-size="13" fill="currentColor" stroke="none"><text x="24" y="40">Trước va chạm</text><text x="24" y="112">Sau va chạm</text><text x="150" y="60">v</text><text x="112" y="130">v</text><text x="270" y="100" transform="rotate(90 270 100)">thành bình</text></g></svg>`,
-      caption: r`Một phân tử khối lượng $m$ bay vuông góc tới thành bình với tốc độ $v$ rồi bật ngược lại với cùng tốc độ. Động lượng của nó đổi chiều, độ biến thiên có độ lớn $2mv$.`,
+      caption: r`Một phân tử khối lượng m bay vuông góc tới thành bình với tốc độ v rồi bật ngược lại với cùng tốc độ. Động lượng của nó đổi chiều, độ biến thiên có độ lớn 2mv.`,
     },
     {
       type: "text",

@@ -46,7 +46,7 @@ export default {
     {
       type: "figure",
       svg: r`<svg viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="40" y1="170" x2="305" y2="170"/><path d="M307 170l-9 -4v8z" fill="currentColor"/><line x1="40" y1="170" x2="40" y2="8"/><path d="M40 6l-4 9h8z" fill="currentColor"/><line x1="40" y1="170" x2="85" y2="128" stroke-dasharray="6 4"/><line x1="85" y1="128" x2="190" y2="30" stroke-width="2"/><line x1="40" y1="170" x2="88" y2="152" stroke-dasharray="6 4"/><line x1="88" y1="152" x2="280" y2="80" stroke-width="2"/><g stroke-width="1" stroke-dasharray="3 3"><line x1="160" y1="170" x2="160" y2="58"/><line x1="40" y1="58" x2="160" y2="58"/><line x1="40" y1="125" x2="160" y2="125"/></g><g fill="currentColor" stroke="none"><circle cx="160" cy="58" r="3.5"/><circle cx="160" cy="125" r="3.5"/></g><g font-size="13" fill="currentColor" stroke="none"><text x="28" y="186">0</text><text x="156" y="188">T</text><text x="20" y="62">p₁</text><text x="20" y="129">p₂</text><text x="196" y="30">V₁</text><text x="286" y="80">V₂</text><text x="266" y="160">T (K)</text><text x="48" y="14">p</text></g></svg>`,
-      caption: r`Hai đường đẳng tích của cùng một lượng khí trong hệ $(p, T)$. Ở cùng nhiệt độ $T$, đường $V_1$ có áp suất lớn hơn nên $V_1 < V_2$: đường càng dốc ứng với thể tích càng nhỏ.`,
+      caption: r`Hai đường đẳng tích của cùng một lượng khí trong hệ (p, T). Ở cùng nhiệt độ T, đường V₁ có áp suất lớn hơn nên V₁ < V₂: đường càng dốc ứng với thể tích càng nhỏ.`,
     },
     {
       type: "table",
