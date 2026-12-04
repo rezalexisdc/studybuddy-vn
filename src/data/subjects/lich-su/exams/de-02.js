@@ -355,7 +355,7 @@ export default {
           text: "Việt Nam gia nhập ASEAN khi tổ chức này đã có đủ mười nước thành viên.",
           answer: false,
           explain:
-            "Khi Việt Nam gia nhập, ASEAN mới có bảy thành viên. Tư liệu cho biết Việt Nam còn ủng hộ kết nạp Lào, Mi-an-ma (1997) và Cam-pu-chia (1999). Đến năm 1999, ASEAN mới có mười thành viên.",
+            "Tính cả Việt Nam, năm 1995 ASEAN mới có bảy thành viên. Tư liệu cho biết Việt Nam còn ủng hộ kết nạp Lào, Mi-an-ma (1997) và Cam-pu-chia (1999). Đến năm 1999, ASEAN mới có mười thành viên.",
         },
         {
           text: "Việc Việt Nam gia nhập ASEAN vừa góp phần chuyển quan hệ ở Đông Nam Á từ đối đầu sang hợp tác, vừa phù hợp với chủ trương đa phương hoá, đa dạng hoá quan hệ đối ngoại của thời kì Đổi mới.",

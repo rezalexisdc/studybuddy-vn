@@ -137,13 +137,13 @@ export default {
       q: "Trong Lời kêu gọi ngày 17-7-1966, khi đế quốc Mỹ mở rộng chiến tranh ra cả nước, Chủ tịch Hồ Chí Minh đã nêu chân lí nào?",
       options: [
         "“Dân ta phải biết sử ta”",
-        "“Đem sức ta mà giải phóng cho ta”",
-        "“Thà hi sinh tất cả, chứ nhất định không chịu mất nước”",
+        "“Đem sức ta mà tự giải phóng cho ta”",
+        "“Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ”",
         "“Không có gì quý hơn độc lập, tự do”",
       ],
       answer: 3,
       explain:
-        "“Không có gì quý hơn độc lập, tự do” được nêu trong Lời kêu gọi ngày 17-7-1966 và trở thành ý chí của cả dân tộc trong kháng chiến chống Mỹ. Câu “Thà hi sinh tất cả...” thuộc Lời kêu gọi toàn quốc kháng chiến năm 1946, thời chống Pháp.",
+        "“Không có gì quý hơn độc lập, tự do” được nêu trong Lời kêu gọi ngày 17-7-1966 và trở thành ý chí của cả dân tộc trong kháng chiến chống Mỹ. Câu “Chúng ta thà hy sinh tất cả...” thuộc Lời kêu gọi toàn quốc kháng chiến năm 1946, thời chống Pháp.",
     },
     {
       q: "Ý nghĩa quan trọng nhất của Hiến chương ASEAN (kí năm 2007, có hiệu lực năm 2008) là",
@@ -322,7 +322,7 @@ export default {
           text: "Lời kêu gọi dùng cả cuốc, thuổng, gậy gộc làm vũ khí cho thấy cuộc kháng chiến được xác định là dựa chủ yếu vào vũ khí viện trợ từ bên ngoài.",
           answer: false,
           explain:
-            "Ngược lại: “ai có gì dùng nấy” thể hiện tinh thần dựa vào sức mình là chính, mỗi người dân là một chiến sĩ. Đó là mầm mống của đường lối kháng chiến toàn dân, tự lực cánh sinh.",
+            "Ngược lại: việc ai có gì dùng nấy thể hiện tinh thần dựa vào sức mình là chính, mỗi người dân là một chiến sĩ. Đó là mầm mống của đường lối kháng chiến toàn dân, tự lực cánh sinh.",
         },
       ],
     },
