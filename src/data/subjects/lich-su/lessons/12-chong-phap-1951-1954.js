@@ -53,7 +53,7 @@ export default {
     { type: "heading", text: "Chiến dịch Điện Biên Phủ (1954)" },
     {
       type: "text",
-      text: "Na-va quyết định xây dựng Điện Biên Phủ thành tập đoàn cứ điểm mạnh nhất Đông Dương, với 49 cứ điểm chia làm ba phân khu và khoảng 16 200 quân. Pháp và Mỹ coi đây là “pháo đài không thể công phá”, sẵn sàng “nghiền nát” chủ lực của ta. Điện Biên Phủ trở thành trung tâm của kế hoạch Na-va.",
+      text: "Na-va quyết định xây dựng Điện Biên Phủ thành tập đoàn cứ điểm mạnh nhất Đông Dương, với 49 cứ điểm chia làm ba phân khu và khoảng 16 200 quân. Pháp và Mỹ coi đây là “một pháo đài bất khả xâm phạm”, sẵn sàng nghiền nát chủ lực của ta. Điện Biên Phủ trở thành trung tâm của kế hoạch Na-va.",
     },
     {
       type: "text",

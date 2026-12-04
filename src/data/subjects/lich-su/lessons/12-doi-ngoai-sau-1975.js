@@ -145,7 +145,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Giữa thập niên 80, Việt Nam bị bao vây, cấm vận, trong khi viện trợ từ Liên Xô và Đông Âu giảm dần. Từ sau Đại hội VI (12-1986), Đảng từng bước đổi mới tư duy đối ngoại theo hướng thêm bạn, bớt thù. Đại hội VII (6-1991) tuyên bố Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển. Nhờ đó, Việt Nam bình thường hóa quan hệ với Trung Quốc năm 1991, với Mỹ năm 1995, gia nhập ASEAN năm 1995, tham gia APEC năm 1998 và trở thành thành viên Tổ chức Thương mại Thế giới năm 2007.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Giữa thập niên 80, Việt Nam bị bao vây, cấm vận, trong khi kinh tế trong nước lâm vào khủng hoảng. Từ sau Đại hội VI (12-1986), Đảng từng bước đổi mới tư duy đối ngoại theo hướng thêm bạn, bớt thù. Đại hội VII (6-1991) tuyên bố Việt Nam muốn là bạn với tất cả các nước trong cộng đồng thế giới, phấn đấu vì hòa bình, độc lập và phát triển. Nhờ đó, Việt Nam bình thường hóa quan hệ với Trung Quốc năm 1991, với Mỹ năm 1995, gia nhập ASEAN năm 1995, tham gia APEC năm 1998 và trở thành thành viên Tổ chức Thương mại Thế giới năm 2007.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo đoạn tư liệu, Việt Nam tham gia APEC trước khi gia nhập ASEAN.",

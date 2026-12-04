@@ -77,7 +77,7 @@ export default {
       items: [
         "Năm 1941: Mặt trận Việt Minh ra đời, tuyên bố đứng về phía Đồng minh chống phát xít.",
         "Năm 1942 và năm 1945: Hồ Chí Minh hai lần sang Trung Quốc để liên lạc với các lực lượng Đồng minh.",
-        "Năm 1945: Việt Minh cứu giúp phi công Mỹ gặp nạn, hợp tác với lực lượng Mỹ ở Trung Quốc để chống Nhật.",
+        "Cuối năm 1944: Việt Minh cứu giúp phi công Mỹ gặp nạn ở Cao Bằng. Năm 1945: hợp tác với lực lượng Mỹ ở Trung Quốc để chống Nhật.",
         "Tháng 8-1945: Đảng quyết định giành chính quyền trước khi quân Đồng minh vào Đông Dương, để đón họ với tư cách người làm chủ đất nước.",
       ],
     },
@@ -133,7 +133,7 @@ export default {
         "Đứng về phía các nước Đồng minh để chống phát xít.",
       ],
       answer: 0,
-      explain: "Phan Bội Châu sang Nhật Bản, Trung Quốc; Phan Châu Trinh sang Pháp: cả hai đều ra nước ngoài tìm sự ủng hộ cho việc cứu nước. Khi đó Việt Nam chưa có nhà nước độc lập, Quốc tế Cộng sản (1919) và phe Đồng minh chống phát xít đều chưa xuất hiện.",
+      explain: "Phan Bội Châu sang Nhật Bản, Trung Quốc; Phan Châu Trinh sang Pháp: cả hai đều ra nước ngoài tìm sự ủng hộ cho việc cứu nước. Khi đó Việt Nam chưa có nhà nước độc lập. Hai ông không dựa vào Quốc tế Cộng sản, còn phe Đồng minh chống phát xít đến Chiến tranh thế giới thứ hai mới có.",
     },
     {
       kind: "choice",
@@ -149,7 +149,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Khi Chiến tranh thế giới thứ hai lan rộng, Đảng Cộng sản Đông Dương xác định cách mạng Việt Nam là một bộ phận của lực lượng dân chủ chống phát xít. Mặt trận Việt Minh, ra đời năm 1941, tuyên bố đứng về phía Đồng minh. Hồ Chí Minh hai lần sang Trung Quốc để tìm cách liên lạc với các lực lượng Đồng minh ở đó. Năm 1945, Việt Minh giúp đỡ phi công Mỹ gặp nạn và hợp tác với lực lượng Mỹ trong việc chống Nhật. Tuy vậy, Đảng luôn nhấn mạnh phải dựa vào sức mình là chính và phải giành chính quyền trước khi quân Đồng minh vào Đông Dương.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Khi Chiến tranh thế giới thứ hai lan rộng, Đảng Cộng sản Đông Dương xác định cách mạng Việt Nam là một bộ phận của lực lượng dân chủ chống phát xít. Mặt trận Việt Minh, ra đời năm 1941, tuyên bố đứng về phía Đồng minh. Hồ Chí Minh hai lần sang Trung Quốc để tìm cách liên lạc với các lực lượng Đồng minh ở đó. Việt Minh cứu giúp phi công Mỹ gặp nạn (cuối năm 1944) và hợp tác với lực lượng Mỹ trong việc chống Nhật (năm 1945). Tuy vậy, Đảng luôn nhấn mạnh phải dựa vào sức mình là chính và phải giành chính quyền trước khi quân Đồng minh vào Đông Dương.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Mặt trận Việt Minh tuyên bố đứng về phía Đồng minh trong cuộc chiến chống phát xít.",

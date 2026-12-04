@@ -159,7 +159,7 @@ export default {
     },
     {
       kind: "tf",
-      q: "Đọc đoạn tư liệu sau: “Giữa tháng 8-1945, phát xít Nhật đầu hàng Đồng minh. Quân Nhật ở Đông Dương mất tinh thần, chính phủ thân Nhật hoang mang. Trong khi đó, quân Đồng minh chưa kịp vào Đông Dương để giải giáp quân Nhật. Nhận rõ tình hình, Trung ương Đảng và Tổng bộ Việt Minh lập tức thành lập Uỷ ban Khởi nghĩa toàn quốc và phát lệnh Tổng khởi nghĩa. Lực lượng cách mạng đã được chuẩn bị từ nhiều năm trước, nên khi lệnh ban ra, nhân dân cả nước nhất tề nổi dậy. Chỉ trong khoảng nửa tháng, chính quyền đã về tay nhân dân, trước khi quân Đồng minh đặt chân tới.” (Tư liệu do StudyBuddy biên soạn)",
+      q: "Đọc đoạn tư liệu sau: “Giữa tháng 8-1945, phát xít Nhật đầu hàng Đồng minh. Quân Nhật ở Đông Dương mất tinh thần, chính phủ thân Nhật hoang mang. Trong khi đó, quân Đồng minh chưa kịp vào Đông Dương để giải giáp quân Nhật. Ngay từ khi được tin Nhật sắp đầu hàng, Trung ương Đảng và Tổng bộ Việt Minh đã thành lập Uỷ ban Khởi nghĩa toàn quốc và phát lệnh Tổng khởi nghĩa. Lực lượng cách mạng đã được chuẩn bị từ nhiều năm trước, nên khi lệnh ban ra, nhân dân cả nước nhất tề nổi dậy. Chỉ trong khoảng nửa tháng, chính quyền đã về tay nhân dân, trước khi quân Đồng minh đặt chân tới.” (Tư liệu do StudyBuddy biên soạn)",
       statements: [
         {
           text: "Theo đoạn tư liệu, khi Tổng khởi nghĩa nổ ra, quân Đồng minh đã có mặt ở Đông Dương để giải giáp quân Nhật.",
