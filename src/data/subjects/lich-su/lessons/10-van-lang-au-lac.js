@@ -30,7 +30,7 @@ export default {
     { type: "heading", text: "Nhà nước Văn Lang và Âu Lạc" },
     {
       type: "text",
-      text: "Khoảng thế kỉ VII trước Công nguyên, nhà nước Văn Lang ra đời. Đứng đầu là Hùng Vương, giúp việc có các Lạc hầu. Cả nước chia thành 15 bộ, mỗi bộ do một Lạc tướng cai quản. Dưới bộ là các chiềng, chạ (làng), đứng đầu là Bồ chính. Nhà nước chưa có luật pháp thành văn và chưa có chữ viết.",
+      text: "Khoảng thế kỉ VII trước Công nguyên, nhà nước Văn Lang ra đời. Đứng đầu là Hùng Vương, giúp việc có các Lạc hầu. Cả nước chia thành 15 bộ, mỗi bộ do một Lạc tướng cai quản. Dưới bộ là các chiềng, chạ (làng), đứng đầu là Bồ chính. Nhà nước chưa có luật pháp thành văn.",
     },
     {
       type: "text",
@@ -84,11 +84,11 @@ export default {
     },
     {
       type: "example",
-      q: "So với nhà nước Văn Lang, nhà nước Âu Lạc có điểm tiến bộ nào sau đây? A. Đã ban hành bộ luật thành văn đầu tiên. B. Có quân đội mạnh với vũ khí tốt và thành Cổ Loa kiên cố. C. Đã bỏ các chức Lạc hầu, Lạc tướng. D. Bắt đầu dùng chữ viết riêng để ghi chép.",
+      q: "So với nhà nước Văn Lang, nhà nước Âu Lạc có điểm tiến bộ nào sau đây? A. Đã ban hành bộ luật thành văn đầu tiên. B. Có quân đội mạnh với vũ khí tốt và thành Cổ Loa kiên cố. C. Đã bỏ các chức Lạc hầu, Lạc tướng. D. Tổ chức các khoa thi để chọn quan lại.",
       steps: [
         "Câu hỏi yêu cầu so sánh: tìm điều Âu Lạc có mà Văn Lang chưa có.",
         "Nhớ lại: Âu Lạc kế thừa bộ máy thời Văn Lang, vẫn có Lạc hầu, Lạc tướng. Điểm mới là lãnh thổ rộng hơn, quân đội mạnh, có nỏ bắn nhiều mũi tên một lần và thành Cổ Loa.",
-        "Loại C vì các chức Lạc hầu, Lạc tướng vẫn được giữ. Loại A và D vì cả Văn Lang và Âu Lạc đều chưa có luật thành văn và chưa có chữ viết.",
+        "Loại C vì các chức Lạc hầu, Lạc tướng vẫn được giữ. Loại A và D vì thời Văn Lang, Âu Lạc đều chưa có luật thành văn và chưa có thi cử. Những việc này đến thời Đại Việt mới có.",
         "Chọn B: quân đội mạnh với vũ khí tốt và thành Cổ Loa kiên cố.",
       ],
     },
@@ -157,9 +157,9 @@ export default {
           explain: "Muốn đúc trống lớn, thành mỏng, hoa văn sắc nét thì phải giỏi pha hợp kim và làm khuôn. Đây là đỉnh cao của nghề đúc đồng thời Đông Sơn.",
         },
         {
-          text: "Vì người Việt cổ chưa có chữ viết, hoa văn trên trống đồng không giúp ích gì cho việc tìm hiểu đời sống của họ.",
+          text: "Hoa văn trên trống đồng chỉ có giá trị trang trí, không giúp ích cho việc tìm hiểu đời sống của người Việt cổ.",
           answer: false,
-          explain: "Chính vì chưa có chữ viết để lại, hoa văn trên trống đồng càng là nguồn sử liệu hiện vật quý: nó cho biết về nhà ở, lao động, lễ hội, tín ngưỡng, vũ khí của người Việt cổ.",
+          explain: "Thời kì này không để lại sách vở ghi chép, nên hoa văn trên trống đồng là nguồn sử liệu hiện vật quý: nó cho biết về nhà ở, lao động, lễ hội, tín ngưỡng, vũ khí của người Việt cổ.",
         },
       ],
     },

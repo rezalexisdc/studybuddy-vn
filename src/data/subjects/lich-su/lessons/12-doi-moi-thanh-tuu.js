@@ -11,7 +11,7 @@ export default {
     { type: "heading", text: "Nhìn chung: đất nước thay đổi thế nào?" },
     {
       type: "text",
-      text: "Trước Đổi mới, Việt Nam là một nước nghèo, thiếu lương thực, bị bao vây, cấm vận. Sau gần bốn mươi năm, Việt Nam đã ra khỏi khủng hoảng, trở thành nước đang phát triển có thu nhập trung bình và hội nhập sâu với thế giới. Để dễ nhớ, hãy xếp thành tựu vào năm lĩnh vực.",
+      text: "Trước Đổi mới, Việt Nam là một nước nghèo, thiếu lương thực, bị bao vây, cấm vận. Sau bốn mươi năm, Việt Nam đã ra khỏi khủng hoảng, trở thành nước đang phát triển có thu nhập trung bình và hội nhập sâu với thế giới. Để dễ nhớ, hãy xếp thành tựu vào năm lĩnh vực.",
     },
     {
       type: "table",
@@ -59,7 +59,7 @@ export default {
     {
       type: "list",
       items: [
-        "Xoá đói giảm nghèo: tỉ lệ hộ nghèo giảm từ hơn 58% (năm 1993) xuống còn dưới 3% (năm 2021). Việt Nam được Liên hợp quốc đánh giá là một điểm sáng về giảm nghèo.",
+        "Xoá đói giảm nghèo: tỉ lệ hộ nghèo giảm từ hơn 58% (năm 1993) xuống còn dưới 3% (năm 2021), tính theo chuẩn nghèo của từng thời kì. Việt Nam được Liên hợp quốc đánh giá là một điểm sáng về giảm nghèo.",
         "Giáo dục: cả nước đã hoàn thành phổ cập giáo dục tiểu học, rồi phổ cập giáo dục trung học cơ sở; quy mô và chất lượng giáo dục được nâng lên.",
         "Y tế và đời sống: mạng lưới y tế mở rộng đến tuyến cơ sở, tuổi thọ trung bình tăng, thu nhập và mức sống của người dân được nâng lên rõ rệt.",
         "Văn hoá: xây dựng nền văn hoá tiên tiến, đậm đà bản sắc dân tộc. Nhiều di sản của Việt Nam được UNESCO ghi danh; giao lưu văn hoá với thế giới ngày càng rộng.",

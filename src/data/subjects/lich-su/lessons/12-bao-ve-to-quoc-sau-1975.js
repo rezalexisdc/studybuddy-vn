@@ -68,7 +68,7 @@ export default {
     { type: "heading", text: "Bảo vệ chủ quyền biển, đảo ở Biển Đông" },
     {
       type: "text",
-      text: "Việt Nam có chủ quyền với quần đảo Hoàng Sa và quần đảo Trường Sa. Tháng 1-1974, Trung Quốc dùng vũ lực chiếm toàn bộ quần đảo Hoàng Sa. Tháng 4-1975, Hải quân nhân dân Việt Nam cùng lực lượng vũ trang Quân khu 5 giải phóng các đảo thuộc quần đảo Trường Sa do quân đội Sài Gòn đóng giữ. Từ đó, Nhà nước Việt Nam thống nhất tiếp tục quản lí Trường Sa và kiên trì khẳng định chủ quyền với cả hai quần đảo.",
+      text: "Việt Nam có chủ quyền với quần đảo Hoàng Sa và quần đảo Trường Sa. Tháng 1-1974, Trung Quốc dùng vũ lực đánh chiếm trái phép quần đảo Hoàng Sa. Tháng 4-1975, Hải quân nhân dân Việt Nam cùng lực lượng vũ trang Quân khu 5 giải phóng các đảo thuộc quần đảo Trường Sa do quân đội Sài Gòn đóng giữ. Từ đó, Nhà nước Việt Nam thống nhất tiếp tục quản lí Trường Sa và kiên trì khẳng định chủ quyền với cả hai quần đảo.",
     },
     {
       type: "table",

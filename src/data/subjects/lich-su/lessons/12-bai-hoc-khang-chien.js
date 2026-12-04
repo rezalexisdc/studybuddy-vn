@@ -11,11 +11,11 @@ export default {
     { type: "heading", text: "Vì sao phải rút ra bài học?" },
     {
       type: "text",
-      text: "Từ năm 1945 đến nay, nhân dân Việt Nam đã trải qua kháng chiến chống thực dân Pháp (1945 - 1954), kháng chiến chống Mỹ, cứu nước (1954 - 1975) và các cuộc chiến đấu bảo vệ biên giới, biển đảo sau năm 1975. Đối thủ đều mạnh hơn hẳn về kinh tế và vũ khí.",
+      text: "Từ năm 1945 đến nay, nhân dân Việt Nam đã trải qua kháng chiến chống thực dân Pháp (1945 - 1954), kháng chiến chống Mỹ, cứu nước (1954 - 1975) và các cuộc chiến đấu bảo vệ biên giới, biển đảo sau năm 1975. Trong hai cuộc kháng chiến chống Pháp và chống Mỹ, đối thủ mạnh hơn hẳn về kinh tế và vũ khí.",
     },
     {
       type: "text",
-      text: "Một nước nhỏ thắng được những kẻ thù lớn thì không thể do may mắn. Đằng sau các chiến thắng là những nguyên nhân lặp đi lặp lại. Gọi tên được chúng chính là rút ra bài học lịch sử. Chương trình nêu bốn bài học cơ bản.",
+      text: "Một nước nhỏ thắng được những kẻ thù lớn thì không thể do may mắn. Đằng sau các chiến thắng là những nguyên nhân lặp đi lặp lại. Gọi tên được chúng chính là rút ra bài học lịch sử. Bài này gom lại thành bốn bài học cơ bản.",
     },
     {
       type: "table",
