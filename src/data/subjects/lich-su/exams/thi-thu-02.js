@@ -269,14 +269,14 @@ export default {
     {
       q: "Các kế hoạch Rơ-ve (1949), Đờ Lát đờ Tát-xi-nhi (1950) và Na-va (1953) của thực dân Pháp trong chiến tranh xâm lược Đông Dương có điểm chung nào sau đây?",
       options: [
-        "Đều dựa vào viện trợ của Mỹ và nhằm giành thắng lợi quân sự để sớm kết thúc chiến tranh.",
+        "Đều có sự can thiệp, giúp đỡ của Mỹ và nhằm giành thắng lợi quân sự để sớm kết thúc chiến tranh.",
         "Đều được đề ra sau khi Pháp đã mất quyền chủ động chiến lược trên chiến trường chính Bắc Bộ.",
         "Đều lấy việc khoá chặt biên giới Việt - Trung làm nội dung trọng tâm.",
         "Đều bị phá sản bởi một chiến dịch tiến công của ta vào tập đoàn cứ điểm.",
       ],
       answer: 0,
       explain:
-        "Cả ba kế hoạch đều có sự giúp đỡ của Mỹ và đều mong giành thắng lợi quân sự để kết thúc chiến tranh. Kế hoạch Rơ-ve ra đời trước khi Pháp mất quyền chủ động (1950); khoá biên giới Việt - Trung chỉ có ở kế hoạch Rơ-ve; đánh tập đoàn cứ điểm chỉ gắn với kế hoạch Na-va (Điện Biên Phủ).",
+        "Cả ba kế hoạch đều có sự can thiệp, giúp đỡ của Mỹ (kế hoạch Rơ-ve được đề ra với sự đồng ý của Mỹ) và đều mong giành thắng lợi quân sự để kết thúc chiến tranh. Kế hoạch Rơ-ve ra đời trước khi Pháp mất quyền chủ động (1950); khoá biên giới Việt - Trung chỉ có ở kế hoạch Rơ-ve; đánh tập đoàn cứ điểm chỉ gắn với kế hoạch Na-va (Điện Biên Phủ).",
     },
     {
       q: "So với Hội nghị Giơ-ne-vơ năm 1954 về Đông Dương, cuộc đấu tranh ngoại giao ở Hội nghị Pa-ri (1968 - 1973) có điểm khác nào sau đây?",

@@ -107,7 +107,7 @@ export default {
     },
     {
       type: "example",
-      q: "Trong những năm đầu Đổi mới, nhiều sáng kiến xuất phát từ cơ sở như khoán sản phẩm trong nông nghiệp được Đảng tổng kết và nhân rộng thành chính sách chung. Thực tế đó phản ánh rõ nhất bài học kinh nghiệm nào của công cuộc Đổi mới?",
+      q: "Trước và trong những năm đầu Đổi mới, nhiều sáng kiến xuất phát từ cơ sở như khoán sản phẩm trong nông nghiệp được Đảng tổng kết và nhân rộng thành chính sách chung. Thực tế đó phản ánh rõ nhất bài học kinh nghiệm nào của công cuộc Đổi mới?",
       steps: [
         "Tìm ý chính của dẫn chứng: sáng kiến đến từ người dân, từ cơ sở, sau đó được Đảng tiếp thu.",
         "Đối chiếu với bốn bài học: mục tiêu; cách làm toàn diện, có bước đi; vì dân và phát huy sáng tạo của dân; nội lực với ngoại lực.",
@@ -185,14 +185,14 @@ export default {
           explain: "Tư liệu chỉ nói năm 2008 Việt Nam ra khỏi nhóm nước thu nhập thấp, tức là trở thành nước có thu nhập trung bình. Trở thành nước phát triển, thu nhập cao là mục tiêu của tương lai.",
         },
         {
-          text: "Việc sản lượng lúa tăng nhanh sau khi nông dân được chủ động sản xuất cho thấy Đổi mới đã phát huy được vai trò sáng tạo của nhân dân.",
-          answer: true,
-          explain: "Khi người nông dân được trao quyền chủ động và hưởng thành quả lao động, họ hăng hái sản xuất. Điều này minh chứng cho bài học đổi mới phải dựa vào nhân dân, phát huy vai trò chủ động, sáng tạo của nhân dân.",
-        },
-        {
           text: "Tư liệu cho thấy công cuộc Đổi mới đã giải quyết xong mọi vấn đề kinh tế - xã hội của Việt Nam.",
           answer: false,
           explain: "Câu cuối của tư liệu nêu rõ vẫn còn những thách thức: khoảng cách giàu nghèo giữa các vùng, ô nhiễm môi trường và chất lượng tăng trưởng.",
+        },
+        {
+          text: "Từ tư liệu có thể rút ra: trao quyền chủ động cho người nông dân là một cách phát huy vai trò chủ động, sáng tạo của nhân dân trong Đổi mới.",
+          answer: true,
+          explain: "Khi người nông dân được trao quyền chủ động và hưởng thành quả lao động, họ hăng hái sản xuất. Điều này minh chứng cho bài học đổi mới phải dựa vào nhân dân, phát huy vai trò chủ động, sáng tạo của nhân dân.",
         },
       ],
     },
