@@ -126,14 +126,19 @@ export default {
       q: r`Khí hóa lỏng (LPG) dùng để đun nấu có thành phần chính là propane và butane.`,
       statements: [
         {
+          text: r`Propane và butane làm mất màu dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường.`,
+          answer: false,
+          explain: r`Alkane không phản ứng với dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường vì các liên kết trong phân tử rất bền.`,
+        },
+        {
           text: r`Propane và butane là hai chất đồng đẳng của nhau.`,
           answer: true,
           explain: r`Cả hai đều là alkane, hơn kém nhau một nhóm $\mathrm{CH_2}$.`,
         },
         {
-          text: r`Propane và butane làm mất màu dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường.`,
+          text: r`Khi đốt cháy hoàn toàn một alkane, số mol $\mathrm{H_2O}$ thu được nhỏ hơn số mol $\mathrm{CO_2}$.`,
           answer: false,
-          explain: r`Alkane không phản ứng với dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường vì các liên kết trong phân tử rất bền.`,
+          explain: r`Alkane $\mathrm{C}_n\mathrm{H}_{2n+2}$ cháy cho n mol $\mathrm{CO_2}$ và (n + 1) mol $\mathrm{H_2O}$, nên số mol nước luôn lớn hơn.`,
         },
         {
           text: r`Đốt cháy hoàn toàn 1 mol propane cần đúng 5 mol $\mathrm{O_2}$.`,
@@ -142,11 +147,6 @@ export default {
             r`Phương trình: $\mathrm{C_3H_8 + 5O_2 \xrightarrow{t^\circ} 3CO_2 + 4H_2O}$.`,
             r`Kiểm tra O: vế phải có $3 \cdot 2 + 4 = 10$ nguyên tử O, tức 5 phân tử $\mathrm{O_2}$. Phát biểu đúng.`,
           ],
-        },
-        {
-          text: r`Khi đốt cháy hoàn toàn một alkane, số mol $\mathrm{H_2O}$ thu được nhỏ hơn số mol $\mathrm{CO_2}$.`,
-          answer: false,
-          explain: r`Alkane $\mathrm{C}_n\mathrm{H}_{2n+2}$ cháy cho n mol $\mathrm{CO_2}$ và (n + 1) mol $\mathrm{H_2O}$, nên số mol nước luôn lớn hơn.`,
         },
       ],
     },

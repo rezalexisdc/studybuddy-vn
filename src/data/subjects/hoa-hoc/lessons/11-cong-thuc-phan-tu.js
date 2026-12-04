@@ -107,20 +107,20 @@ export default {
           ],
         },
         {
+          text: r`Phần trăm khối lượng carbon trong X là khoảng 52,17%.`,
+          answer: true,
+          steps: [
+            r`Trong 4,6 g X có 2,4 g C.`,
+            r`$\%\mathrm{C} = \dfrac{2{,}4}{4{,}6} \cdot 100\% \approx 52{,}17\%$. Phát biểu đúng.`,
+          ],
+        },
+        {
           text: r`Công thức đơn giản nhất của X là $\mathrm{CH_3O}$.`,
           answer: false,
           steps: [
             r`$n_\mathrm{O} = 1{,}6 : 16 = 0{,}1$ mol.`,
             r`$x : y : z = 0{,}2 : 0{,}6 : 0{,}1 = 2 : 6 : 1$.`,
             r`Công thức đơn giản nhất là $\mathrm{C_2H_6O}$, không phải $\mathrm{CH_3O}$. Phát biểu sai.`,
-          ],
-        },
-        {
-          text: r`Phần trăm khối lượng carbon trong X là khoảng 52,17%.`,
-          answer: true,
-          steps: [
-            r`Trong 4,6 g X có 2,4 g C.`,
-            r`$\%\mathrm{C} = \dfrac{2{,}4}{4{,}6} \cdot 100\% \approx 52{,}17\%$. Phát biểu đúng.`,
           ],
         },
         {

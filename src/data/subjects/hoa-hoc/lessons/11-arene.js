@@ -129,14 +129,14 @@ export default {
           explain: r`Toluene $\mathrm{C_7H_8}$ hơn benzene $\mathrm{C_6H_6}$ một nhóm $\mathrm{CH_2}$ và có cùng kiểu vòng benzene.`,
         },
         {
-          text: r`Benzene làm mất màu dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường.`,
-          answer: false,
-          explain: r`Vòng benzene rất bền, không bị $\mathrm{KMnO_4}$ oxi hóa kể cả khi đun nóng.`,
-        },
-        {
           text: r`Toluene tham gia phản ứng nitro hóa dễ hơn benzene.`,
           answer: true,
           explain: r`Nhóm alkyl gắn vào vòng làm vòng phản ứng thế dễ hơn.`,
+        },
+        {
+          text: r`Benzene làm mất màu dung dịch $\mathrm{KMnO_4}$ ở nhiệt độ thường.`,
+          answer: false,
+          explain: r`Vòng benzene rất bền, không bị $\mathrm{KMnO_4}$ oxi hóa kể cả khi đun nóng.`,
         },
         {
           text: r`Đun toluene với dung dịch $\mathrm{KMnO_4}$, rồi acid hóa sản phẩm, thu được phenol.`,

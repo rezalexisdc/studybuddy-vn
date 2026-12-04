@@ -117,14 +117,14 @@ export default {
       q: r`Một nhóm học sinh làm thí nghiệm với chloroethane $\mathrm{CH_3CH_2Cl}$ và 2-chloropropane $\mathrm{CH_3CHClCH_3}$.`,
       statements: [
         {
-          text: r`Đun chloroethane với dung dịch $\mathrm{NaOH}$ (dung môi nước) thu được ethanol.`,
-          answer: true,
-          explain: r`Nhóm $\mathrm{-OH}$ thế nguyên tử Cl: $\mathrm{CH_3CH_2Cl + NaOH \to CH_3CH_2OH + NaCl}$.`,
-        },
-        {
           text: r`Nhỏ dung dịch $\mathrm{AgNO_3}$ trực tiếp vào chloroethane thấy ngay kết tủa trắng.`,
           answer: false,
           explain: r`Cl trong chloroethane liên kết cộng hóa trị với carbon, không ở dạng ion $\mathrm{Cl^-}$, nên không tạo kết tủa $\mathrm{AgCl}$.`,
+        },
+        {
+          text: r`Đun chloroethane với dung dịch $\mathrm{NaOH}$ (dung môi nước) thu được ethanol.`,
+          answer: true,
+          explain: r`Nhóm $\mathrm{-OH}$ thế nguyên tử Cl: $\mathrm{CH_3CH_2Cl + NaOH \to CH_3CH_2OH + NaCl}$.`,
         },
         {
           text: r`Đun chloroethane với $\mathrm{KOH}$ trong ethanol thu được ethylene.`,

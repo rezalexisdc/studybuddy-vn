@@ -107,14 +107,14 @@ export default {
       q: r`Xét hai chất $\mathrm{CH_3CH_2CH_2CH_3}$ (butane) và $\mathrm{CH_3CH(CH_3)CH_3}$ (isobutane).`,
       statements: [
         {
-          text: r`Hai chất có cùng công thức phân tử $\mathrm{C_4H_{10}}$.`,
-          answer: true,
-          explain: r`Cả hai đều có 4 nguyên tử C và 10 nguyên tử H.`,
-        },
-        {
           text: r`Hai chất là đồng đẳng của nhau.`,
           answer: false,
           explain: r`Đồng đẳng phải hơn kém nhau nhóm $\mathrm{CH_2}$. Hai chất cùng công thức phân tử nên là đồng phân, không phải đồng đẳng.`,
+        },
+        {
+          text: r`Hai chất có cùng công thức phân tử $\mathrm{C_4H_{10}}$.`,
+          answer: true,
+          explain: r`Cả hai đều có 4 nguyên tử C và 10 nguyên tử H.`,
         },
         {
           text: r`Hai chất là đồng phân mạch carbon.`,

@@ -99,14 +99,14 @@ export default {
           explain: r`Ethanol sôi thấp hơn nước (100 °C) nên bay hơi nhiều hơn ở giai đoạn đầu; phần cất được giàu ethanol.`,
         },
         {
-          text: r`Nước làm lạnh được cho vào ống sinh hàn ở đầu cao và ra ở đầu thấp.`,
-          answer: false,
-          explain: r`Nước đi vào ở đầu thấp và ra ở đầu cao, ngược chiều với dòng hơi, để ống sinh hàn luôn đầy nước.`,
-        },
-        {
           text: r`Bầu nhiệt kế đặt ngang chỗ nhánh dẫn hơi để đo nhiệt độ của hơi đi sang ống sinh hàn.`,
           answer: true,
           explain: r`Đặt như vậy, nhiệt kế cho biết nhiệt độ của hơi đang được cất, nhờ đó biết đang thu chất nào.`,
+        },
+        {
+          text: r`Nước làm lạnh được cho vào ống sinh hàn ở đầu cao và ra ở đầu thấp.`,
+          answer: false,
+          explain: r`Nước đi vào ở đầu thấp và ra ở đầu cao, ngược chiều với dòng hơi, để ống sinh hàn luôn đầy nước.`,
         },
         {
           text: r`Chưng cất cũng là cách tốt nhất để tách muối ăn ra khỏi nước muối.`,
