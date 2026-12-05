@@ -24,8 +24,24 @@ GitHub is the cloud copy of the code, so push often. Secrets that git ignores (`
 
 ## Subjects
 `src/data/subjects.js` lists the subjects grouped the way the THPT graduation exam groups them (2018 curriculum,
-from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home), `/mon/:slug` (subject page with
-Lớp 10/11/12 tabs; no content yet), `/admin` + `/admin/users` (admin only).
+from 2025): compulsory Toán + Ngữ văn, plus 2 electives. Routes: `/` (Home), `/mon/:slug` (subject road map: Lớp 10/11/12 tabs and
+"Ôn thi tốt nghiệp"), `/mon/:slug/bai/:lessonId` (lesson), `/mon/:slug/de/:examId` (practice or mock test), `/admin` + `/admin/users` (admin only).
+
+## Content: road map, lessons, tests (4 Dec 2026)
+- All subject content is data in `src/data/subjects/<slug>/` (`curriculum.js`, `lessons/`, `exams/de-NN.js` =
+  untimed practice test, `exams/thi-thu-NN.js` = timed mock test), found by file name (`data/content.js`).
+  **`src/data/README.md` is the authoring guide: read it before writing content.** `subjects/toan/` is the
+  reference (3 practice tests, a sample curriculum and one lesson).
+- Exam formats per subject (Quyết định 764/QĐ-BGDĐT, from 2025) are in `data/examFormats.js`. Ngữ văn is an essay
+  paper with its own test page (`EssayExam.jsx`, formats in `ESSAY_FORMATS`). Tiếng Anh is skipped: it will be copied from EnglishTalk.vn.
+- Pages: `Subject.jsx` (road map), `Lesson.jsx`, `Exam.jsx` (practice and mock modes, official scoring in
+  `utils/examScore.js`). Shared pieces: `components/Questions.jsx`, `StepPlayer.jsx` (step-by-step solutions),
+  `Figure.jsx` (SVG drawings), `MathText.jsx` (KaTeX, lazy-loaded pages only).
+- Progress (test attempts, finished lessons) is kept in localStorage, not in Firestore yet.
+- After any content change: `npm run check:content`, and recompute every answer independently. A wrong answer
+  key is the worst bug this site can have. Questions are always original, never copied.
+- Each subject is written in its own cloud session on its own branch `claude/content-<slug>`, touching only its
+  own folder; shared-code requests go in `subjects/<slug>/NOTES.md`.
 
 ## Pages copied from EnglishTalk.vn (Dec 2026)
 - **Home was reset to a plain page on 3 Dec 2026**: the owner rejected the copied design (nhãn vở profile label,
@@ -90,4 +106,12 @@ defined in the same file.
       PNGs, redrawn from the Canva design "STUDYBUDDY.VN LOGOS". The site uses `public/logo.svg` (header),
       `public/icon.svg` (favicon) and PNG icons 192/512/maskable/apple-touch. Site colours still the violet
       notebook palette: matching them to the logo is the owner's call.
-- [ ] Content: lesson / practice / test format per subject and grade.
+- [x] Content framework: road map, lessons, practice and mock tests, step-by-step solutions (see "Content").
+- [x] Content for 10 subjects (4 Dec 2026), merged from the `claude/content-<slug>` branches: full road maps,
+      855 lessons, 32 practice and 30 mock tests. Ngữ văn has its own essay test page (`pages/EssayExam.jsx`).
+      Every subject's `NOTES.md` lists what a teacher should check and what the shared pages could do better.
+- [ ] Teacher review of each subject before promoting the site. Tiếng Anh: copy from EnglishTalk.vn.
+- [x] Orientation switch (5 Dec 2026) for Tin học and Công nghệ: `curriculum.tracks`, `track` on chapters and
+      stages, tests named `de-<track>-NN.js` (README "Two orientations"). Content PR:
+      https://github.com/rezalexisdc/studybuddy-vn/pull/1
+- [ ] Tests still missing for one orientation each: Công nghệ – Công nghiệp, Tin học – Khoa học máy tính.

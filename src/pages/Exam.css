@@ -1,0 +1,312 @@
+/* Practice test page (/mon/:slug/de/:examId). Phone first: the control panel (clock, count, hand-in,
+   question list) sticks to the top; from 1000px it becomes a column beside the questions. */
+.exam { padding-top: 16px; }
+
+.exam h1 { font-size: var(--step-2); font-weight: 800; }
+.exam-subject { color: var(--muted); font-weight: 600; }
+.exam h2 { font-size: var(--step-1); font-weight: 700; }
+.exam .muted { color: var(--muted); }
+.exam-loading { color: var(--muted); padding: 40px 0; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* KaTeX defaults to 1.21em, which looks oversized next to Be Vietnam Pro. */
+.exam .katex { font-size: 1.1em; }
+
+/* ---------- intro ---------- */
+.exam-intro { display: grid; gap: 16px; justify-items: start; }
+.exam-intro p { margin: 0; max-width: 70ch; }
+.exam-start { min-height: 52px; padding: 0 28px; font-size: var(--step-1); }
+
+.exam-table {
+  border-collapse: collapse;
+  background: var(--surface);
+  font-size: var(--step--1);
+}
+.exam-table th,
+.exam-table td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+.exam-table thead th { font-weight: 600; color: var(--muted); }
+.exam-table tbody th { font-weight: 600; }
+.exam-format { width: 100%; max-width: 900px; }
+
+/* ---------- layout ---------- */
+.exam-layout { display: flex; flex-direction: column-reverse; gap: 8px; }
+.exam-main { min-width: 0; }
+
+.exam-panel {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: 0 calc(-1 * var(--gutter));
+  padding: 8px var(--gutter);
+  background: var(--paper);
+  border-bottom: 1px solid var(--border);
+}
+
+.exam-panel-row { display: flex; align-items: center; gap: 12px; }
+.exam-panel-row p { margin: 0; }
+.exam-panel-row .btn { margin-left: auto; min-height: 44px; }
+
+.exam-clock {
+  font-size: var(--step-1);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.exam-clock[data-low] { color: var(--margin-red); }
+.exam-count { color: var(--muted); font-size: var(--step--1); }
+
+.exam-confirm { padding: 12px 0 4px; }
+.exam-confirm p { margin: 0 0 10px; font-weight: 600; }
+.exam-confirm-actions { display: flex; gap: 8px; }
+.exam-confirm-actions .btn-quiet { min-height: 44px; font-size: var(--step-0); }
+
+.exam-nav summary {
+  cursor: pointer;
+  padding: 10px 0 4px;
+  font-size: var(--step--1);
+  font-weight: 600;
+  color: var(--ink);
+}
+.exam-nav-part { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; }
+.exam-nav-part p { margin: 0; width: 5.5ch; flex: none; font-size: var(--step--1); color: var(--muted); }
+.exam-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  gap: 6px;
+  flex: 1;
+}
+.exam-nav a {
+  display: grid;
+  place-items: center;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-deep);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+}
+.exam-nav a[data-state="answered"] { background: var(--sky); border-color: var(--sky); color: var(--on-sky); }
+.exam-nav a[data-state="right"] { border-color: var(--ink); color: var(--ink); }
+.exam-nav a[data-state="partial"] { border-color: var(--sun); background: var(--highlight); color: var(--on-sky); }
+.exam-nav a[data-state="wrong"] { border-color: var(--margin-red); color: var(--margin-red); text-decoration: line-through; }
+
+/* ---------- result ---------- */
+.exam-result { margin-top: 20px; display: grid; gap: 10px; justify-items: start; }
+.exam-result h2 { font-size: var(--step-2); font-weight: 800; color: var(--ink); }
+.exam-result p { margin: 0; }
+
+/* ---------- questions ---------- */
+.exam-part { margin-top: 32px; }
+.exam-hint { margin: 4px 0 0; font-size: var(--step--1); }
+
+.exam-questions { list-style: none; margin: 0; padding: 0; }
+.exam-q {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  /* Keeps a question clear of the sticky panel when jumping to it from the question list. */
+  scroll-margin-top: 72px;
+}
+.exam-q-text { margin: 0 0 12px; max-width: 90ch; }
+
+.exam-table-scroll { overflow-x: auto; margin-bottom: 12px; }
+/* Short numeric cells stay on one line; sentence cells (Lịch sử, Ngữ văn) wrap instead of forcing a scroll. */
+.exam-data { font-size: var(--step-0); }
+.exam-data th,
+.exam-data td { min-width: 4.5em; max-width: 32ch; }
+.exam-data td { text-align: center; }
+
+.exam-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+
+.exam-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  cursor: pointer;
+}
+.exam-option input,
+.exam-tf-choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+/* The option text is a flex item: let it shrink so long formulas scroll inside it. */
+.exam-option { min-width: 0; }
+.exam-option > :last-child { min-width: 0; max-width: 100%; }
+
+.exam-letter {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  font-weight: 700;
+}
+.exam-option:has(input:checked) { border-color: var(--ink); }
+.exam-option:has(input:checked) .exam-letter { background: var(--sky); border-color: var(--sky); color: var(--on-sky); }
+.exam-option:has(input:focus-visible),
+.exam-tf-choice:has(input:focus-visible) { outline: 3px solid var(--ink); outline-offset: 2px; }
+.exam-option:has(input:disabled),
+.exam-tf-choice:has(input:disabled) { cursor: default; }
+
+/* After handing in: the right answer is outlined in blue, a wrong pick in red. The verdict line says it in words too. */
+.exam .exam-option[data-mark="right"],
+.exam .exam-tf-choice[data-mark="right"] { border-color: var(--ink); border-width: 2px; }
+.exam .exam-option[data-mark="wrong"],
+.exam .exam-tf-choice[data-mark="wrong"] {
+  border-color: var(--margin-red);
+  border-width: 2px;
+  background: var(--surface);
+  color: var(--margin-red);
+  text-decoration: line-through;
+}
+.exam .exam-option[data-mark="wrong"] .exam-letter { background: none; border-color: var(--margin-red); color: var(--margin-red); }
+
+.exam-statements { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.exam-statement-text { margin: 0 0 8px; max-width: 90ch; }
+.exam-tf { display: flex; gap: 8px; }
+.exam-tf-choice {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 88px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 600;
+  cursor: pointer;
+}
+.exam-tf-choice:has(input:checked) { background: var(--sky); border-color: var(--sky); color: var(--on-sky); }
+
+.exam-short { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.exam-short input {
+  width: 9.5em;
+  min-height: 48px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink-deep);
+  font: 600 var(--step-1) / 1 var(--font);
+  font-variant-numeric: tabular-nums;
+}
+.exam-short input::placeholder { font-weight: 400; font-size: var(--step--1); color: var(--muted); }
+.exam-short input:focus-visible { outline-offset: 0; border-color: var(--ink); }
+
+.exam-verdict { margin: 12px 0 0; }
+.exam-verdict[data-ok="true"] strong { color: var(--ink); }
+.exam-verdict[data-ok="false"] strong { color: var(--margin-red); }
+.exam-explain { margin: 6px 0 0; max-width: 90ch; overflow-x: auto; overflow-y: hidden; padding-bottom: 2px; }
+
+@media (min-width: 700px) {
+  .exam-options { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .exam-statements li {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 20px;
+    align-items: start;
+  }
+  .exam-statements .exam-verdict,
+  .exam-statements .exam-explain { grid-column: 1 / -1; }
+  .exam-statement-text { margin: 0; padding-top: 9px; }
+}
+
+@media (min-width: 1000px) {
+  .exam-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 40px;
+    align-items: start;
+  }
+  .exam-panel {
+    top: 16px;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+  }
+  .exam-panel-row { flex-wrap: wrap; }
+  .exam-clock { font-size: var(--step-2); width: 100%; }
+  .exam-panel-row .btn { margin-left: auto; }
+  .exam-q { scroll-margin-top: 16px; }
+  /* The question list is always open beside the questions. */
+  .exam-nav summary { pointer-events: none; list-style: none; color: var(--muted); padding-top: 16px; }
+  .exam-nav summary::-webkit-details-marker { display: none; }
+  .exam-nav-part { display: block; }
+  .exam-nav-part p { width: auto; margin-bottom: 6px; }
+}
+
+/* Wide desktop: all four options on one row, like the printed paper. */
+@media (min-width: 1300px) {
+  .exam-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .exam-option { align-items: center; }
+}
+
+/* Practice tests: no clock, and each question can be checked on its own. */
+.exam-clock-off { color: var(--muted); }
+.exam-check { margin-top: 12px; min-height: 44px; font-size: var(--step-0); }
+
+/* Drawings in questions, lessons and solution steps (components/Figure.jsx). */
+.figure { margin: 0 0 12px; max-width: 520px; width: 100%; }
+.figure-art svg { display: block; width: 100%; height: auto; color: var(--ink-deep); }
+.figure figcaption { color: var(--muted); font-size: var(--step--1); margin-top: 4px; }
+
+/* Line breaks written in the content are meant (poems, law articles, dialogue, passages): keep them. */
+.exam-q-text,
+.exam-statement-text,
+.exam-explain,
+.lesson-key p,
+.step-body { white-space: pre-line; }
+
+/* Code blocks (Tin học: subjects/tin-hoc/code.js puts them in the figure slot). Real text: selectable, readable
+   size, long lines scroll sideways. Wider than drawings so a 60-column line fits on a desktop. */
+.figure:has(.code-block) { max-width: 80ch; }
+.code-block {
+  margin: 0;
+  padding: 10px 0;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ink-deep) 4%, var(--surface));
+  font: 0.875rem / 1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  color: var(--ink-deep);
+  white-space: pre;
+}
+.code-block code { display: block; min-width: max-content; font: inherit; }
+.code-line { display: block; padding: 0 14px 0 0; }
+.code-output .code-line { padding-left: 14px; }
+.code-n {
+  display: inline-block;
+  width: 3.2ch;
+  margin-right: 1.2ch;
+  text-align: right;
+  color: var(--muted);
+  user-select: none;
+}
