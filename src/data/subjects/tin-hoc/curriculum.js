@@ -99,6 +99,7 @@ const g11 = [
     lessons: [L("11-nghe-quan-tri-csdl", "Nghề quản trị cơ sở dữ liệu")],
   },
   {
+    track: "kh",
     title: "Chủ đề 6. Kĩ thuật lập trình (Khoa học máy tính)",
     lessons: [
       L("11-kh-mang-mot-chieu", "Dữ liệu mảng một chiều"),
@@ -116,6 +117,7 @@ const g11 = [
     ],
   },
   {
+    track: "ud",
     title: "Chủ đề 6. Thực hành tạo và khai thác cơ sở dữ liệu (Tin học ứng dụng)",
     lessons: [
       L("11-ud-quan-tri-csdl", "Quản trị cơ sở dữ liệu trên máy tính"),
@@ -126,6 +128,7 @@ const g11 = [
     ],
   },
   {
+    track: "ud",
     title: "Chủ đề 7. Phần mềm chỉnh sửa ảnh và làm video (Tin học ứng dụng)",
     lessons: [
       L("11-ud-chinh-sua-anh", "Chỉnh sửa ảnh: lớp ảnh, vùng chọn và công cụ"),
@@ -179,6 +182,7 @@ const g12 = [
     ],
   },
   {
+    track: "kh",
     title: "Chủ đề 6. Mạng máy tính: đường truyền và thiết kế mạng (Khoa học máy tính)",
     lessons: [
       L("12-kh-duong-truyen", "Đường truyền mạng và ứng dụng"),
@@ -186,6 +190,7 @@ const g12 = [
     ],
   },
   {
+    track: "kh",
     title: "Chủ đề 7. Học máy, khoa học dữ liệu và mô phỏng (Khoa học máy tính)",
     lessons: [
       L("12-kh-hoc-may", "Làm quen với học máy"),
@@ -195,10 +200,12 @@ const g12 = [
     ],
   },
   {
+    track: "ud",
     title: "Chủ đề 6. Kết nối các thiết bị số (Tin học ứng dụng)",
     lessons: [L("12-ud-ket-noi-thiet-bi", "Kết nối máy tính với thiết bị số và mạng")],
   },
   {
+    track: "ud",
     title: "Chủ đề 7. Thực hành sử dụng phần mềm tạo trang web (Tin học ứng dụng)",
     lessons: [
       L("12-ud-chuan-bi-web", "Chuẩn bị xây dựng trang web"),
@@ -215,33 +222,41 @@ const find = (grade, ids) => {
 };
 
 export default {
+  // The subject page shows a switch: each student sees the common chapters plus their own orientation's.
+  // The first track is the default: Tin học ứng dụng, which most schools are reported to teach.
+  // Only Tin học ứng dụng tests exist so far; Khoa học máy tính students are offered them for the common parts.
+  tracks: [
+    { id: "ud", title: "Tin học ứng dụng" },
+    { id: "kh", title: "Khoa học máy tính", testsFrom: "ud", testsNote: "Phần I và câu 1, 2 của Phần II là phần chung, bạn làm được hết. Câu 3, 4 của Phần II trong các đề này là câu Tin học ứng dụng, bạn có thể bỏ qua; phần riêng của bạn hãy ôn ở chặng “Phần riêng: Khoa học máy tính”." },
+  ],
   grades: { 10: g10, 11: g11, 12: g12 },
   examPrep: {
     intro:
-      "Đề thi tốt nghiệp môn Tin học làm trong 50 phút. Phần I có 24 câu trắc nghiệm (6 điểm). Phần II in 6 câu đúng sai nhưng bạn chỉ làm 4 câu (4 điểm): câu 1 và 2 là phần chung, sau đó chọn câu 3, 4 (Khoa học máy tính) hoặc câu 5, 6 (Tin học ứng dụng). Kiến thức trải từ lớp 10 đến lớp 12, nhiều nhất ở lớp 12. Đi lần lượt qua các chặng dưới đây. Đề luyện và đề thi thử trên trang này có phần riêng theo định hướng Tin học ứng dụng; bạn học Khoa học máy tính vẫn dùng được toàn bộ phần chung và ôn phần riêng ở chặng 5.",
+      "Đề thi tốt nghiệp môn Tin học làm trong 50 phút. Phần I có 24 câu trắc nghiệm (6 điểm). Phần II in 6 câu đúng sai nhưng bạn chỉ làm 4 câu (4 điểm): câu 1 và 2 là phần chung, sau đó chọn câu 3, 4 (Khoa học máy tính) hoặc câu 5, 6 (Tin học ứng dụng). Kiến thức trải từ lớp 10 đến lớp 12, nhiều nhất ở lớp 12. Đi lần lượt qua các chặng dưới đây. Lộ trình và các đề dưới đây theo định hướng bạn chọn ở trên.",
     stages: [
       {
-        title: "Chặng 1. Lớp 12, phần chung: mạng máy tính và trí tuệ nhân tạo",
+        title: "Lớp 12, phần chung: mạng máy tính và trí tuệ nhân tạo",
         text: "Hai chủ đề này năm nào cũng có câu hỏi, và câu đúng sai phần chung thường là một tình huống về mạng: chọn thiết bị, đặt địa chỉ IP, chia sẻ máy in hay thư mục. Học kĩ vai trò của switch, router, access point, modem và cách đọc địa chỉ IP.",
         lessons: find(g12, ["12-tri-tue-nhan-tao", "12-ai-ung-dung", "12-thiet-bi-mang", "12-giao-thuc-mang", "12-chia-se-tai-nguyen", "12-ung-xu-mang"]),
       },
       {
-        title: "Chặng 2. Lớp 12, phần chung: HTML và CSS",
+        title: "Lớp 12, phần chung: HTML và CSS",
         text: "Đây là mảng nhiều câu nhất của lớp 12. Đề thường cho một đoạn mã HTML hoặc CSS và hỏi trang hiển thị thế nào, nên bạn cần đọc được mã chứ không chỉ thuộc tên thẻ. Chú ý bảng, biểu mẫu, bộ chọn lớp và định danh, mức ưu tiên của bộ chọn.",
         lessons: find(g12, ["12-html-cau-truc", "12-html-van-ban", "12-html-danh-sach-bang", "12-html-lien-ket", "12-html-da-phuong-tien", "12-html-bieu-mau", "12-css-khai-niem", "12-css-van-ban", "12-css-mau", "12-css-khung", "12-css-uu-tien"]),
       },
       {
-        title: "Chặng 3. Lớp 11, phần chung: cơ sở dữ liệu và SQL",
+        title: "Lớp 11, phần chung: cơ sở dữ liệu và SQL",
         text: "Câu đúng sai phần chung còn lại thường là một cơ sở dữ liệu nhỏ gồm hai, ba bảng: xác định khoá chính, khoá ngoài và đọc kết quả câu truy vấn SELECT. Ôn thêm hệ điều hành, phần mềm nguồn mở, lưu trữ trực tuyến và an toàn trên mạng cho các câu Phần I.",
         lessons: find(g11, ["11-bai-toan-quan-li", "11-he-qtcsdl", "11-csdl-quan-he", "11-sql-co-ban", "11-sql-select", "11-sql-join", "11-bao-mat-csdl", "11-he-dieu-hanh", "11-phan-mem-nguon-mo", "11-ben-trong-may-tinh", "11-tim-kiem-thu-dien-tu", "11-an-toan-so"]),
       },
       {
-        title: "Chặng 4. Lớp 10: Python và biểu diễn dữ liệu",
+        title: "Lớp 10: Python và biểu diễn dữ liệu",
         text: "Câu hỏi Python trong đề chủ yếu là đọc một chương trình ngắn và cho biết kết quả. Hãy tập chạy tay từng dòng: biến thay đổi thế nào qua mỗi vòng lặp, hàm trả về gì. Ôn thêm hệ nhị phân, đơn vị lưu trữ, mạng và bản quyền.",
         lessons: find(g10, ["10-bien-gan", "10-if", "10-for", "10-while", "10-list", "10-list-lenh", "10-xau", "10-xau-lenh", "10-ham", "10-pham-vi-bien", "10-loi-chuong-trinh", "10-he-nhi-phan", "10-don-vi-luu-tru", "10-logic", "10-mang-may-tinh", "10-phap-luat-so"]),
       },
       {
-        title: "Chặng 5. Phần riêng: Tin học ứng dụng (câu 5, 6 của Phần II)",
+        track: "ud",
+        title: "Phần riêng: Tin học ứng dụng (câu 5, 6 của Phần II)",
         text: "Dành cho bạn học định hướng Tin học ứng dụng: thực hành tạo bảng, đặt khoá, cập nhật và truy vấn dữ liệu trong hệ quản trị cơ sở dữ liệu; dùng phần mềm để dựng một trang web hoàn chỉnh; kết nối thiết bị số; chỉnh sửa ảnh và làm video.",
         lessons: [
           ...find(g11, ["11-ud-quan-tri-csdl", "11-ud-cau-truc-bang", "11-ud-tao-bang", "11-ud-cap-nhat", "11-ud-sao-luu", "11-ud-chinh-sua-anh", "11-ud-lam-video"]),
@@ -249,7 +264,8 @@ export default {
         ],
       },
       {
-        title: "Chặng 5. Phần riêng: Khoa học máy tính (câu 3, 4 của Phần II)",
+        track: "kh",
+        title: "Phần riêng: Khoa học máy tính (câu 3, 4 của Phần II)",
         text: "Dành cho bạn học định hướng Khoa học máy tính: các thuật toán tìm kiếm và sắp xếp viết bằng Python, độ phức tạp thời gian, kiểm thử chương trình; thiết kế mạng; học máy, khoa học dữ liệu và mô phỏng. Hãy tập chạy tay thuật toán trên một dãy cụ thể và đếm số phép so sánh, số lần đổi chỗ.",
         lessons: [
           ...find(g11, ["11-kh-mang-mot-chieu", "11-kh-mang-hai-chieu", "11-kh-tim-kiem-tuan-tu", "11-kh-tim-kiem-nhi-phan", "11-kh-sap-xep-chen", "11-kh-sap-xep-chon", "11-kh-sap-xep-noi-bot", "11-kh-do-phuc-tap", "11-kh-kiem-thu-danh-gia"]),
@@ -257,11 +273,11 @@ export default {
         ],
       },
       {
-        title: "Chặng 6. Luyện đề không tính giờ",
+        title: "Luyện đề không tính giờ",
         text: "Làm ba đề luyện ở dưới. Sai câu nào thì xem lời giải từng bước, rồi quay lại bài học của câu đó. Với câu có mã nguồn, hãy tự chạy tay ra giấy trước khi xem lời giải.",
       },
       {
-        title: "Chặng 7. Thi thử như thật",
+        title: "Thi thử như thật",
         text: "Sáu tuần cuối, mỗi tuần làm một đề thi thử trong đúng 50 phút. Gợi ý chia giờ: khoảng 25 phút cho 24 câu Phần I, 20 phút cho 4 câu Phần II, 5 phút soát lại. Ở Phần II, đúng cả 4 ý mới được trọn 1 điểm, nên đừng bỏ sót ý nào.",
       },
     ],

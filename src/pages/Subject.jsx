@@ -10,12 +10,14 @@ import NotFound from "./NotFound.jsx";
 
 // Subject page: the road map. One tab per grade (chapters and lessons from the subject's curriculum.js)
 // and an "Ôn thi tốt nghiệp" tab (exam preparation stages, practice tests, mock tests).
+// A subject with two orientations (curriculum.tracks: Tin học, Công nghệ) gets a switch above the tabs; the
+// student's pick is remembered, and chapters, stages and tests of the other orientation are hidden.
 export default function Subject() {
   const { slug } = useParams();
   const subject = subjectBySlug(slug);
-  const exams = examsFor(slug);
-  const [tab, setTab] = useState(exams.length ? "thi" : 10);
+  const [tab, setTab] = useState(examsFor(slug).length ? "thi" : 10);
   const [loaded, setLoaded] = useState(null);
+  const [picked, setPicked] = useState({});
 
   useEffect(() => {
     let current = true;
@@ -30,6 +32,14 @@ export default function Subject() {
   if (!subject) return <NotFound />;
   const ready = loaded?.slug === slug;
   const curriculum = ready ? loaded.curriculum : null;
+  const tracks = curriculum?.tracks ?? [];
+  const track = tracks.find((t) => t.id === (picked[slug] ?? savedTrack(slug))) ?? tracks[0];
+  const pickTrack = (id) => {
+    setPicked((p) => ({ ...p, [slug]: id }));
+    saveTrack(slug, id);
+  };
+  const mine = (item) => !track || !item.track || item.track === track.id;
+  const exams = examsFor(slug);
 
   return (
     <section className="subject" style={{ "--cover": subject.cover }}>
@@ -38,6 +48,8 @@ export default function Subject() {
       </Link>
       <h1>{subject.vi}</h1>
       <p className="tile-en">{subject.en}</p>
+
+      {tracks.length > 1 && <TrackSwitch tracks={tracks} track={track} onPick={pickTrack} />}
 
       <div className="grades" role="tablist" aria-label="Chọn lớp hoặc ôn thi">
         {GRADES.map((g) => (
@@ -54,14 +66,46 @@ export default function Subject() {
         {!ready ? (
           <p className="muted">Đang tải…</p>
         ) : tab === "thi" ? (
-          <ExamPrep slug={slug} subject={subject} exams={exams} prep={curriculum?.examPrep} />
-        ) : curriculum?.grades?.[tab]?.length ? (
-          <Chapters slug={slug} chapters={curriculum.grades[tab]} />
+          <ExamPrep slug={slug} subject={subject} exams={exams} prep={curriculum?.examPrep} track={track} tracks={tracks} mine={mine} />
+        ) : curriculum?.grades?.[tab]?.some(mine) ? (
+          <Chapters slug={slug} chapters={curriculum.grades[tab].filter(mine)} />
         ) : (
           <ComingSoon text={`Bài học ${subject.vi} lớp ${tab} đang được soạn.`} />
         )}
       </div>
     </section>
+  );
+}
+
+const trackKey = (slug) => `sb.track.${slug}`;
+function savedTrack(slug) {
+  try {
+    return localStorage.getItem(trackKey(slug));
+  } catch {
+    return null;
+  }
+}
+function saveTrack(slug, id) {
+  try {
+    localStorage.setItem(trackKey(slug), id);
+  } catch {
+    // Private mode or storage full: the pick still holds for this visit.
+  }
+}
+
+function TrackSwitch({ tracks, track, onPick }) {
+  return (
+    <fieldset className="tracks">
+      <legend>Định hướng bạn học</legend>
+      <div className="tracks-options">
+        {tracks.map((t) => (
+          <label key={t.id} className="tracks-option">
+            <input type="radio" name="track" value={t.id} checked={t.id === track.id} onChange={() => onPick(t.id)} />
+            {t.title}
+          </label>
+        ))}
+      </div>
+    </fieldset>
   );
 }
 
@@ -113,11 +157,18 @@ function LessonLinks({ slug, lessons }) {
   );
 }
 
-function ExamPrep({ slug, subject, exams, prep }) {
+function ExamPrep({ slug, subject, exams, prep, track, tracks, mine }) {
   const format = EXAM_FORMATS[slug];
   const essay = ESSAY_FORMATS[slug]; // essay paper (Ngữ văn): written answers, marked by the student
-  const practice = exams.filter((e) => e.kind === "practice");
-  const mock = exams.filter((e) => e.kind === "mock");
+  const stages = (prep?.stages ?? []).filter(mine);
+  // Tests of the student's orientation; if it has none yet, the tests it borrows (track.testsFrom), with a note.
+  let shown = exams.filter(mine);
+  const borrowed = track && !exams.some((e) => e.track === track.id) && track.testsFrom;
+  if (borrowed) shown = exams.filter((e) => !e.track || e.track === track.testsFrom);
+  const lender = borrowed && tracks.find((t) => t.id === track.testsFrom);
+  const practice = shown.filter((e) => e.kind === "practice");
+  const mock = shown.filter((e) => e.kind === "mock");
+  const missing = track && exams.length > 0 && shown.length === 0;
   if (!prep && exams.length === 0) return <ComingSoon text={`Phần ôn thi tốt nghiệp môn ${subject.vi} đang được soạn.`} />;
 
   return (
@@ -127,7 +178,7 @@ function ExamPrep({ slug, subject, exams, prep }) {
           <h2>Lộ trình ôn thi</h2>
           {prep.intro && <p className="exam-list-intro">{prep.intro}</p>}
           <ol className="prep-stages">
-            {prep.stages.map((stage, i) => (
+            {stages.map((stage, i) => (
               <li key={i}>
                 <h3>
                   Chặng {i + 1}. {stage.title}
@@ -137,6 +188,26 @@ function ExamPrep({ slug, subject, exams, prep }) {
               </li>
             ))}
           </ol>
+        </section>
+      )}
+
+      {lender && (
+        <section className="chapter">
+          <h2>Đề cho định hướng {track.title}</h2>
+          <p className="exam-list-intro">
+            Chưa có đề riêng cho định hướng {track.title}. Các đề dưới đây là đề định hướng {lender.title}.{" "}
+            {track.testsNote}
+          </p>
+        </section>
+      )}
+
+      {missing && (
+        <section className="chapter">
+          <h2>Đề cho định hướng {track.title}</h2>
+          <p className="exam-list-intro">
+            Đề luyện và đề thi thử cho định hướng {track.title} đang được soạn. Các đề đã có trên trang này là đề định
+            hướng khác, hỏi nội dung khác với đề bạn sẽ thi.
+          </p>
         </section>
       )}
 

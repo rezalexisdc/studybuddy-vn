@@ -118,10 +118,14 @@ for (const subject of readdirSync(ROOT).sort()) {
   const format = EXAM_FORMATS[subject];
   const lessonIds = new Set(files(join(dir, "lessons")).map((f) => f.slice(0, -3)));
   const counts = { lessons: lessonIds.size, practice: 0, mock: 0, planned: 0 };
+  const hasCurriculum = existsSync(join(dir, "curriculum.js"));
+  const trackIds = new Set(((hasCurriculum && (await load(join(dir, "curriculum.js"))).tracks) || []).map((t) => t.id));
 
   for (const file of files(join(dir, "exams"))) {
     const name = `${subject}/exams/${file}`;
-    if (!/^(de|thi-thu)-\d\d\.js$/.test(file)) fail(name, "file must be named de-NN.js or thi-thu-NN.js");
+    const named = /^(de|thi-thu)-(?:([a-z]+)-)?\d\d\.js$/.exec(file);
+    if (!named) fail(name, "file must be named de-NN.js or thi-thu-NN.js (de-<track>-NN.js for an orientation)");
+    else if (named[2] && !trackIds.has(named[2])) fail(name, `orientation "${named[2]}" is not in curriculum.tracks`);
     counts[file.startsWith("de-") ? "practice" : "mock"] += 1;
     const exam = await load(join(dir, "exams", file));
     checkStrings(name, exam);
@@ -150,7 +154,7 @@ for (const subject of readdirSync(ROOT).sort()) {
     lesson.practice?.forEach((q, i) => checkQuestion(`${name} practice #${i + 1}`, q, q.kind));
   }
 
-  if (existsSync(join(dir, "curriculum.js"))) {
+  if (hasCurriculum) {
     const name = `${subject}/curriculum.js`;
     const curriculum = await load(join(dir, "curriculum.js"));
     checkStrings(name, curriculum);
@@ -165,6 +169,17 @@ for (const subject of readdirSync(ROOT).sort()) {
     });
     (curriculum.examPrep?.stages ?? []).flatMap((s) => s.lessons ?? []).forEach((l) => seen.add(l.id));
     counts.planned = seen.size;
+    // Orientations: chapters, stages and tracks.testsFrom may only name a declared track.
+    const tracks = curriculum.tracks ?? [];
+    tracks.forEach((t) => {
+      if (!/^[a-z]+$/.test(t.id ?? "") || !t.title) fail(name, `track needs an id (a-z) and a title`);
+      if (t.testsFrom && !trackIds.has(t.testsFrom)) fail(name, `track "${t.id}": testsFrom "${t.testsFrom}" is not a track`);
+    });
+    const tracked = [
+      ...Object.entries(curriculum.grades ?? {}).flatMap(([g, cs]) => cs.map((c) => [`lớp ${g} "${c.title}"`, c.track])),
+      ...(curriculum.examPrep?.stages ?? []).map((st) => [`stage "${st.title}"`, st.track]),
+    ];
+    tracked.forEach(([where, t]) => t !== undefined && !trackIds.has(t) && fail(name, `${where}: track "${t}" is not in curriculum.tracks`));
     lessonIds.forEach((id) => seen.has(id) || fail(name, `lesson file ${id}.js is not in the curriculum`));
   } else if (lessonIds.size) fail(subject, "has lessons but no curriculum.js");
 

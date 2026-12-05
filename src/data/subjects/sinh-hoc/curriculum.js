@@ -221,41 +221,41 @@ export default {
       "Đề thi tốt nghiệp môn Sinh học làm trong 50 phút, gồm 18 câu trắc nghiệm nhiều lựa chọn, 4 câu đúng/sai (mỗi câu 4 ý) và 6 câu trả lời ngắn. Khoảng chín phần mười số câu thuộc chương trình lớp 12 (di truyền, tiến hoá, sinh thái), phần còn lại là sinh học cơ thể của lớp 11. Hãy đi lần lượt qua các chặng dưới đây.",
     stages: [
       {
-        title: "Chặng 1. Di truyền phân tử và nhiễm sắc thể",
+        title: "Di truyền phân tử và nhiễm sắc thể",
         text: "Đây là nền của cả phần di truyền. Nắm chắc tái bản, phiên mã, dịch mã, operon lac và các dạng đột biến. Tập đếm số nucleotide, số liên kết hydrogen, số nhiễm sắc thể của thể lệch bội và thể đa bội.",
         lessons: pick(g12, "12-dna-tai-ban", "12-phien-ma", "12-ma-di-truyen-dich-ma", "12-dieu-hoa-bieu-hien-gene", "12-dot-bien-gene", "12-cong-nghe-gene", "12-dot-bien-cau-truc-nst", "12-dot-bien-so-luong-nst"),
       },
       {
-        title: "Chặng 2. Các quy luật di truyền",
+        title: "Các quy luật di truyền",
         text: "Phần có nhiều câu tính toán nhất. Luyện cho quen tay: viết giao tử, tách riêng từng cặp gene, tính tỉ lệ kiểu gene và kiểu hình, nhận biết hoán vị gene từ tỉ lệ đời con, và phép lai có gene nằm trên nhiễm sắc thể X.",
         lessons: pick(g12, "12-quy-luat-phan-li", "12-phan-li-doc-lap", "12-mo-rong-mendel", "12-lien-ket-gioi-tinh", "12-lien-ket-hoan-vi-gene", "12-di-truyen-ngoai-nhan", "12-kieu-gene-moi-truong"),
       },
       {
-        title: "Chặng 3. Di truyền quần thể và di truyền học người",
+        title: "Di truyền quần thể và di truyền học người",
         text: "Tính tần số allele, kiểm tra cân bằng Hardy-Weinberg, theo dõi quần thể tự thụ phấn qua các thế hệ. Với phả hệ: xác định gene trội hay lặn, nằm trên nhiễm sắc thể thường hay X, rồi mới tính xác suất.",
         lessons: pick(g12, "12-quan-the-tu-phoi", "12-hardy-weinberg", "12-di-truyen-hoc-nguoi", "12-di-truyen-y-hoc"),
       },
       {
-        title: "Chặng 4. Tiến hoá",
+        title: "Tiến hoá",
         text: "Chủ yếu là câu hỏi hiểu khái niệm và đọc tình huống. Phân biệt cho rõ vai trò của từng nhân tố tiến hoá, các cơ chế cách li và các con đường hình thành loài.",
         lessons: pick(g12, "12-bang-chung-tien-hoa", "12-hoc-thuyet-darwin", "12-tien-hoa-nho", "12-dac-diem-thich-nghi", "12-hinh-thanh-loai", "12-tien-hoa-lon"),
       },
       {
-        title: "Chặng 5. Sinh thái học",
+        title: "Sinh thái học",
         text: "Đề thi hay cho bảng số liệu, đồ thị tăng trưởng và lưới thức ăn. Tập đọc đồ thị, tính mật độ, kích thước quần thể, hiệu suất sinh thái, và phân tích các mối quan hệ trong quần xã.",
         lessons: pick(g12, "12-moi-truong-nhan-to-sinh-thai", "12-dac-trung-quan-the", "12-tang-truong-quan-the", "12-quan-xa", "12-dien-the-sinh-thai", "12-he-sinh-thai", "12-dong-nang-luong", "12-chu-trinh-sinh-dia-hoa", "12-phuc-hoi-bao-ton"),
       },
       {
-        title: "Chặng 6. Ôn lại sinh học cơ thể lớp 11",
+        title: "Ôn lại sinh học cơ thể lớp 11",
         text: "Mỗi đề có vài câu về trao đổi chất ở thực vật và động vật, thường gắn với một thí nghiệm hoặc một tình huống sức khoẻ. Ôn kĩ quang hợp, hô hấp, trao đổi nước, tiêu hoá, tuần hoàn, miễn dịch và cân bằng nội môi.",
         lessons: pick(g11, "11-van-chuyen-thoat-hoi-nuoc", "11-quang-hop-thuc-vat", "11-quang-hop-c3-c4-cam", "11-ho-hap-thuc-vat", "11-tieu-hoa-dong-vat", "11-ho-hap-dong-vat", "11-hoat-dong-tim-mach", "11-mien-dich", "11-bai-tiet-can-bang-noi-moi"),
       },
       {
-        title: "Chặng 7. Luyện đề không tính giờ",
+        title: "Luyện đề không tính giờ",
         text: "Làm ba đề luyện ở dưới. Mỗi câu kiểm tra được ngay; câu nào sai thì xem lời giải từng bước rồi quay lại bài học tương ứng. Ghi lại những dạng mình hay sai.",
       },
       {
-        title: "Chặng 8. Thi thử như thật",
+        title: "Thi thử như thật",
         text: "Hai tháng cuối, mỗi tuần làm một đề thi thử trong đúng 50 phút. Làm phần I trong khoảng 15 phút, dành thời gian cho phần II và phần III. Ở phần đúng/sai, đúng cả 4 ý mới được trọn 1 điểm, nên đừng bỏ trống ý nào.",
       },
     ],

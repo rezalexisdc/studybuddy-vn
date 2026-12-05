@@ -249,6 +249,33 @@ h1, h2 { line-height: 1.15; letter-spacing: -0.02em; margin: 0; }
   color: var(--on-sky);
 }
 
+/* Orientation switch (Tin học, Công nghệ): one control of two halves above the grade tabs. */
+.tracks { margin: 20px 0 0; padding: 0; border: 0; min-width: 0; }
+.tracks legend { padding: 0; margin-bottom: 6px; font-size: var(--step--1); font-weight: 600; color: var(--muted); }
+.tracks-options {
+  display: flex;
+  max-width: 520px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow: hidden;
+}
+.tracks-option {
+  flex: 1 1 0;
+  display: grid;
+  place-items: center;
+  min-height: 48px;
+  padding: 6px 12px;
+  text-align: center;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+.tracks-option + .tracks-option { border-left: 1px solid var(--border); }
+.tracks-option input { position: absolute; opacity: 0; pointer-events: none; }
+.tracks-option:has(input:checked) { background: var(--highlight); color: var(--on-sky); }
+.tracks-option:has(input:focus-visible) { outline: 3px solid var(--ink); outline-offset: -3px; }
+
 /* Practice-test list on the subject page: plain .tile links that fill the row. */
 .exam-list-intro { max-width: 70ch; margin: 0 0 16px; }
 .exam-list {

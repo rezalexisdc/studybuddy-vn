@@ -18,7 +18,13 @@ how candidates split between the two. Tin học ứng dụng is the one most sch
 used it, but treat this choice as unverified. In every test, Part II questions 1-2 are the common questions
 and questions 3-4 are the Tin học ứng dụng questions (they stand for questions 5-6 of the real paper).
 
-What the shared pages would need to offer both orientations:
+**Done (5 Dec 2026):** the road map has a Tin học ứng dụng / Khoa học máy tính switch (remembered on the
+device; Tin học ứng dụng is the default). Orientation chapters and the two "Phần riêng" stages carry `track`,
+tests are named `de-ud-NN.js`, and Khoa học máy tính students are shown these tests with a note that Part I and
+Part II questions 1-2 are common to them (`testsFrom` in `curriculum.tracks`). Still open: Khoa học máy tính
+tests (`de-kh-NN.js`), and the per-question split below (one paper offering both groups).
+
+What the shared pages would need to offer both orientations in one paper:
 - `examFormats.js`: a way to say "Part II has a common group and one group per orientation", for example
   `part2: { ...TF, groups: { common: 2, pick: { "khmt": 2, "thud": 2 } } }`.
 - Exam data: `part2` could stay a list if each question may carry `track: "khmt" | "thud"` (no `track` =
@@ -78,7 +84,7 @@ SQLite, and the stated results compared with the real output.
 
 ## 6. Content status (4 Dec 2026)
 - Curriculum: all chapters and lessons of grades 10-12 (both orientations), `examPrep` in 7 stages.
-- Tests: 3 practice tests (`de-01..03`) and 3 mock tests (`thi-thu-01..03`), all with step-by-step solutions for
+- Tests: 3 practice tests (`de-ud-01..03`) and 3 mock tests (`thi-thu-ud-01..03`), all with step-by-step solutions for
   code, SQL, HTML/CSS and calculations. Every Python and SQL snippet was run (Python 3, SQLite).
 - Lessons: all lessons listed in the curriculum are written.
 - Counting conventions used in the sorting lessons: a "phép so sánh" is one comparison of two array values

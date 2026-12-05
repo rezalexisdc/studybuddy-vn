@@ -15,14 +15,21 @@ Công nghệ is the only subject where a student sits one of two different paper
 Both papers have the same format: 50 minutes, 24 multiple-choice + 4 true/false questions, no Part III.
 `examFormats.js` (`"cong-nghe": social`) is right for both.
 
-**All six tests here (`de-01..03`, `thi-thu-01..03`) are Công nghệ – Nông nghiệp papers**, the orientation about
+**All six tests here (`de-nn-01..03`, `thi-thu-nn-01..03`) are Công nghệ – Nông nghiệp papers**, the orientation about
 four times more candidates choose. Topic split follows the ministry's 2025 reference paper: Part I = 4 trồng trọt
 (lớp 10) + 4 chăn nuôi (lớp 11) + 6 lâm nghiệp + 10 thuỷ sản (lớp 12); Part II = 1 lâm nghiệp + 3 thuỷ sản.
 
 The curriculum covers both orientations. Chapter titles start with "Nông nghiệp –" or "Công nghiệp –", and lesson
 ids carry the same mark: `12-nn-...` / `12-cn-...`.
 
-### What the shared pages would need to offer both properly
+### Done (5 Dec 2026): orientation switch
+The subject page now has a Nông nghiệp / Công nghiệp switch (remembered on the device). `curriculum.tracks`
+declares both, every chapter and `examPrep` stage has a `track`, chapter titles lost their "Nông nghiệp –"
+prefix, tests are named `de-nn-NN.js`, and `examPrep` has a separate Công nghiệp path. A Công nghiệp student is
+told the tests for their paper are being written. **Next: write Công nghiệp tests as `de-cn-NN.js` and
+`thi-thu-cn-NN.js`** (they show up on their own). The list below was the original request, kept for reference.
+
+### What the shared pages would need to offer both properly (original request)
 1. **An orientation switch on the subject page** (Nông nghiệp / Công nghiệp, remembered in localStorage). Today
    each grade tab shows both orientations' chapters in one long list (up to 19 chapters for lớp 12); with a
    switch it would show only the student's own. Suggested data shape, optional so other subjects are unaffected:

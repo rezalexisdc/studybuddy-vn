@@ -135,36 +135,36 @@ export default {
       "Đề thi tốt nghiệp THPT môn Toán làm trong 90 phút, gồm 12 câu chọn một đáp án, 4 câu đúng/sai (mỗi câu 4 ý) và 6 câu trả lời ngắn. Khoảng bảy phần mười số điểm nằm ở lớp 12, phần còn lại ở lớp 11 và lớp 10, và ngày càng nhiều câu gắn với tình huống thực tế. Đi lần lượt qua các chặng dưới đây; xong mỗi chặng thì làm một đề luyện để biết mình còn hổng ở đâu.",
     stages: [
       {
-        title: "Chặng 1. Lấy lại nền lớp 10 và lớp 11",
+        title: "Lấy lại nền lớp 10 và lớp 11",
         text: "Đề thi vẫn hỏi trực tiếp một số bài lớp dưới, thường ở mức dễ: cấp số cộng, cấp số nhân, phương trình mũ và lôgarit, phương trình lượng giác, tổ hợp và xác suất, thống kê. Đây cũng là công cụ để học lớp 12, nên ôn trước.",
         lessons: [g10.toHop, g10.tinhXs, g11.ptLg, g11.csc, g11.csn, g11.logarit, g11.ptMuLog, g11.trungTamGn, g11.nhanXs, g11.qtDaoHam],
       },
       {
-        title: "Chặng 2. Hàm số và ứng dụng đạo hàm",
+        title: "Hàm số và ứng dụng đạo hàm",
         text: "Chủ đề lớn nhất của đề: đọc bảng biến thiên và đồ thị, tìm khoảng đơn điệu, cực trị, giá trị lớn nhất, nhỏ nhất, tiệm cận. Một câu đúng/sai và ít nhất một câu trả lời ngắn về bài toán tối ưu thường nằm ở đây.",
         lessons: [g12.donDieu, g12.cucTri, g12.gtln, g12.tiemCan, g12.khaoSat, g12.toiUu],
       },
       {
-        title: "Chặng 3. Nguyên hàm và tích phân",
+        title: "Nguyên hàm và tích phân",
         text: "Thuộc bảng nguyên hàm, tính tích phân, rồi dùng tích phân để tính diện tích, thể tích và quãng đường trong bài toán chuyển động.",
         lessons: [g12.nguyenHam, g12.tichPhan, g12.ungDungTp, g12.tpThucTe],
       },
       {
-        title: "Chặng 4. Hình học không gian và toạ độ Oxyz",
+        title: "Hình học không gian và toạ độ Oxyz",
         text: "Ôn lại góc, khoảng cách, thể tích của lớp 11, sau đó học toạ độ trong không gian: vectơ, mặt phẳng, đường thẳng, mặt cầu. Các câu thực tế hay gắn hệ trục toạ độ vào một tình huống như máy bay, ra đa, căn phòng.",
         lessons: [g11.gocDtMp, g11.haiMpVg, g11.khoangCach, g11.theTich, g12.vectoKg, g12.bieuThucToaDo, g12.ptMatPhang, g12.ptDuongThangKg, g12.gocKg, g12.matCau],
       },
       {
-        title: "Chặng 5. Thống kê và xác suất",
+        title: "Thống kê và xác suất",
         text: "Phần này dễ lấy điểm nếu nhớ đúng công thức: khoảng tứ phân vị, phương sai, độ lệch chuẩn của mẫu số liệu ghép nhóm; xác suất có điều kiện, công thức xác suất toàn phần và Bayes.",
         lessons: [g11.bienCoHop, g11.congXs, g12.kbtTpv, g12.phuongSai, g12.xsDieuKien, g12.bayes],
       },
       {
-        title: "Chặng 6. Luyện đề không tính giờ",
+        title: "Luyện đề không tính giờ",
         text: "Làm các đề luyện ở dưới, mỗi câu kiểm tra ngay được. Câu nào sai thì xem lời giải từng bước rồi quay lại bài học tương ứng. Ghi lại những lỗi lặp đi lặp lại: quên điều kiện, làm tròn sai, đọc nhầm đề.",
       },
       {
-        title: "Chặng 7. Thi thử như thật",
+        title: "Thi thử như thật",
         text: "Hai tháng cuối, mỗi tuần làm một đề thi thử trong đúng 90 phút. Làm chắc Phần I và ba ý đầu của mỗi câu đúng/sai trước, sau đó mới dành thời gian cho các câu trả lời ngắn khó. Với câu trả lời ngắn, luôn đọc kĩ yêu cầu làm tròn.",
       },
     ],

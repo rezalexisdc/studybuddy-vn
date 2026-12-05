@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { subjectBySlug } from "../data/subjects.js";
 import { EXAM_FORMATS } from "../data/examFormats.js";
-import { findExam } from "../data/content.js";
+import { findExam, loadCurriculum } from "../data/content.js";
 import { answeredMap, formatPoints, scoreExam } from "../utils/examScore.js";
 import { loadAttempt, saveAttempt } from "../utils/examAttempt.js";
 import Question from "../components/Questions.jsx";
@@ -31,9 +31,12 @@ export default function Exam() {
   useEffect(() => {
     if (!meta) return undefined;
     let current = true;
-    meta
-      .load()
-      .then((m) => current && setLoaded({ meta, exam: m.default }))
+    // A test of one orientation (de-nn-01.js) names it in its heading; the orientation's title is in the curriculum.
+    Promise.all([meta.load(), meta.track ? loadCurriculum(meta.subject) : null])
+      .then(([m, curriculum]) => {
+        const track = curriculum?.tracks?.find((t) => t.id === meta.track)?.title;
+        if (current) setLoaded({ meta, exam: m.default, track });
+      })
       .catch(() => current && setFailed(true));
     return () => {
       current = false;
@@ -49,7 +52,7 @@ export default function Exam() {
         {subject.vi}: tất cả các đề
       </Link>
       {exam ? (
-        <ExamRunner key={meta.id} subject={subject} meta={meta} exam={exam} format={EXAM_FORMATS[slug]} />
+        <ExamRunner key={meta.id} subject={subject} meta={meta} track={loaded.track} exam={exam} format={EXAM_FORMATS[slug]} />
       ) : (
         <p className="exam-loading">{failed ? "Không tải được đề. Bạn kiểm tra mạng rồi thử lại nhé." : "Đang tải đề…"}</p>
       )}
@@ -57,7 +60,7 @@ export default function Exam() {
   );
 }
 
-function ExamRunner({ subject, meta, exam, format }) {
+function ExamRunner({ subject, meta, track, exam, format }) {
   // A mock test ("thi thử") is timed and marked at the end. A practice test ("đề luyện") has no clock and
   // lets the student check any question as they go.
   const timed = meta.kind === "mock";
@@ -120,7 +123,11 @@ function ExamRunner({ subject, meta, exam, format }) {
       <div className="exam-intro">
         <h1>
           {meta.title}
-          <span className="exam-subject"> môn {subject.vi}</span>
+          <span className="exam-subject">
+            {" "}
+            môn {subject.vi}
+            {track && ` – ${track}`}
+          </span>
         </h1>
         <p>
           Đề soạn theo cấu trúc đề thi tốt nghiệp THPT áp dụng từ năm 2025, gồm {total} câu, thang điểm 10.{" "}
@@ -177,7 +184,11 @@ function ExamRunner({ subject, meta, exam, format }) {
       <div className="exam-main">
         <h1>
           {meta.title}
-          <span className="exam-subject"> môn {subject.vi}</span>
+          <span className="exam-subject">
+            {" "}
+            môn {subject.vi}
+            {track && ` – ${track}`}
+          </span>
         </h1>
 
         {done && (

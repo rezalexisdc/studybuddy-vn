@@ -111,5 +111,7 @@ defined in the same file.
       855 lessons, 32 practice and 30 mock tests. Ngữ văn has its own essay test page (`pages/EssayExam.jsx`).
       Every subject's `NOTES.md` lists what a teacher should check and what the shared pages could do better.
 - [ ] Teacher review of each subject before promoting the site. Tiếng Anh: copy from EnglishTalk.vn.
-- [ ] Two-orientation subjects: Tin học (tests are one orientation) and Công nghệ (tests are the Nông nghiệp paper)
-      need an orientation switch; see their NOTES.md.
+- [x] Orientation switch (5 Dec 2026) for Tin học and Công nghệ: `curriculum.tracks`, `track` on chapters and
+      stages, tests named `de-<track>-NN.js` (README "Two orientations"). Content PR:
+      https://github.com/rezalexisdc/studybuddy-vn/pull/1
+- [ ] Tests still missing for one orientation each: Công nghệ – Công nghiệp, Tin học – Khoa học máy tính.

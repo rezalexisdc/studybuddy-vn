@@ -8,6 +8,7 @@ subjects/<slug>/curriculum.js         road map: chapters and lessons per grade, 
 subjects/<slug>/lessons/<id>.js       one lesson
 subjects/<slug>/exams/de-NN.js        practice test ("đề luyện"): untimed, each question can be checked alone
 subjects/<slug>/exams/thi-thu-NN.js   mock test ("đề thi thử"): timed, marked at the end
+subjects/<slug>/exams/de-<track>-NN.js a test of one orientation (see "Two orientations" below)
 ```
 
 `subjects/toan/` is the reference: copy its files as templates.
@@ -42,6 +43,19 @@ export default {
   },
 };
 ```
+### Two orientations (Tin học, Công nghệ)
+A subject whose students follow one of two orientations declares them, and marks what belongs to only one:
+```js
+tracks: [{ id: "nn", title: "Nông nghiệp" }, { id: "cn", title: "Công nghiệp" }], // the first is the default
+grades: { 10: [{ title: "Chương 1. ...", track: "nn", lessons: [...] }] },         // no track = common to all
+examPrep: { stages: [{ title: "...", track: "cn", ... }] },
+```
+The subject page then shows a switch (remembered on the device) and hides the other orientation's chapters,
+stages and tests. A test of one orientation has the track id in its file name: `de-nn-01.js`,
+`thi-thu-nn-01.js`; the test page heading names the orientation. A track with no tests of its own can borrow
+another's with `testsFrom: "ud", testsNote: "which parts still apply"`; without that, the page says its tests
+are being written. Stage titles are numbered by the page ("Chặng 1."), so don't number them yourself.
+
 Follow the 2018 curriculum (Chương trình GDPT 2018) chapter by chapter, in teaching order. List every lesson of
 all three grades even before it is written: a listed lesson without a file shows as "Sắp có". Lesson ids are
 lowercase `a-z0-9-`, start with the grade (`12-cuc-tri`), are unique in the subject, and equal the file name.

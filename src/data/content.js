@@ -4,6 +4,7 @@
 //   subjects/<slug>/lessons/<id>.js     one lesson
 //   subjects/<slug>/exams/de-NN.js      practice test (untimed, answers can be checked one by one)
 //   subjects/<slug>/exams/thi-thu-NN.js mock test (timed, marked at the end)
+// A subject with two orientations (curriculum.tracks) puts the track id in a test's name: de-nn-01.js.
 const curricula = import.meta.glob("./subjects/*/curriculum.js");
 const lessons = import.meta.glob("./subjects/*/lessons/*.js");
 const exams = import.meta.glob("./subjects/*/exams/*.js");
@@ -18,8 +19,8 @@ const EXAM_LIST = Object.entries(exams)
     const [, subject, id] = /subjects\/([^/]+)\/exams\/([^/]+)\.js$/.exec(path);
     const type = EXAM_KINDS.find((k) => id.startsWith(k.prefix));
     if (!type) return null;
-    const number = id.slice(type.prefix.length);
-    return { subject, id, kind: type.kind, title: `${type.label} ${Number(number) || number}`, load };
+    const [, track, number] = /^(?:([a-z]+)-)?(.+)$/.exec(id.slice(type.prefix.length));
+    return { subject, id, kind: type.kind, track, title: `${type.label} ${Number(number) || number}`, load };
   })
   .filter(Boolean)
   .sort((a, b) => a.id.localeCompare(b.id, "en", { numeric: true }));

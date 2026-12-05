@@ -192,7 +192,7 @@ export default {
       "Đề thi tốt nghiệp môn Giáo dục kinh tế và pháp luật có 24 câu chọn một đáp án và 4 câu đúng/sai (mỗi câu 4 ý), làm trong 50 phút, không có phần trả lời ngắn. Khoảng bảy phần mười số điểm nằm ở lớp 12, phần còn lại là lớp 11 và lớp 10, và hầu hết câu khó đều là tình huống. Đi lần lượt qua các chặng dưới đây; xong mỗi chặng thì làm một đề luyện để biết mình còn hổng ở đâu.",
     stages: [
       {
-        title: "Chặng 1. Kinh tế lớp 12: phần ra nhiều nhất",
+        title: "Kinh tế lớp 12: phần ra nhiều nhất",
         text: "Học chắc các khái niệm và chỉ tiêu (GDP, GNI, HDI, Gini), các hình thức hội nhập, các loại bảo hiểm và bốn nhóm chính sách an sinh xã hội. Với mỗi khái niệm, tập nhận ra nó trong một đoạn thông tin hoặc bảng số liệu, vì câu đúng/sai thường cho một đoạn như vậy.",
         lessons: [
           { id: "12-tang-truong-phat-trien", title: "Tăng trưởng và phát triển kinh tế" },
@@ -205,7 +205,7 @@ export default {
         ],
       },
       {
-        title: "Chặng 2. Pháp luật lớp 12: quyền và nghĩa vụ của công dân",
+        title: "Pháp luật lớp 12: quyền và nghĩa vụ của công dân",
         text: "Mỗi bài, hãy lập hai cột: công dân được làm gì (quyền) và phải làm gì (nghĩa vụ). Sau đó luyện tình huống theo ba bước: ai làm gì, quy định nào áp dụng, kết luận ai đúng ai sai và phải chịu trách nhiệm gì.",
         lessons: [
           { id: "12-kinh-doanh-nop-thue", title: "Quyền và nghĩa vụ của công dân về kinh doanh và nộp thuế" },
@@ -218,7 +218,7 @@ export default {
         ],
       },
       {
-        title: "Chặng 3. Luật quốc tế",
+        title: "Luật quốc tế",
         text: "Phần này mới và dễ lẫn. Thuộc bảy nguyên tắc cơ bản của pháp luật quốc tế, chiều rộng và chế độ pháp lí của từng vùng biển, các nguyên tắc của WTO (tối huệ quốc, đối xử quốc gia...) và những điều cần có trong một hợp đồng thương mại quốc tế.",
         lessons: [
           { id: "12-phap-luat-quoc-te", title: "Những vấn đề chung về pháp luật quốc tế" },
@@ -229,7 +229,7 @@ export default {
         ],
       },
       {
-        title: "Chặng 4. Ôn lại lớp 11",
+        title: "Ôn lại lớp 11",
         text: "Lớp 11 thường ra ở mức nhận biết và thông hiểu: cạnh tranh, cung cầu, lạm phát, thất nghiệp, thị trường lao động, đạo đức kinh doanh, văn hoá tiêu dùng; các quyền bình đẳng, quyền dân chủ và quyền tự do cơ bản. Chú ý phân biệt khiếu nại với tố cáo và nhận ra hành vi xâm phạm từng quyền tự do.",
         lessons: [
           { id: "11-canh-tranh", title: "Cạnh tranh trong nền kinh tế thị trường" },
@@ -247,7 +247,7 @@ export default {
         ],
       },
       {
-        title: "Chặng 5. Ôn lại lớp 10",
+        title: "Ôn lại lớp 10",
         text: "Lớp 10 chỉ có vài câu, phần lớn là nhận biết: chủ thể kinh tế, chức năng của thị trường, ngân sách nhà nước và thuế, mô hình sản xuất kinh doanh, tín dụng; bốn hình thức thực hiện pháp luật, Hiến pháp và bộ máy nhà nước. Bốn hình thức thực hiện pháp luật là phần hay bị nhầm nhất.",
         lessons: [
           { id: "10-chu-the-kinh-te", title: "Các chủ thể của nền kinh tế" },
@@ -262,11 +262,11 @@ export default {
         ],
       },
       {
-        title: "Chặng 6. Luyện đề không tính giờ",
+        title: "Luyện đề không tính giờ",
         text: "Làm ba đề luyện ở dưới. Với câu tình huống, đọc câu hỏi trước rồi mới đọc tình huống, gạch tên từng nhân vật và việc họ làm. Câu nào sai thì xem lời giải từng bước rồi quay lại bài học tương ứng.",
       },
       {
-        title: "Chặng 7. Thi thử như thật",
+        title: "Thi thử như thật",
         text: "Hai tháng cuối, mỗi tuần làm một đề thi thử trong đúng 50 phút. Dành khoảng 25 phút cho 24 câu phần I và 20 phút cho 4 câu đúng/sai: phần II chiếm 4 điểm và đúng cả 4 ý mới được trọn 1 điểm, nên đừng làm vội.",
       },
     ],

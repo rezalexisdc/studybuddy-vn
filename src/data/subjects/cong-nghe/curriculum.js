@@ -7,12 +7,18 @@
 const NN = "Nông nghiệp";
 const CN = "Công nghiệp";
 const chapter = (track, n, name, lessons) => ({
-  title: `${track} – Chương ${n}. ${name}`,
+  title: `Chương ${n}. ${name}`,
+  track: track === NN ? "nn" : "cn",
   lessons: lessons.map(([id, title]) => ({ id, title })),
 });
 const pick = (...pairs) => pairs.map(([id, title]) => ({ id, title }));
 
 export default {
+  // The subject page shows a switch: each student sees only their own orientation's chapters, stages and tests.
+  tracks: [
+    { id: "nn", title: NN },
+    { id: "cn", title: CN },
+  ],
   grades: {
     10: [
       // Định hướng Nông nghiệp: Công nghệ trồng trọt
@@ -266,10 +272,11 @@ export default {
 
   examPrep: {
     intro:
-      "Môn Công nghệ có hai đề thi riêng: Công nghệ – Nông nghiệp và Công nghệ – Công nghiệp. Bạn đăng kí định hướng nào thì thi đề đó. Đề dài 50 phút, gồm 24 câu trắc nghiệm nhiều lựa chọn (6 điểm) và 4 câu đúng sai, mỗi câu 4 ý (4 điểm). Các đề luyện và đề thi thử ở đây soạn theo đề Nông nghiệp, là đề có nhiều thí sinh chọn hơn hẳn. Lộ trình dưới đây cũng viết cho đề Nông nghiệp; chặng cuối dành cho bạn thi đề Công nghiệp.",
+      "Môn Công nghệ có hai đề thi riêng: Công nghệ – Nông nghiệp và Công nghệ – Công nghiệp. Bạn đăng kí định hướng nào thì thi đề đó. Hai đề cùng cấu trúc: 50 phút, 24 câu trắc nghiệm nhiều lựa chọn (6 điểm) và 4 câu đúng sai, mỗi câu 4 ý (4 điểm). Lộ trình và các đề dưới đây theo định hướng bạn chọn ở trên.",
     stages: [
       {
-        title: "Chặng 1. Thuỷ sản lớp 12: phần nhiều điểm nhất",
+        track: "nn",
+        title: "Thuỷ sản lớp 12: phần nhiều điểm nhất",
         text: "Trong đề tham khảo của Bộ, khoảng 10 trên 24 câu trắc nghiệm và 3 trên 4 câu đúng sai hỏi về thuỷ sản. Học kĩ môi trường nuôi, giống, thức ăn, kĩ thuật nuôi và phòng bệnh. Riêng bài tính toán (mật độ thả, tỉ lệ sống, hệ số thức ăn, lợi nhuận) phải làm thật thạo vì câu đúng sai thường kèm bảng số liệu.",
         lessons: pick(
           ["12-nn-nhom-thuy-san", "Các nhóm thuỷ sản"],
@@ -288,7 +295,8 @@ export default {
         ),
       },
       {
-        title: "Chặng 2. Lâm nghiệp lớp 12",
+        track: "nn",
+        title: "Lâm nghiệp lớp 12",
         text: "Khoảng 6 câu trắc nghiệm và 1 câu đúng sai. Nắm vai trò của rừng, các hoạt động lâm nghiệp, quy luật sinh trưởng của cây rừng, kĩ thuật trồng và chăm sóc rừng, các phương thức khai thác (khai thác trắng, khai thác dần, khai thác chọn).",
         lessons: pick(
           ["12-nn-vai-tro-lam-nghiep", "Vai trò và triển vọng của lâm nghiệp"],
@@ -301,7 +309,8 @@ export default {
         ),
       },
       {
-        title: "Chặng 3. Ôn lại chăn nuôi lớp 11",
+        track: "nn",
+        title: "Ôn lại chăn nuôi lớp 11",
         text: "Khoảng 4 câu trắc nghiệm, chủ yếu ở mức nhận biết và thông hiểu: giống vật nuôi, thức ăn và khẩu phần, phòng trị bệnh, chăn nuôi công nghệ cao, xử lí chất thải.",
         lessons: pick(
           ["11-nn-vat-nuoi-phuong-thuc", "Phân loại vật nuôi và phương thức chăn nuôi"],
@@ -314,7 +323,8 @@ export default {
         ),
       },
       {
-        title: "Chặng 4. Ôn lại trồng trọt lớp 10",
+        track: "nn",
+        title: "Ôn lại trồng trọt lớp 10",
         text: "Khoảng 4 câu trắc nghiệm: đất trồng và giá thể, phân bón, giống cây trồng, phòng trừ sâu bệnh, trồng trọt công nghệ cao.",
         lessons: pick(
           ["10-nn-dat-trong", "Thành phần và tính chất của đất trồng"],
@@ -327,28 +337,81 @@ export default {
         ),
       },
       {
-        title: "Chặng 5. Luyện đề không tính giờ",
+        track: "nn",
+        title: "Luyện đề không tính giờ",
         text: "Làm ba đề luyện ở dưới. Mỗi câu kiểm tra được ngay. Câu nào sai thì đọc lời giải, câu tính toán thì xem lời giải từng bước, rồi quay lại bài học tương ứng. Với câu đúng sai, hãy đọc kĩ đoạn tình huống và bảng số liệu trước khi xét từng ý.",
       },
       {
-        title: "Chặng 6. Thi thử như thật",
+        track: "nn",
+        title: "Thi thử như thật",
         text: "Hai tháng cuối, mỗi tuần làm một đề thi thử trong đúng 50 phút. Nên dành khoảng 25 phút cho 24 câu trắc nghiệm, 20 phút cho 4 câu đúng sai và 5 phút soát lại. Câu đúng sai phải đúng cả 4 ý mới được trọn 1 điểm, đúng 3 ý chỉ được 0,5 điểm, nên đừng làm vội.",
       },
       {
-        title: "Nếu bạn thi đề Công nghệ – Công nghiệp",
-        text: "Đề Công nghiệp có cùng cấu trúc 24 câu trắc nghiệm và 4 câu đúng sai nhưng hỏi về thiết kế và vẽ kĩ thuật (lớp 10), cơ khí (lớp 11) và nhiều nhất là điện – điện tử (lớp 12). Hãy học các chương ghi “Công nghiệp” ở từng lớp, bắt đầu từ lớp 12. Đề luyện riêng cho định hướng này sẽ được bổ sung sau.",
+        track: "cn",
+        title: "Lớp 12: kĩ thuật điện",
+        text: "Đề Công nghiệp hỏi nhiều nhất về điện – điện tử lớp 12, nên bắt đầu từ đây. Nắm cấu trúc hệ thống điện quốc gia, mạch ba pha (nối hình sao, hình tam giác và quan hệ giữa điện áp dây, điện áp pha), mạng điện trong gia đình và các quy tắc an toàn điện. Bài tính toán (công suất, điện năng tiêu thụ, tiền điện) phải làm thật thạo.",
         lessons: pick(
+          ["12-cn-he-thong-dien-quoc-gia", "Cấu trúc của hệ thống điện quốc gia"],
           ["12-cn-ba-pha", "Mạch điện xoay chiều ba pha"],
+          ["12-cn-san-xuat-dien", "Các phương pháp sản xuất điện năng"],
           ["12-cn-mang-dien-ha-ap", "Mạng điện hạ áp dùng trong sinh hoạt"],
+          ["12-cn-he-thong-dien-gia-dinh", "Cấu trúc hệ thống điện trong gia đình"],
+          ["12-cn-thiet-bi-dien-gia-dinh", "Thiết bị điện trong hệ thống điện gia đình"],
           ["12-cn-thiet-ke-mang-dien-gia-dinh", "Thiết kế và lắp đặt mạng điện trong gia đình"],
           ["12-cn-an-toan-dien", "An toàn điện"],
+          ["12-cn-tiet-kiem-dien", "Tiết kiệm điện năng"],
+        ),
+      },
+      {
+        track: "cn",
+        title: "Lớp 12: kĩ thuật điện tử",
+        text: "Học kĩ kí hiệu và cách đọc giá trị linh kiện (điện trở, tụ điện, cuộn cảm, diode, transistor), mạch khuếch đại thuật toán, các cổng logic và bảng chân lí, mạch tổ hợp, mạch dãy và vi điều khiển. Câu đúng sai hay cho một sơ đồ mạch rồi hỏi từng ý, nên hãy tập đọc sơ đồ.",
+        lessons: pick(
           ["12-cn-dien-tro-tu-cuon-cam", "Điện trở, tụ điện và cuộn cảm"],
+          ["12-cn-diode-transistor-ic", "Diode, transistor và mạch tích hợp IC"],
+          ["12-cn-tin-hieu-tuong-tu", "Tín hiệu tương tự, mạch khuếch đại và điều chế"],
           ["12-cn-khuech-dai-thuat-toan", "Khuếch đại thuật toán"],
           ["12-cn-cong-logic", "Tín hiệu số và các cổng logic cơ bản"],
+          ["12-cn-mach-to-hop-mach-day", "Mạch tổ hợp và mạch dãy"],
+          ["12-cn-vi-dieu-khien", "Khái quát về vi điều khiển"],
+          ["12-cn-bo-mach-lap-trinh", "Bo mạch lập trình vi điều khiển"],
+        ),
+      },
+      {
+        track: "cn",
+        title: "Ôn lại cơ khí lớp 11",
+        text: "Vật liệu cơ khí, các phương pháp gia công, sản xuất tự động; động cơ đốt trong (nguyên lí 4 kì và 2 kì, thể tích công tác, tỉ số nén) và các hệ thống trên ô tô.",
+        lessons: pick(
+          ["11-cn-vat-lieu-co-khi", "Tổng quan về vật liệu cơ khí"],
+          ["11-cn-kim-loai-hop-kim", "Vật liệu kim loại và hợp kim"],
+          ["11-cn-duc-ren-han", "Đúc, gia công áp lực và hàn"],
+          ["11-cn-cat-got", "Gia công cắt gọt: tiện, phay, khoan"],
+          ["11-cn-tu-dong-hoa", "Tự động hoá sản xuất: dây chuyền, robot và cách mạng công nghiệp 4.0"],
           ["11-cn-nguyen-li-dong-co", "Nguyên lí làm việc của động cơ 4 kì và 2 kì"],
           ["11-cn-thong-so-dong-co", "Thể tích công tác, tỉ số nén và các thông số của động cơ"],
-          ["10-cn-hinh-chieu-vuong-goc", "Hình chiếu vuông góc"],
+          ["11-cn-than-may-co-cau", "Thân máy và các cơ cấu của động cơ"],
+          ["11-cn-truyen-luc", "Hệ thống truyền lực"],
+          ["11-cn-phanh-dien-o-to", "Hệ thống phanh và trang bị điện của ô tô"],
         ),
+      },
+      {
+        track: "cn",
+        title: "Ôn lại vẽ kĩ thuật và thiết kế lớp 10",
+        text: "Hình chiếu vuông góc, hình cắt, mặt cắt, hình chiếu trục đo, cách đọc bản vẽ chi tiết và bản vẽ lắp; hệ thống kĩ thuật và quy trình thiết kế kĩ thuật.",
+        lessons: pick(
+          ["10-cn-he-thong-ki-thuat", "Hệ thống kĩ thuật"],
+          ["10-cn-ban-ve-ki-thuat", "Bản vẽ kĩ thuật và tiêu chuẩn trình bày"],
+          ["10-cn-hinh-chieu-vuong-goc", "Hình chiếu vuông góc"],
+          ["10-cn-hinh-cat-mat-cat", "Hình cắt và mặt cắt"],
+          ["10-cn-hinh-chieu-truc-do", "Hình chiếu trục đo"],
+          ["10-cn-ban-ve-co-khi", "Bản vẽ cơ khí: bản vẽ chi tiết và bản vẽ lắp"],
+          ["10-cn-quy-trinh-thiet-ke", "Quy trình thiết kế kĩ thuật"],
+        ),
+      },
+      {
+        track: "cn",
+        title: "Luyện đề",
+        text: "Đề luyện và đề thi thử riêng cho đề Công nghiệp đang được soạn. Trong lúc chờ, hãy làm hết phần luyện tập ở cuối mỗi bài trong các chặng trên. Khi luyện đề, nhớ chia giờ như thi thật: khoảng 25 phút cho 24 câu trắc nghiệm, 20 phút cho 4 câu đúng sai và 5 phút soát lại. Câu đúng sai phải đúng cả 4 ý mới được trọn 1 điểm.",
       },
     ],
   },
